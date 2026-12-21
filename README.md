@@ -1,34 +1,34 @@
 # WordSpring
 
-Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme uygulaması. Hedef; kelime öğrenimini grammar, reading, listening, writing ve speaking becerileriyle bir araya getiren modüler bir öğrenme alanı oluşturmaktır.
+Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme uygulaması. Kelime öğrenimini grammar, reading, listening, writing ve speaking becerileriyle bir araya getiren modüler bir çalışma alanı.
 
 ## Çalıştırma
-- Depoyu klonlayın veya ZIP olarak indirin.
-- `index.html` dosyasını güncel bir tarayıcıda açın.
-- Temel arayüz ve yerel ilerleme takibi için derleme adımı gerekmez.
+1. Depoyu klonlayın veya ZIP olarak indirin.
+2. `index.html` dosyasını güncel bir tarayıcıda açın.
+3. Kelime dersi JSON dosyasını yüklemek için dosyayı bir statik web sunucusu üzerinden açmanız önerilir; örneğin `python -m http.server 8000`.
 
-## Modüller
-- **Genel bakış:** çalışma panosu ve modül navigasyonu.
-- **Kitaplar / üniteler:** altı kitap ve ünite gezinme iskeleti.
-- **Kelime çalışma:** kelime kartı, tarayıcı seslendirmesi, kişisel anlam/not ve öğrenildi işaretleme.
-- **Pratik merkezi:** flashcard, yazım, dinleme ve çoktan seçmeli pratik girişleri.
-- **Grammar, Reading, Listening, Writing, Speaking:** modül giriş ekranları ve öğrenme hedefleri. Ayrıntılı konu içerikleri ve kapsamlı alıştırma bankaları geliştirme aşamasındadır.
-- **Tekrar sistemi, kelime defteri, çalışma planı ve ilerleme:** yerel kullanıcı takibi.
+## Mevcut çalışan özellikler
+- Ana panel ve modül navigasyonu.
+- Altı kitap / 30 ünite gezinme iskeleti.
+- Book 1 Unit 1 için 10 kelimelik kaynaklı ders: Türkçe karşılık, İngilizce tanım, örnek cümle, kullanım ipucu ve tarayıcı telaffuzu.
+- Kelimeyi öğrendim olarak işaretleme ve kişisel not saklama.
+- Book 1 Unit 1 kelimelerinden 10 soruluk Türkçe anlam testi ve puan kaydı.
+- Grammar modülünde sekiz temel konu özeti.
+- Reading modülünde özgün metin ve açıklamalı çoktan seçmeli sorular.
+- Listening / Writing / Speaking için çalışma görevleri.
+- Kelime defteri, tekrar havuzu, kişisel çalışma hedefi ve ilerleme göstergeleri.
+
+## İçerik kapsamı ve sınırlamalar
+Bu depo bir MVP'dir. Şu an yalnızca Book 1 Unit 1'in kelime verisi ayrıntılı olarak eklenmiştir. Diğer üniteler, altı kitabın tüm kelimeleri, kapsamlı özgün okuma/dinleme içerikleri, seviye bazlı tam grammar müfredatı, gerçek konuşma değerlendirmesi, kullanıcı hesabı ve bulut senkronizasyonu henüz tamamlanmamıştır. Modül menüsünde görünmeleri bu içeriklerin tamamlandığı anlamına gelmez.
 
 ## Veri ve gizlilik
-İlerleme ve notlar tarayıcının `localStorage` alanında saklanır. Sunucuya gönderilmez. Tarayıcı verileri silinirse bu bilgiler de silinebilir.
+Öğrenme işaretleri, notlar ve hedefler tarayıcının `localStorage` alanında saklanır; sunucuya gönderilmez. Tarayıcı verileri temizlenirse yerel kayıtlar kaybolabilir.
 
 ## GitHub Pages
-`.github/workflows/pages.yml` GitHub Actions ile statik site dağıtımı yapar. Repository Settings → Pages bölümünde Source değerini **GitHub Actions** olarak seçin. Ardından Actions sekmesinden dağıtım sonucunu kontrol edin.
+`.github/workflows/pages.yml` statik siteyi GitHub Actions ile yayımlamak için kullanılır. Repository Settings → Pages bölümünde Source olarak **GitHub Actions** seçilmelidir. Dağıtımın başarılı olduğunu Actions sekmesinden doğrulayın.
 
-## İçerik ve telif
-Telif hakkı korunan kitap PDF'leri veya ses dosyaları depoya eklenmez. Kelime verisi ve eğitim materyalleri yalnızca uygun kullanım hakkı bulunan kaynaklardan veya özgün hazırlanmış içeriklerden eklenmelidir.
+## Ekran görüntüleri
+`docs/screenshots/module-overview.svg` modül arayüzünün vektörel tasarım önizlemesidir; tüm sayfaların tarayıcıdan alınmış gerçek ekran görüntüsü değildir.
 
-## Durum
-Bu sürüm bir MVP / arayüz prototipidir; tüm kitapların tam kelime listeleri, kitap açıklamaları, özgün okuma-dinleme materyalleri, ayrıntılı grammar müfredatı ve kapsamlı değerlendirme sistemi henüz tamamlanmamıştır.
-
-## Module overview
-
-![WordSpring module overview](docs/screenshots/module-overview.svg)
-
-The SVG is a visual overview of the module layout, not a browser-captured screenshot. Individual module captures can be added under `docs/screenshots/` as PNG files.
+## Telif
+Telif hakkı korunan kitap PDF'leri veya ses dosyaları depoya eklenmez. Yalnızca uygun kullanım hakkına sahip veya özgün hazırlanmış içerikler yayımlanmalıdır.
