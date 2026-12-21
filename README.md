@@ -26,3 +26,9 @@ Telif hakkı korunan kitap PDF'leri veya ses dosyaları depoya eklenmez. Kelime 
 
 ## Durum
 Bu sürüm bir MVP / arayüz prototipidir; tüm kitapların tam kelime listeleri, kitap açıklamaları, özgün okuma-dinleme materyalleri, ayrıntılı grammar müfredatı ve kapsamlı değerlendirme sistemi henüz tamamlanmamıştır.
+
+## Module overview
+
+![WordSpring module overview](docs/screenshots/module-overview.svg)
+
+The SVG is a visual overview of the module layout, not a browser-captured screenshot. Individual module captures can be added under `docs/screenshots/` as PNG files.
