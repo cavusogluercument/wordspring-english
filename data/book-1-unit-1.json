@@ -2,87 +2,147 @@
   "book": 1,
   "unit": 1,
   "title": "Unit 1 — Everyday communication",
-  "source_note": "Word entries are transcribed/paraphrased from the user's Book 1 PDF; Turkish glosses and practice prompts are original learning aids.",
+  "source_note": "Unit 1 target words; original definitions and examples.",
   "words": [
     {
-      "word": "argue",
-      "pos": "verb",
-      "tr": "tartışmak, ağız kavgası etmek",
-      "definition": "To speak angrily because you disagree with someone.",
-      "example": "They argued about where to go for dinner.",
-      "tip": "argue ABOUT something / argue WITH someone"
+      "word": "afraid",
+      "tr": "korkmuş",
+      "definition": "Feeling fear.",
+      "example": "The child was afraid of the storm.",
+      "tip": ""
     },
     {
-      "word": "communicate",
-      "pos": "verb",
-      "tr": "iletişim kurmak, bilgi aktarmak",
-      "definition": "To give information by talking, writing, or another method.",
-      "example": "I communicated with Paul about his new ideas.",
-      "tip": "communicate WITH someone / communicate an idea"
+      "word": "agree",
+      "tr": "aynı fikirde olmak",
+      "definition": "To share an opinion.",
+      "example": "I agree with your suggestion.",
+      "tip": ""
     },
     {
-      "word": "crowd",
-      "pos": "noun",
-      "tr": "kalabalık",
-      "definition": "A large group of people gathered together.",
-      "example": "A large crowd gathered on the street.",
-      "tip": "a crowd OF people"
+      "word": "angry",
+      "tr": "kızgın",
+      "definition": "Feeling strong displeasure.",
+      "example": "He was angry about the delay.",
+      "tip": ""
     },
     {
-      "word": "depend",
-      "pos": "verb",
-      "tr": "bağlı olmak, güvenmek / ihtiyaç duymak",
-      "definition": "To need or rely on someone or something.",
-      "example": "Children depend on their parents for many things.",
-      "tip": "depend ON someone or something"
+      "word": "arrive",
+      "tr": "varmak",
+      "definition": "To reach a place.",
+      "example": "We arrived at the clinic early.",
+      "tip": ""
     },
     {
-      "word": "dish",
-      "pos": "noun",
-      "tr": "tabak; yemek",
-      "definition": "A plate, or food prepared and served as part of a meal.",
-      "example": "She put a clean white dish on the table.",
-      "tip": "a dish of soup; wash the dishes"
+      "word": "attack",
+      "tr": "saldırmak",
+      "definition": "To act violently against someone or something.",
+      "example": "The bird attacked the insect.",
+      "tip": ""
     },
     {
-      "word": "empty",
-      "pos": "adjective",
-      "tr": "boş",
-      "definition": "Having nothing inside.",
-      "example": "My gas tank was almost empty.",
-      "tip": "empty ↔ full"
+      "word": "bottom",
+      "tr": "alt kısım",
+      "definition": "The lowest part.",
+      "example": "Write your name at the bottom.",
+      "tip": ""
     },
     {
-      "word": "exact",
-      "pos": "adjective",
-      "tr": "tam, kesin, birebir",
-      "definition": "Completely correct or precise; not more or less than required.",
-      "example": "Please use the exact amount of sugar.",
-      "tip": "exact number / exact amount / exact time"
+      "word": "clever",
+      "tr": "zeki",
+      "definition": "Quick to understand or solve problems.",
+      "example": "She found a clever solution.",
+      "tip": ""
     },
     {
-      "word": "fresh",
-      "pos": "adjective",
-      "tr": "taze, yeni",
-      "definition": "Recently made, obtained, or produced; not stale.",
-      "example": "I just bought these oranges. They are very fresh.",
-      "tip": "fresh food; fresh air; fresh start"
+      "word": "cruel",
+      "tr": "zalim",
+      "definition": "Causing suffering deliberately.",
+      "example": "It is cruel to hurt animals.",
+      "tip": ""
     },
     {
-      "word": "gather",
-      "pos": "verb",
-      "tr": "toplamak, bir araya gelmek",
-      "definition": "To collect things or bring people together.",
-      "example": "Sam gathered some flowers for his mother.",
-      "tip": "gather information / gather together"
+      "word": "finally",
+      "tr": "sonunda",
+      "definition": "After a period of time.",
+      "example": "The bus finally arrived.",
+      "tip": ""
     },
     {
-      "word": "indicate",
-      "pos": "verb",
-      "tr": "göstermek, belirtmek, işaret etmek",
-      "definition": "To show, point to, or make something clear.",
-      "example": "He pointed to his eyes to indicate where he was hurt.",
-      "tip": "indicate that... / indicate a direction"
+      "word": "hide",
+      "tr": "saklamak",
+      "definition": "To keep something out of sight.",
+      "example": "Hide the key in a safe place.",
+      "tip": ""
+    },
+    {
+      "word": "hunt",
+      "tr": "avlamak, aramak",
+      "definition": "To search for or pursue.",
+      "example": "Owls hunt at night.",
+      "tip": ""
+    },
+    {
+      "word": "lot",
+      "tr": "çok miktar",
+      "definition": "A large amount or number.",
+      "example": "We learned a lot today.",
+      "tip": ""
+    },
+    {
+      "word": "middle",
+      "tr": "orta",
+      "definition": "The central part.",
+      "example": "Sit in the middle of the room.",
+      "tip": ""
+    },
+    {
+      "word": "moment",
+      "tr": "an",
+      "definition": "A short period of time.",
+      "example": "Wait a moment, please.",
+      "tip": ""
+    },
+    {
+      "word": "pleased",
+      "tr": "memnun",
+      "definition": "Feeling satisfaction.",
+      "example": "She was pleased with her score.",
+      "tip": ""
+    },
+    {
+      "word": "promise",
+      "tr": "söz vermek",
+      "definition": "To say firmly that you will do something.",
+      "example": "I promise to call tomorrow.",
+      "tip": ""
+    },
+    {
+      "word": "reply",
+      "tr": "yanıtlamak",
+      "definition": "To answer.",
+      "example": "Please reply to my message.",
+      "tip": ""
+    },
+    {
+      "word": "safe",
+      "tr": "güvenli",
+      "definition": "Protected from danger.",
+      "example": "Keep the medicine in a safe place.",
+      "tip": ""
+    },
+    {
+      "word": "trick",
+      "tr": "hile, numara",
+      "definition": "An action intended to deceive or surprise.",
+      "example": "He showed us a card trick.",
+      "tip": ""
+    },
+    {
+      "word": "well",
+      "tr": "iyi",
+      "definition": "In a good or satisfactory way.",
+      "example": "She speaks English well.",
+      "tip": ""
     }
   ],
   "grammar": [
@@ -160,39 +220,8 @@
     }
   ],
   "reading": {
-    "title": "A busy afternoon",
-    "text": "A large crowd gathered outside the station. People tried to communicate with the staff, but the information was not exact. A few passengers argued about the delay. The staff asked everyone to depend on the announcements and indicated a new platform. A café nearby served fresh food on clean dishes.",
-    "questions": [
-      {
-        "q": "Why did people gather outside the station?",
-        "a": [
-          "To buy fresh food",
-          "Because there was a delay",
-          "To meet the staff"
-        ],
-        "correct": 1,
-        "why": "The passage mentions passengers arguing about a delay."
-      },
-      {
-        "q": "What did the staff indicate?",
-        "a": [
-          "A new platform",
-          "An empty café",
-          "A dinner dish"
-        ],
-        "correct": 0,
-        "why": "The staff indicated a new platform."
-      },
-      {
-        "q": "Which word means 'a large group of people'?",
-        "a": [
-          "exact",
-          "crowd",
-          "depend"
-        ],
-        "correct": 1,
-        "why": "Crowd means a large group of people."
-      }
-    ]
+    "title": "A clever solution",
+    "text": "Mia was afraid of missing her bus. She arrived at the station and asked a worker for help. He replied that another bus would arrive soon. Finally, she reached her destination safely and was pleased.",
+    "questions": []
   }
 }
