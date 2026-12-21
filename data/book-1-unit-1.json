@@ -1,0 +1,198 @@
+{
+  "book": 1,
+  "unit": 1,
+  "title": "Unit 1 — Everyday communication",
+  "source_note": "Word entries are transcribed/paraphrased from the user's Book 1 PDF; Turkish glosses and practice prompts are original learning aids.",
+  "words": [
+    {
+      "word": "argue",
+      "pos": "verb",
+      "tr": "tartışmak, ağız kavgası etmek",
+      "definition": "To speak angrily because you disagree with someone.",
+      "example": "They argued about where to go for dinner.",
+      "tip": "argue ABOUT something / argue WITH someone"
+    },
+    {
+      "word": "communicate",
+      "pos": "verb",
+      "tr": "iletişim kurmak, bilgi aktarmak",
+      "definition": "To give information by talking, writing, or another method.",
+      "example": "I communicated with Paul about his new ideas.",
+      "tip": "communicate WITH someone / communicate an idea"
+    },
+    {
+      "word": "crowd",
+      "pos": "noun",
+      "tr": "kalabalık",
+      "definition": "A large group of people gathered together.",
+      "example": "A large crowd gathered on the street.",
+      "tip": "a crowd OF people"
+    },
+    {
+      "word": "depend",
+      "pos": "verb",
+      "tr": "bağlı olmak, güvenmek / ihtiyaç duymak",
+      "definition": "To need or rely on someone or something.",
+      "example": "Children depend on their parents for many things.",
+      "tip": "depend ON someone or something"
+    },
+    {
+      "word": "dish",
+      "pos": "noun",
+      "tr": "tabak; yemek",
+      "definition": "A plate, or food prepared and served as part of a meal.",
+      "example": "She put a clean white dish on the table.",
+      "tip": "a dish of soup; wash the dishes"
+    },
+    {
+      "word": "empty",
+      "pos": "adjective",
+      "tr": "boş",
+      "definition": "Having nothing inside.",
+      "example": "My gas tank was almost empty.",
+      "tip": "empty ↔ full"
+    },
+    {
+      "word": "exact",
+      "pos": "adjective",
+      "tr": "tam, kesin, birebir",
+      "definition": "Completely correct or precise; not more or less than required.",
+      "example": "Please use the exact amount of sugar.",
+      "tip": "exact number / exact amount / exact time"
+    },
+    {
+      "word": "fresh",
+      "pos": "adjective",
+      "tr": "taze, yeni",
+      "definition": "Recently made, obtained, or produced; not stale.",
+      "example": "I just bought these oranges. They are very fresh.",
+      "tip": "fresh food; fresh air; fresh start"
+    },
+    {
+      "word": "gather",
+      "pos": "verb",
+      "tr": "toplamak, bir araya gelmek",
+      "definition": "To collect things or bring people together.",
+      "example": "Sam gathered some flowers for his mother.",
+      "tip": "gather information / gather together"
+    },
+    {
+      "word": "indicate",
+      "pos": "verb",
+      "tr": "göstermek, belirtmek, işaret etmek",
+      "definition": "To show, point to, or make something clear.",
+      "example": "He pointed to his eyes to indicate where he was hurt.",
+      "tip": "indicate that... / indicate a direction"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Present Simple",
+      "level": "A1",
+      "rule": "Alışkanlıklar, genel doğrular ve düzenli durumlar için kullanılır.",
+      "form": "I/You/We/They + V1 · He/She/It + V-s",
+      "example": "She communicates clearly. / They depend on their parents.",
+      "signal": "usually, often, every day, always",
+      "trap": "He/She/It öznesinde olumlu cümlede fiile -s/-es gelir."
+    },
+    {
+      "title": "Present Continuous",
+      "level": "A1",
+      "rule": "Konuşma anında devam eden veya geçici durumları anlatır.",
+      "form": "am/is/are + V-ing",
+      "example": "The crowd is gathering outside.",
+      "signal": "now, at the moment, currently",
+      "trap": "Durum fiilleri (know, believe, need) genellikle continuous kullanılmaz."
+    },
+    {
+      "title": "Past Simple",
+      "level": "A2",
+      "rule": "Geçmişte başlayıp bitmiş olayları anlatır.",
+      "form": "V2 · did not + V1 · Did + subject + V1?",
+      "example": "They argued yesterday.",
+      "signal": "yesterday, last week, ago, in 2020",
+      "trap": "Did kullanıldığında ana fiil yalın hâle döner."
+    },
+    {
+      "title": "Present Perfect",
+      "level": "B1",
+      "rule": "Geçmişteki olayın bugünkü sonucu/deneyimi veya tamamlanmamış zamanla ilişkisini anlatır.",
+      "form": "have/has + V3",
+      "example": "I have gathered enough information.",
+      "signal": "already, yet, just, ever, never, since, for",
+      "trap": "Kesin bitmiş geçmiş zaman ifadesiyle genellikle Past Simple kullanılır."
+    },
+    {
+      "title": "Modals: must / have to / should",
+      "level": "B1",
+      "rule": "Zorunluluk, gereklilik ve tavsiye bildirir.",
+      "form": "modal + V1",
+      "example": "You should communicate clearly. / We must be exact.",
+      "signal": "obligation, advice, necessity",
+      "trap": "Modal sonrasında fiil -s veya to almaz; have to istisna yapılıdır."
+    },
+    {
+      "title": "Conditionals 0–1",
+      "level": "B1",
+      "rule": "Genel gerçek ve gerçekleşmesi mümkün gelecek koşullarını anlatır.",
+      "form": "Zero: If + present, present. First: If + present, will + V1.",
+      "example": "If the tank is empty, the car stops. / If it rains, we will stay home.",
+      "signal": "if, unless, provided that",
+      "trap": "First conditional if-clause içinde genellikle will kullanılmaz."
+    },
+    {
+      "title": "Passive Voice",
+      "level": "B1–B2",
+      "rule": "Eylemi yapan değil, eylemden etkilenen önemliyse kullanılır.",
+      "form": "be + V3",
+      "example": "The information is communicated by email.",
+      "signal": "by + agent (gerektiğinde)",
+      "trap": "Zamanı be yardımcı fiili taşır; ana fiil V3 kalır."
+    },
+    {
+      "title": "Relative Clauses",
+      "level": "B2",
+      "rule": "Bir ismi who/which/that/whose/where ile açıklar.",
+      "form": "noun + relative pronoun + clause",
+      "example": "The dish that she prepared was fresh.",
+      "signal": "who (people), which (things), where (places)",
+      "trap": "Defining relative clause'da zamir nesneyse çoğu zaman düşürülebilir."
+    }
+  ],
+  "reading": {
+    "title": "A busy afternoon",
+    "text": "A large crowd gathered outside the station. People tried to communicate with the staff, but the information was not exact. A few passengers argued about the delay. The staff asked everyone to depend on the announcements and indicated a new platform. A café nearby served fresh food on clean dishes.",
+    "questions": [
+      {
+        "q": "Why did people gather outside the station?",
+        "a": [
+          "To buy fresh food",
+          "Because there was a delay",
+          "To meet the staff"
+        ],
+        "correct": 1,
+        "why": "The passage mentions passengers arguing about a delay."
+      },
+      {
+        "q": "What did the staff indicate?",
+        "a": [
+          "A new platform",
+          "An empty café",
+          "A dinner dish"
+        ],
+        "correct": 0,
+        "why": "The staff indicated a new platform."
+      },
+      {
+        "q": "Which word means 'a large group of people'?",
+        "a": [
+          "exact",
+          "crowd",
+          "depend"
+        ],
+        "correct": 1,
+        "why": "Crowd means a large group of people."
+      }
+    ]
+  }
+}
