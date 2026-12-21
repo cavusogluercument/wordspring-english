@@ -1,26 +1,28 @@
 # WordSpring
 
-WordSpring, Türkçe arayüzlü bir İngilizce öğrenme platformu prototipidir.
+Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme uygulaması. Hedef; kelime öğrenimini grammar, reading, listening, writing ve speaking becerileriyle bir araya getiren modüler bir öğrenme alanı oluşturmaktır.
 
-## Şu an çalışanlar
-- Mobil uyumlu tek sayfalı arayüz
-- Kelime defteri ve arama
-- İngilizce telaffuz (tarayıcı Speech Synthesis)
-- Flashcard / aktif hatırlama pratiği
-- Öğrenildi işaretleme ve tarayıcıda ilerleme saklama (localStorage)
-- Altı kitap için öğrenme alanı iskeleti
+## Çalıştırma
+- Depoyu klonlayın veya ZIP olarak indirin.
+- `index.html` dosyasını güncel bir tarayıcıda açın.
+- Temel arayüz ve yerel ilerleme takibi için derleme adımı gerekmez.
 
-## İçerik durumu
-Bu ilk GitHub sürümünde 30 örnek hedef kelime bulunur. Altı kitabın tüm hedef kelimeleri, ünite metinleri, okuma parçaları ve sınavları henüz aktarılmamıştır. Bunlar kaynak PDF'ler doğrulanarak aşamalı eklenecektir.
+## Modüller
+- **Genel bakış:** çalışma panosu ve modül navigasyonu.
+- **Kitaplar / üniteler:** altı kitap ve ünite gezinme iskeleti.
+- **Kelime çalışma:** kelime kartı, tarayıcı seslendirmesi, kişisel anlam/not ve öğrenildi işaretleme.
+- **Pratik merkezi:** flashcard, yazım, dinleme ve çoktan seçmeli pratik girişleri.
+- **Grammar, Reading, Listening, Writing, Speaking:** modül giriş ekranları ve öğrenme hedefleri. Ayrıntılı konu içerikleri ve kapsamlı alıştırma bankaları geliştirme aşamasındadır.
+- **Tekrar sistemi, kelime defteri, çalışma planı ve ilerleme:** yerel kullanıcı takibi.
 
-## Ses dosyaları
-Volume 5 ve Volume 6 için kullanıcı tarafından sağlanan ZIP arşivleri çalışma alanında incelendi. Kaynak ses kayıtları telif ve depo boyutu nedeniyle bu herkese açık depoya eklenmedi. Ses modülü için lisans/dağıtım izni netleştikten sonra entegrasyon yapılabilir.
-
-## Yerel çalıştırma
-`index.html` dosyasını güncel bir tarayıcıda açın. Harici sunucu gerekmez.
+## Veri ve gizlilik
+İlerleme ve notlar tarayıcının `localStorage` alanında saklanır. Sunucuya gönderilmez. Tarayıcı verileri silinirse bu bilgiler de silinebilir.
 
 ## GitHub Pages
-Workflow, `main` dalına her push yapıldığında statik siteyi yayınlamayı dener. İlk yayın için GitHub'da **Settings → Pages → Build and deployment → Source → GitHub Actions** seçilmelidir.
+`.github/workflows/pages.yml` GitHub Actions ile statik site dağıtımı yapar. Repository Settings → Pages bölümünde Source değerini **GitHub Actions** olarak seçin. Ardından Actions sekmesinden dağıtım sonucunu kontrol edin.
 
-## Telif
-Kitapların PDF kopyaları veya izinsiz dağıtılabilecek ses kayıtları bu depoya eklenmez. Yalnızca özgün uygulama kodu ve yayınlama hakkı bulunan eğitim materyalleri yayımlanır.
+## İçerik ve telif
+Telif hakkı korunan kitap PDF'leri veya ses dosyaları depoya eklenmez. Kelime verisi ve eğitim materyalleri yalnızca uygun kullanım hakkı bulunan kaynaklardan veya özgün hazırlanmış içeriklerden eklenmelidir.
+
+## Durum
+Bu sürüm bir MVP / arayüz prototipidir; tüm kitapların tam kelime listeleri, kitap açıklamaları, özgün okuma-dinleme materyalleri, ayrıntılı grammar müfredatı ve kapsamlı değerlendirme sistemi henüz tamamlanmamıştır.
