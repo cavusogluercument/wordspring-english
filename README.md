@@ -1,23 +1,26 @@
 # WordSpring
 
-Türkçe arayüzlü İngilizce öğrenme ve kelime çalışma platformu.
+WordSpring, Türkçe arayüzlü bir İngilizce öğrenme platformu prototipidir.
 
-## Hedef
-A1–C1 seviyelerinde kelime, dilbilgisi, okuma, dinleme, yazma ve konuşma becerilerini tek yerde çalıştırmak. İlk içerik odağı **4000 Essential English Words** serisinin altı kitabı ve 30 ünitesidir.
+## Şu an çalışanlar
+- Mobil uyumlu tek sayfalı arayüz
+- Kelime defteri ve arama
+- İngilizce telaffuz (tarayıcı Speech Synthesis)
+- Flashcard / aktif hatırlama pratiği
+- Öğrenildi işaretleme ve tarayıcıda ilerleme saklama (localStorage)
+- Altı kitap için öğrenme alanı iskeleti
 
-## Planlanan modüller
-- Kelime kartları, arama ve kişisel notlar
-- Telaffuz dinleme ve dinleme/yazım egzersizleri
-- Çoktan seçmeli testler ve aralıklı tekrar
-- Günlük hedefler ve ilerleme takibi
-- Grammar, reading, listening, writing ve speaking dersleri
-- YDS / YÖKDİL akademik İngilizce çalışma alanı
+## İçerik durumu
+Bu ilk GitHub sürümünde 30 örnek hedef kelime bulunur. Altı kitabın tüm hedef kelimeleri, ünite metinleri, okuma parçaları ve sınavları henüz aktarılmamıştır. Bunlar kaynak PDF'ler doğrulanarak aşamalı eklenecektir.
 
-## Geliştirme durumu
-Bu depo ilk kurulum aşamasındadır. Uygulama kaynak dosyaları ve içerik verisi ayrıca eklenecektir.
+## Ses dosyaları
+Volume 5 ve Volume 6 için kullanıcı tarafından sağlanan ZIP arşivleri çalışma alanında incelendi. Kaynak ses kayıtları telif ve depo boyutu nedeniyle bu herkese açık depoya eklenmedi. Ses modülü için lisans/dağıtım izni netleştikten sonra entegrasyon yapılabilir.
+
+## Yerel çalıştırma
+`index.html` dosyasını güncel bir tarayıcıda açın. Harici sunucu gerekmez.
 
 ## GitHub Pages
-GitHub Actions iş akışı `main` dalına yapılan push sonrasında Pages dağıtımını çalıştıracak şekilde hazırlanmıştır. Repository Settings → Pages bölümünde **GitHub Actions** kaynağını seçin.
+Workflow, `main` dalına her push yapıldığında statik siteyi yayınlamayı dener. İlk yayın için GitHub'da **Settings → Pages → Build and deployment → Source → GitHub Actions** seçilmelidir.
 
 ## Telif
-Telif hakkı bulunan ders kitaplarının PDF kopyaları depoya eklenmez. Yalnızca özgün uygulama kodu ve uygun kullanım hakkına sahip eğitim verileri yayımlanır.
+Kitapların PDF kopyaları veya izinsiz dağıtılabilecek ses kayıtları bu depoya eklenmez. Yalnızca özgün uygulama kodu ve yayınlama hakkı bulunan eğitim materyalleri yayımlanır.
