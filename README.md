@@ -2,7 +2,7 @@
 
 Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırlık uygulaması.
 
-**Sürüm: v0.91 — YDS / YÖKDİL Master Academy**
+**Sürüm: v0.93 — Medical English Academy**
 
 ## İçerik ve özellikler
 
@@ -68,3 +68,7 @@ Settings → Pages → Source: GitHub Actions seçilerek dağıtım yapılandır
 
 ### Master Academy v0.91
 YDS/YÖKDİL seçimi, alan ve 70–100 hedef puanı, hedef altındaki ölçülmüş kategoriler, adaptif tekrar ve süreli pratik. Mevcut özgün soru bankasını kullanır; resmi sınav simülasyonu veya AI soru üretimi değildir.
+
+
+### Medical English Academy
+24 bilingual terms, 8 paediatric history questions, 6 original quiz questions and local progress tracking. Language education only.
