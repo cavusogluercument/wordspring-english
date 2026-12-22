@@ -1,7 +1,8 @@
 const fs=require('node:fs');const assert=require('node:assert/strict');const html=fs.readFileSync('index.html','utf8');const script=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(x=>x[1]).join('\n');const nodes=new Map();const document={querySelector(k){if(!nodes.has(k))nodes.set(k,{innerHTML:'',textContent:'',value:'',style:{},classList:{add(){},remove(){},toggle(){}},addEventListener(){},querySelectorAll(){return []}});return nodes.get(k)},querySelectorAll(){return []},getElementById(k){return this.querySelector('#'+k)}};const localStorage={getItem(){return null},setItem(){}};const run=new Function('document','localStorage','fetch','window','assert',script+`
-const pages=['masterAcademy','phraseAcademy','wordFormation','advancedGrammar','sentenceAcademy','clozeAcademy','paragraphAcademy','translation','connectors','academic','placement','exam','home','books','units','vocab','practice','grammar','reading','listening','writing','speaking','review','dictionary','plan','progress'];
+const pages=['smartLearning','engineeringAcademy','medicalAcademy','mistakeAcademy','masterAcademy','phraseAcademy','wordFormation','advancedGrammar','sentenceAcademy','clozeAcademy','paragraphAcademy','translation','connectors','academic','placement','exam','home','books','units','vocab','practice','grammar','reading','listening','writing','speaking','review','dictionary','plan','progress'];
 for(const p of pages){page=p;render();assert.ok(document.querySelector('#content').innerHTML.length,p);}
 assert.ok(examQuestions.length>=80);
+assert.equal(smartTasks().reduce((s,t)=>s+t.minutes,0),smartMinutes());
 assert.equal(masterSettings().target,70);
 page='masterAcademy';render();assert.match(document.querySelector('#content').innerHTML,/56 doğru/);
 for(const q of examQuestions){assert.ok(Number.isInteger(q.c)&&q.c>=0&&q.c<q.a.length,q.q);}
