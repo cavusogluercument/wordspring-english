@@ -2,7 +2,7 @@
 
 Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırlık uygulaması.
 
-**Sürüm: v0.84 — Interactive Cloze Practice Lab**
+**Sürüm: v0.85 — Vocabulary Intelligence**
 
 ## İçerik ve özellikler
 
@@ -15,6 +15,7 @@ Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırl
 | Connectors Academy | 34 bağlayıcı ifade, 8 kategori, 12 açıklamalı alıştırma |
 | Cloze Test Academy | Bağlam içinde boşluk doldurma; bağlaç, relative clause, zaman ve anlam ilişkisi soruları; açıklamalı cevaplar |
 | Cloze Practice Lab | B1–C2 filtreleri, etkileşimli çoktan seçmeli pratik, anlık açıklama, yanlış soru listesi ve yerel başarı takibi |
+| Vocabulary Intelligence | 30 akademik kelime; İngilizce tanım, Türkçe anlam, eş/zıt anlam, kelime ailesi, akademik örnek, arama, kelime testi ve yerel tekrar listesi |
 | Paragraph Academy | Paragraf tamamlama, ana fikir ve paragraf bütünlüğü odaklı özgün alıştırmalar |
 | YDS / YÖKDİL | 200 merkezi özgün soru, ek akademi alıştırmaları |
 | Deneme | 20/40/80 karma soru; 80 soruluk eğitim profili, 180 dakika |
