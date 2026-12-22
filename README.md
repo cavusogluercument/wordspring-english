@@ -2,7 +2,7 @@
 
 Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırlık uygulaması.
 
-**Sürüm: v0.89 — Writing & Grammar Intelligence**
+**Sürüm: v0.90 — Personal Learning Intelligence**
 
 ## İçerik ve özellikler
 
@@ -25,6 +25,7 @@ Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırl
 | Reading / Listening | Seviye bazlı özgün metinler, tarayıcı seslendirmesi |
 | Writing / Speaking | Yazma görevleri, yerel taslaklar, desteklenen tarayıcılarda konuşma tanıma |
 | Writing & Grammar Intelligence | 8 gramer konu rehberi, 12 açıklamalı çoktan seçmeli soru, A2–C1 yazma görevleri, yerel taslak kaydı ve temel kelime/cümle göstergeleri |
+| Personal Learning Intelligence | Ana ilerleme verileriyle kişisel panel, günlük hedef, aktif seri, son 7 gün etkinliği, konu yeterliliği, zayıf konu önerisi ve modül bazlı kayıt özeti |
 | Tekrar | Aralıklı tekrar, adaptif soru seçimi, yanlış ve boş sorular |
 | Planlama | Günlük hedef, sınav tarihi, zayıf kategori önerileri |
 | Analitik | Deneme geçmişi, 7/30 günlük rapor, kategori performansı |
