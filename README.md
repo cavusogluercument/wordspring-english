@@ -1,34 +1,55 @@
-# WordSpring
+# WordSpring English
 
-Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme uygulaması. Kelime öğrenimini grammar, reading, listening, writing ve speaking becerileriyle bir araya getiren modüler bir çalışma alanı.
+Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırlık uygulaması.
 
-## Çalıştırma
-1. Depoyu klonlayın veya ZIP olarak indirin.
-2. `index.html` dosyasını güncel bir tarayıcıda açın.
-3. Kelime dersi JSON dosyasını yüklemek için dosyayı bir statik web sunucusu üzerinden açmanız önerilir; örneğin `python -m http.server 8000`.
+**Sürüm: v0.78 — Grammar Mastery Expansion**
 
-## Mevcut çalışan özellikler
-- Ana panel ve modül navigasyonu.
-- Altı kitap / 30 ünite gezinme iskeleti.
-- Book 1 Unit 1 için 10 kelimelik kaynaklı ders: Türkçe karşılık, İngilizce tanım, örnek cümle, kullanım ipucu ve tarayıcı telaffuzu.
-- Kelimeyi öğrendim olarak işaretleme ve kişisel not saklama.
-- Book 1 Unit 1 kelimelerinden 10 soruluk Türkçe anlam testi ve puan kaydı.
-- Grammar modülünde sekiz temel konu özeti.
-- Reading modülünde özgün metin ve açıklamalı çoktan seçmeli sorular.
-- Listening / Writing / Speaking için çalışma görevleri.
-- Kelime defteri, tekrar havuzu, kişisel çalışma hedefi ve ilerleme göstergeleri.
+## İçerik ve özellikler
 
-## İçerik kapsamı ve sınırlamalar
-Bu depo bir MVP'dir. Şu an yalnızca Book 1 Unit 1'in kelime verisi ayrıntılı olarak eklenmiştir. Diğer üniteler, altı kitabın tüm kelimeleri, kapsamlı özgün okuma/dinleme içerikleri, seviye bazlı tam grammar müfredatı, gerçek konuşma değerlendirmesi, kullanıcı hesabı ve bulut senkronizasyonu henüz tamamlanmamıştır. Modül menüsünde görünmeleri bu içeriklerin tamamlandığı anlamına gelmez.
+| Modül | Mevcut kapsam |
+| --- | --- |
+| Temel kelime | 6 kitap, 180 ünite, 3595 kelime kaydı (kaynak karşılaştırması tamamlanmadı) |
+| Akademik kelime | 117 benzersiz kayıt, 117 otomatik bağlam sorusu |
+| Grammar | A1–C2, 43 konu ve 43 temel alıştırma |
+| YDS / YÖKDİL | 200 merkezi özgün soru, ek akademi alıştırmaları |
+| Deneme | 20/40/80 karma soru; 80 soruluk eğitim profili, 180 dakika |
+| Reading / Listening | Seviye bazlı özgün metinler, tarayıcı seslendirmesi |
+| Writing / Speaking | Yazma görevleri, yerel taslaklar, desteklenen tarayıcılarda konuşma tanıma |
+| Tekrar | Aralıklı tekrar, adaptif soru seçimi, yanlış ve boş sorular |
+| Planlama | Günlük hedef, sınav tarihi, zayıf kategori önerileri |
+| Analitik | Deneme geçmişi, 7/30 günlük rapor, kategori performansı |
 
-## Veri ve gizlilik
-Öğrenme işaretleri, notlar ve hedefler tarayıcının `localStorage` alanında saklanır; sunucuya gönderilmez. Tarayıcı verileri temizlenirse yerel kayıtlar kaybolabilir.
+## Kurulum
 
-## GitHub Pages
-`.github/workflows/pages.yml` statik siteyi GitHub Actions ile yayımlamak için kullanılır. Repository Settings → Pages bölümünde Source olarak **GitHub Actions** seçilmelidir. Dağıtımın başarılı olduğunu Actions sekmesinden doğrulayın.
+```bash
+git clone https://github.com/cavusogluercument/wordspring-english.git
+cd wordspring-english
+python -m http.server 8000
+```
+
+Tarayıcıda http://localhost:8000 adresini açın. Harici paket kurulumu gerekmez.
+
+## Test
+
+```bash
+node tests/smoke.cjs
+```
+
+GitHub Actions smoke ve Pages iş akışları depoda bulunur. Son iş akışı sonuçlarını Actions sekmesinden kontrol edin. Son gramer güncellemesinde JavaScript çalışma zamanı, konu/alıştırma eşleşmesi ve C2 görünümü simüle edilmiş DOM ortamında doğrulandı; tam tarayıcı testi yapılmadı.
+
+## Gizlilik ve sınırlamalar
+
+- İlerleme, notlar ve sınav kayıtları localStorage alanında saklanır. Tarayıcı verileri silinirse kaybolabilir; kullanıcı hesabı ve bulut eşitleme yoktur.
+- Sınav kotaları eğitim amaçlıdır; resmî ÖSYM dağılımı olarak doğrulanmamıştır. 100 puan bir hedeftir, garanti değildir.
+- Kelime çevirileri ve soru çözümlerinin kapsamı eşit değildir; kaynak doğrulaması ve bağımsız dil incelemesi sürmektedir.
+- C2 kapsamı başlangıç niteliğindedir; tam CEFR müfredatı değildir.
+- Konuşma tanıma tarayıcı desteğine bağlıdır; telaffuzun klinik veya uzman değerlendirmesi değildir.
+- Kitap PDF ve telifli ses dosyaları yayımlanmaz.
 
 ## Ekran görüntüleri
-`docs/screenshots/module-overview.svg` modül arayüzünün vektörel tasarım önizlemesidir; tüm sayfaların tarayıcıdan alınmış gerçek ekran görüntüsü değildir.
 
-## Telif
-Telif hakkı korunan kitap PDF'leri veya ses dosyaları depoya eklenmez. Yalnızca uygun kullanım hakkına sahip veya özgün hazırlanmış içerikler yayımlanmalıdır.
+[Modül tasarım önizlemesi](docs/screenshots/module-overview.svg) — vektörel önizleme, gerçek tarayıcı ekran görüntüsü değildir. Güncel modüllerin gerçek ekran görüntüleri henüz eklenmedi.
+
+## GitHub Pages
+
+Settings → Pages → Source: GitHub Actions seçilerek dağıtım yapılandırılabilir. Canlı dağıtım durumu Actions üzerinden doğrulanmalıdır.
