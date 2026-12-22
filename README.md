@@ -2,7 +2,7 @@
 
 Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırlık uygulaması.
 
-**Sürüm: v0.87 — Listening & Pronunciation Academy**
+**Sürüm: v0.88 — Speaking & Pronunciation Coach**
 
 ## İçerik ve özellikler
 
@@ -18,6 +18,7 @@ Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırl
 | Vocabulary Intelligence | 30 akademik kelime; İngilizce tanım, Türkçe anlam, eş/zıt anlam, kelime ailesi, akademik örnek, arama, kelime testi ve yerel tekrar listesi |
 | Smart Vocabulary Trainer | 30 kelimelik günlük çalışma havuzu, aralıklı tekrar, günlük hedef, örnek cümle, kişisel cümle yazma alanı ve tarayıcı destekli telaffuz |
 | Listening & Pronunciation Academy | A1–C2 dinleme metinleri, tarayıcı seslendirmesi, hız ayarı, dictation alanı, metin/çeviri açma ve yaklaşık kelime eşleşmesi kontrolü |
+| Speaking & Pronunciation Coach | A1–C1 rol yapma senaryoları, doktor-hasta diyalogları, konuşma kalıpları, isteğe bağlı tarayıcı mikrofon tanıma ve yazılı pratik |
 | Paragraph Academy | Paragraf tamamlama, ana fikir ve paragraf bütünlüğü odaklı özgün alıştırmalar |
 | YDS / YÖKDİL | 200 merkezi özgün soru, ek akademi alıştırmaları |
 | Deneme | 20/40/80 karma soru; 80 soruluk eğitim profili, 180 dakika |
