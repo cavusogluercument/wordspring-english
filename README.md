@@ -2,7 +2,7 @@
 
 Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırlık uygulaması.
 
-**Sürüm: v0.93 — Medical English Academy**
+**Sürüm: v0.94 — Academic & Engineering English**
 
 ## İçerik ve özellikler
 
@@ -72,3 +72,7 @@ YDS/YÖKDİL seçimi, alan ve 70–100 hedef puanı, hedef altındaki ölçülm�
 
 ### Medical English Academy
 24 bilingual terms, 8 paediatric history questions, 6 original quiz questions and local progress tracking. Language education only.
+
+
+### Academic & Engineering English
+20 bilingual technical terms, five paper-section guides, three interview prompts, saved abstract draft and YÖKDİL Fen practice.
