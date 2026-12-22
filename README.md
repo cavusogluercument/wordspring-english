@@ -2,7 +2,7 @@
 
 Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırlık uygulaması.
 
-**Sürüm: v0.80 — Grammar Deep Learning II**
+**Sürüm: v0.81 — Tense Mastery Academy**
 
 ## İçerik ve özellikler
 
@@ -11,6 +11,7 @@ Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırl
 | Temel kelime | 6 kitap, 180 ünite, 3595 kelime kaydı (kaynak karşılaştırması tamamlanmadı) |
 | Akademik kelime | 117 benzersiz kayıt, 117 otomatik bağlam sorusu |
 | Grammar | A1–C2, 43 konu, 43 temel alıştırma, 43 ayrıntılı konu kartı |
+| Tense Academy | 12 zaman/görünüş yapısı, karşılaştırmalı tablo, 12 açıklamalı alıştırma |
 | YDS / YÖKDİL | 200 merkezi özgün soru, ek akademi alıştırmaları |
 | Deneme | 20/40/80 karma soru; 80 soruluk eğitim profili, 180 dakika |
 | Reading / Listening | Seviye bazlı özgün metinler, tarayıcı seslendirmesi |
