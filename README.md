@@ -2,7 +2,7 @@
 
 Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırlık uygulaması.
 
-**Sürüm: v0.90 — Personal Learning Intelligence**
+**Sürüm: v0.91 — YDS / YÖKDİL Master Academy**
 
 ## İçerik ve özellikler
 
@@ -64,3 +64,7 @@ GitHub Actions smoke ve Pages iş akışları depoda bulunur. Son iş akışı s
 ## GitHub Pages
 
 Settings → Pages → Source: GitHub Actions seçilerek dağıtım yapılandırılabilir. Canlı dağıtım durumu Actions üzerinden doğrulanmalıdır.
+
+
+### Master Academy v0.91
+YDS/YÖKDİL seçimi, alan ve 70–100 hedef puanı, hedef altındaki ölçülmüş kategoriler, adaptif tekrar ve süreli pratik. Mevcut özgün soru bankasını kullanır; resmi sınav simülasyonu veya AI soru üretimi değildir.
