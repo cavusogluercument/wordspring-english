@@ -2,7 +2,7 @@
 
 Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırlık uygulaması.
 
-**Sürüm: v0.88 — Speaking & Pronunciation Coach**
+**Sürüm: v0.89 — Writing & Grammar Intelligence**
 
 ## İçerik ve özellikler
 
@@ -24,6 +24,7 @@ Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırl
 | Deneme | 20/40/80 karma soru; 80 soruluk eğitim profili, 180 dakika |
 | Reading / Listening | Seviye bazlı özgün metinler, tarayıcı seslendirmesi |
 | Writing / Speaking | Yazma görevleri, yerel taslaklar, desteklenen tarayıcılarda konuşma tanıma |
+| Writing & Grammar Intelligence | 8 gramer konu rehberi, 12 açıklamalı çoktan seçmeli soru, A2–C1 yazma görevleri, yerel taslak kaydı ve temel kelime/cümle göstergeleri |
 | Tekrar | Aralıklı tekrar, adaptif soru seçimi, yanlış ve boş sorular |
 | Planlama | Günlük hedef, sınav tarihi, zayıf kategori önerileri |
 | Analitik | Deneme geçmişi, 7/30 günlük rapor, kategori performansı |
