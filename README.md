@@ -2,7 +2,7 @@
 
 Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırlık uygulaması.
 
-**Sürüm: v0.95 — Smart Learning System**
+**Sürüm: v0.96 — Responsive UI**
 
 ## İçerik ve özellikler
 
@@ -80,3 +80,7 @@ YDS/YÖKDİL seçimi, alan ve 70–100 hedef puanı, hedef altındaki ölçülm�
 
 ### Smart Learning System
 Daily 15–120 minute planner, manual task completion, seven-day tracking, existing vocabulary and mistake review counts, adaptive exam and four-skill shortcuts.
+
+
+### Responsive UI v0.96
+Collapsible mobile navigation, scrollable desktop sidebar, 44px minimum button height, responsive answer layout and keyboard focus indicators. Device testing pending.
