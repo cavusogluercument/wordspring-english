@@ -4,7 +4,7 @@ const assert=require('node:assert/strict');
 const source=fs.readFileSync('personal-learning-intelligence.js','utf8');
 const nodes=new Map();
 function node(id){if(!nodes.has(id))nodes.set(id,{id,innerHTML:'',textContent:'',classList:{add(){},remove(){}},addEventListener(type,fn){this['on_'+type]=fn;},querySelectorAll(){return[];},appendChild(child){this.children=(this.children||[]).concat(child);}});return nodes.get(id);}
-const document={getElementById:node,querySelectorAll(){return[];}};
+const document={getElementById(id){return id==='personal-learning-nav'?(nav.children||[]).find(x=>x.id===id)||null:node(id);},createElement(){return node('created-'+nodes.size);},querySelectorAll(){return[];}};
 const nav=node('nav'),root=node('content');
 const store={
 'ws-cloze-lab-v1':JSON.stringify({attempted:10,correct:7}),
@@ -19,7 +19,7 @@ const context={document,localStorage,window:{WordSpringBridge:bridge},Date,Math,
 vm.runInNewContext(source,context);
 assert.ok(nav.children&&nav.children.some(x=>x.id==='personal-learning-nav'),'navigation entry added');
 nav.children.find(x=>x.id==='personal-learning-nav').on_click();
-assert.match(root.innerHTML,/Personal Learning Intelligence/);
+assert.match(node('title').textContent,/Personal Learning Intelligence/);
 assert.match(root.innerHTML,/42/);
 assert.match(root.innerHTML,/Grammar/);
 assert.match(root.innerHTML,/Reading/);
