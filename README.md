@@ -2,7 +2,7 @@
 
 Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırlık uygulaması.
 
-**Sürüm: v0.94 — Academic & Engineering English**
+**Sürüm: v0.95 — Smart Learning System**
 
 ## İçerik ve özellikler
 
@@ -76,3 +76,7 @@ YDS/YÖKDİL seçimi, alan ve 70–100 hedef puanı, hedef altındaki ölçülm�
 
 ### Academic & Engineering English
 20 bilingual technical terms, five paper-section guides, three interview prompts, saved abstract draft and YÖKDİL Fen practice.
+
+
+### Smart Learning System
+Daily 15–120 minute planner, manual task completion, seven-day tracking, existing vocabulary and mistake review counts, adaptive exam and four-skill shortcuts.
