@@ -91,3 +91,9 @@ Collapsible mobile navigation, scrollable desktop sidebar, 44px minimum button h
 - `data/english-turkish-1000.js`: 709 unique English headwords extracted from `appsinacup/polyglot-dictionaries` (`1000_words/words_tr.csv`), a Wiktionary-derived dataset.
 - Both are loaded into the shared vocabulary, dictionary search and spaced-repetition pool. The CI smoke test loads the dictionaries and requires at least 4,000 unique single-word headwords after deduplication.
 - Some translations are source-provided or curated and may need contextual editorial review. CEFR levels are not assigned to all imported words.
+
+
+### CEFR and example sentence enrichment
+- `data/vocabulary-enrichment.js` adds curated CEFR labels and bilingual English–Turkish example sentences for 60 high-value YDS/YÖKDİL, medical and engineering headwords.
+- The dictionary detail cards display the CEFR estimate, English example and Turkish translation for enriched entries. The label is an editorial estimate, not an official Oxford/CEFR classification.
+- CI checks that the enrichment dataset loads and that the `diagnosis` entry has a B2 label and bilingual example.
