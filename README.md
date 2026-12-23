@@ -128,3 +128,5 @@ The [Visual module audit workflow](https://github.com/cavusogluercument/wordspri
 - Ana ekran: ölçülen doğruluk oranına dayalı kaba puan tahmini, 8 soru tipinde çalışma, sınav geri sayımı ve taktikler.
 - `data/yokdil-fen-set1.js`: resmî soru tipi dağılımında 80 özgün soruluk Fen denemesi (ÖSYM sorusu değildir; yapay zekâ ile hazırlanmıştır, uzman incelemesinden geçmemiştir).
 - Telefonda alt gezinme çubuğu ve her ekranda tek soru gösteren deneme görünümü.
+- YDS modu: `data/yds-set1.js` içinde YDS dağılımında 80 özgün soru (aynı uyarılar geçerli).
+- Pomodoro: 25/5/15 dakika (ayarlanabilir), sayfa yenilense de süren zamanlayıcı.
