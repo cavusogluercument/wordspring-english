@@ -113,3 +113,6 @@ Collapsible mobile navigation, scrollable desktop sidebar, 44px minimum button h
 
 ### Progress backup
 The Yedekleme menu exports the main local progress database as versioned JSON and restores it after validation and confirmation. Restore replaces main progress; separate module storage is not included. No cloud upload is performed.
+
+### Visual module audit
+The [Visual module audit workflow](https://github.com/cavusogluercument/wordspring-english/actions/workflows/visual-audit.yml) captures desktop and mobile screenshots of navigation modules and uploads PNGs and a JSON report as a downloadable artifact. It checks horizontal overflow, empty content and JavaScript errors; visual design quality still requires human review.
