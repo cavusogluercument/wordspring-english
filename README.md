@@ -97,3 +97,11 @@ Collapsible mobile navigation, scrollable desktop sidebar, 44px minimum button h
 - `data/vocabulary-enrichment.js` adds curated CEFR labels and bilingual English–Turkish example sentences for 60 high-value YDS/YÖKDİL, medical and engineering headwords.
 - The dictionary detail cards display the CEFR estimate, English example and Turkish translation for enriched entries. The label is an editorial estimate, not an official Oxford/CEFR classification.
 - CI checks that the enrichment dataset loads and that the `diagnosis` entry has a B2 label and bilingual example.
+
+
+### Vocabulary Pronunciation Lab
+- `vocabulary-pronunciation-lab.js` adds a pronunciation practice screen backed by the full shared dictionary (not a separate 30-word list).
+- Uses browser speech synthesis for normal and slow US-English playback, plus example-sentence playback where available.
+- Learners can reveal Turkish meanings, mark words as learned, or send difficult words to the shared due-review queue.
+- Review scheduling is shared with the main spaced-repetition engine (1, 3, 7, 14, 30, 60-day intervals for remembered words; immediate retry for missed words).
+- CI verifies the full pool is available and that a missed word enters the shared review queue.
