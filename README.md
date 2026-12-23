@@ -116,3 +116,10 @@ The Yedekleme menu exports the main local progress database as versioned JSON an
 
 ### Visual module audit
 The [Visual module audit workflow](https://github.com/cavusogluercument/wordspring-english/actions/workflows/visual-audit.yml) captures desktop and mobile screenshots of navigation modules and uploads PNGs and a JSON report as a downloadable artifact. It checks horizontal overflow, empty content and JavaScript errors; visual design quality still requires human review.
+
+
+### Unit catalogue integrity and translation coverage
+- CI audits all 180 units across six books and requires exactly 20 target words per unit (3,600 entries total).
+- Unit 1 is initialized synchronously to avoid a zero-word display while its JSON fetch is pending or unavailable.
+- Bundled bilingual dictionaries currently enrich 1,063 of the 3,600 unit entries (measured by exact headword match). The unit screen displays this coverage and explicitly flags entries without a Turkish meaning. Translation completion remains in progress; no claim of full translation coverage is made.
+- The final units of Books 4, 5 and 6 were reconciled with their source books and their missing five headwords restored.
