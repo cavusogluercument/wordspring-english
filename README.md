@@ -105,3 +105,8 @@ Collapsible mobile navigation, scrollable desktop sidebar, 44px minimum button h
 - Learners can reveal Turkish meanings, mark words as learned, or send difficult words to the shared due-review queue.
 - Review scheduling is shared with the main spaced-repetition engine (1, 3, 7, 14, 30, 60-day intervals for remembered words; immediate retry for missed words).
 - CI verifies the full pool is available and that a missed word enters the shared review queue.
+
+### Timed exam reliability
+- Timed practice uses 180 minutes per 80 questions, prorated to the actual question count. Shorter generated exams are explicitly identified. These are original practice questions, not a guarantee of official exam distribution.
+- Smoke tests check field filtering, question uniqueness and requested maximum length for 20/40/80-question practice.
+- Pronunciation reads the current shared vocabulary and enrichment rather than an initialization snapshot.
