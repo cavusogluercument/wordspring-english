@@ -10,3 +10,4 @@ jobs:
           node-version: '22'
       - run: node tests/smoke.cjs
       - run: node tests/personal-learning-intelligence.cjs
+      - run: node tests/yokdil.cjs

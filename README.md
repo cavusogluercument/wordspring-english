@@ -123,3 +123,8 @@ The [Visual module audit workflow](https://github.com/cavusogluercument/wordspri
 - Unit 1 is initialized synchronously to avoid a zero-word display while its JSON fetch is pending or unavailable.
 - All 3,600 unit entries have a Turkish meaning (CI enforces this). Meanings in `data/unit-translations-tr.js` are machine-drafted and may need editorial review.
 - The final units of Books 4, 5 and 6 were reconciled with their source books and their missing five headwords restored.
+
+### YÖKDİL Fen 70+ merkezi
+- Ana ekran: ölçülen doğruluk oranına dayalı kaba puan tahmini, 8 soru tipinde çalışma, sınav geri sayımı ve taktikler.
+- `data/yokdil-fen-set1.js`: resmî soru tipi dağılımında 80 özgün soruluk Fen denemesi (ÖSYM sorusu değildir; yapay zekâ ile hazırlanmıştır, uzman incelemesinden geçmemiştir).
+- Telefonda alt gezinme çubuğu ve her ekranda tek soru gösteren deneme görünümü.
