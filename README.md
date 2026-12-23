@@ -110,3 +110,6 @@ Collapsible mobile navigation, scrollable desktop sidebar, 44px minimum button h
 - Timed practice uses 180 minutes per 80 questions, prorated to the actual question count. Shorter generated exams are explicitly identified. These are original practice questions, not a guarantee of official exam distribution.
 - Smoke tests check field filtering, question uniqueness and requested maximum length for 20/40/80-question practice.
 - Pronunciation reads the current shared vocabulary and enrichment rather than an initialization snapshot.
+
+### Progress backup
+The Yedekleme menu exports the main local progress database as versioned JSON and restores it after validation and confirmation. Restore replaces main progress; separate module storage is not included. No cloud upload is performed.
