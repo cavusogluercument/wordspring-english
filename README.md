@@ -2,7 +2,7 @@
 
 Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırlık uygulaması.
 
-**Sürüm: v0.96 — Responsive UI**
+**Sürüm: v0.97 — Verified 4K Vocabulary Expansion**
 
 ## İçerik ve özellikler
 
@@ -84,3 +84,10 @@ Daily 15–120 minute planner, manual task completion, seven-day tracking, exist
 
 ### Responsive UI v0.96
 Collapsible mobile navigation, scrollable desktop sidebar, 44px minimum button height, responsive answer layout and keyboard focus indicators. Device testing pending.
+
+
+### 4K vocabulary data
+- `data/oxford-3000-en-tr.js`: Oxford 3000 English–Turkish project source (`ibrahimaykutbas/the-oxford-dictionary`, `api/db.json`) plus 227 WordSpring-curated medical and engineering headwords; source project describes an Oxford 3000 word list.
+- `data/english-turkish-1000.js`: 709 unique English headwords extracted from `appsinacup/polyglot-dictionaries` (`1000_words/words_tr.csv`), a Wiktionary-derived dataset.
+- Both are loaded into the shared vocabulary, dictionary search and spaced-repetition pool. The CI smoke test loads the dictionaries and requires at least 4,000 unique single-word headwords after deduplication.
+- Some translations are source-provided or curated and may need contextual editorial review. CEFR levels are not assigned to all imported words.
