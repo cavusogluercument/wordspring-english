@@ -121,5 +121,5 @@ The [Visual module audit workflow](https://github.com/cavusogluercument/wordspri
 ### Unit catalogue integrity and translation coverage
 - CI audits all 180 units across six books and requires exactly 20 target words per unit (3,600 entries total).
 - Unit 1 is initialized synchronously to avoid a zero-word display while its JSON fetch is pending or unavailable.
-- Bundled bilingual dictionaries currently enrich 1,063 of the 3,600 unit entries (measured by exact headword match). The unit screen displays this coverage and explicitly flags entries without a Turkish meaning. Translation completion remains in progress; no claim of full translation coverage is made.
+- All 3,600 unit entries have a Turkish meaning (CI enforces this). Meanings in `data/unit-translations-tr.js` are machine-drafted and may need editorial review.
 - The final units of Books 4, 5 and 6 were reconciled with their source books and their missing five headwords restored.
