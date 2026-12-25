@@ -323,3 +323,5 @@ Aşama 81: çevrimdışı önbellek v12, akademik içerik ve öğrenme modülü 
 Aşama 83: `data/exam-practice-osym-v2.json` dosyasında 12 özgün, beş seçenekli B2 pilot soru (YDS, Fen, Sağlık, Sosyal) hazırlandı. Henüz uygulama arayüzüne bağlanmadı; mevcut 80 soruluk deneme bankası değişmedi. Referans: https://www.osym.gov.tr/2025yds1-temel-soru-kitapciklarinin-yayimlanmasi-10 ve https://osym.gov.tr/2025yokdil1-temel-soru-kitapciklarinin-yayimlanmasi-10 . ÖSYM soruları kopyalanmadı.
 
 Aşama 84: ÖSYM tarzı 12 özgün pilot soru Deneme Sınavları 2.0 ekranına bağlandı. Alan ve soru türü filtreleri, karışık seçenekler, mevcut süre/sonuç/yanlış tekrar altyapısı, çevrimdışı önbellek v13 ve entegrasyon kontrolleri eklendi. Tam ÖSYM denemesi değildir; CI ve cihaz doğrulaması bekleniyor.
+
+Aşama 85: 12 özgün soru eklendi (çeviri, paragraf tamamlama, anlam bütünlüğü, YDS yakın anlam ve diyalog). Pilot toplam 24 soru; alan ve kategori filtreleri mevcut altyapıdan beslenir. Cloze test ve kalite denetimi sonraki aşamada.
