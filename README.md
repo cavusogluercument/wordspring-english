@@ -243,3 +243,6 @@ Fen, Sağlık ve Sosyal alanlarında 3 özgün B1–B2 metin, 6 açıklamalı so
 
 ### Android ses düzeltmesi
 Android yerel TextToSpeech köprüsü, Web Speech API kullanan modüllere uyumluluk katmanı sağlar. İngilizce ses paketi gereklidir. Fiziksel cihazda ses ve mikrofon testi henüz yapılmadı.
+
+### Android konuşma tanıma
+Yerel Android konuşma tanıma ekranı konuşma koçuna bağlandı. cc3dfff kaynaklı Android, smoke ve öğrenme motoru derlemeleri başarılı. Fiziksel cihaz testi bekliyor. Görsel denetimde modül başına 5 saniye etkileşim zaman aşımı uygulanır.
