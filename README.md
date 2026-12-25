@@ -361,3 +361,5 @@ Aşama 100 doğrulama: [V2 testleri](https://github.com/cavusogluercument/wordsp
 Aşama 101: YDS alanına 12 özgün soru eklendi. YDS havuzu 41/80, pilot banka 128 soru. Tam 80 soruluk deneme henüz tamamlanmadı; yeni CI bekleniyor.
 
 Aşama 101 devamı: iki özgün okuma metni (8 soru) ve bir 5 boşluklu cloze metni eklendi. YDS 54/80, pilot banka 141 soru. Yapısal kontrol başarılı; CI ve dilsel inceleme bekleniyor.
+
+Aşama 101.3: YDS havuzu 80 özgün soruya ulaştı (180 dakika); pilot banka 167 soru. Dağılım resmi ÖSYM sınavıyla birebir aynı değildir. Yapısal kontrol başarılı, yeni CI ve uzman incelemesi bekleniyor.
