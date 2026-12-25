@@ -1,8 +1,85 @@
 # WordSpring English
 
-Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırlık uygulaması.
+![WordSpring logo](wordspring-icon.svg)
 
-**Sürüm: v0.97 — Verified 4K Vocabulary Expansion**
+Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / YÖKDİL hazırlık uygulaması.
+
+**WordSpring 2.0 — geliştirme sürümü** | Önceki temel sürüm: v0.97
+
+[![Learning engine](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml)
+[![Android APK](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml)
+
+## WordSpring 2.0 yenilikleri
+
+| Modül | Kapsam |
+| --- | --- |
+| Kelime Akademisi | Birleştirilmiş katalog, 10 kelimelik seviyeler, üç ayrı günde doğru cevapla öğrenme |
+| Kelime Testleri | Çoktan seçmeli test, eşleştirme, yanlışlar defteri |
+| Akademik paketler | YDS, Fen, Sağlık ve Sosyal alanlarında 30'ar kayıt; toplam 120 kayıt |
+| Hafıza hikâyeleri | 12 özgün hikâye, örnekler ve kelime ilişkileri |
+| Performans | 7/30 günlük geçmiş, XP, seri, başarı oranı ve tekrar önerileri |
+| Mobil | Alt hızlı navigasyon, dokunma hedefleri ve güvenli ekran alanı |
+| PWA | Manifest, service worker, temel kaynak önbelleği |
+| Android | Capacitor 7, Java 21, API 35, otomatik debug APK üretimi |
+
+120 akademik kayıt genel katalogla örtüşebilir; 6.000 benzersiz kelime ve 600 seviye geliştirme hedefidir, tamamlanmış kapsam değildir.
+
+## Android APK
+
+[Başarılı markalı debug APK derlemesi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51716016787) sayfasındaki Artifacts bölümünden arşivi indirin, ZIP'i açın ve app-debug.apk dosyasını test cihazına yükleyin. GitHub oturumu gerekebilir. Bu derleme son akademik ve mobil değişikliklerden önce oluşturulmuştur; gerçek cihaz testi ve imzalı Google Play AAB henüz tamamlanmamıştır.
+
+Yerel Android derlemesi (Node 22, Java 21, Android SDK 35 gerekir):
+
+```bash
+git clone -b feature/wordspring-v2 https://github.com/cavusogluercument/wordspring-english.git
+cd wordspring-english
+# package.json yoksa: npm init -y
+npm install --no-save @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+node scripts/prepare-android-web.cjs
+npx cap add android
+npx cap sync android
+node scripts/android-branding.cjs
+cd android
+./gradlew assembleDebug
+```
+
+Windows'ta son komut gradlew.bat assembleDebug olarak çalıştırılabilir.
+
+## Mimari
+
+```mermaid
+flowchart TD
+ A[Web / Android UI] --> B[Learning engine]
+ A --> C[Quiz engine]
+ B --> D[Shared vocabulary catalog]
+ C --> D
+ B --> E[Local storage]
+ C --> E
+ E --> F[Performance dashboard]
+ A --> G[Service worker / offline cache]
+```
+
+## Yol haritası
+
+- [x] Öğrenme ve test motoru
+- [x] PWA ve Android debug APK altyapısı
+- [x] Mobil navigasyon ve marka kaynakları
+- [ ] 6.000 benzersiz kelime hedefi ve içerik incelemesi
+- [ ] Son sürümün cihaz ve çevrimdışı testleri
+- [ ] Güncel gerçek ekran görüntüleri
+- [ ] İmzalı AAB ve kararlı v2.0.0 sürümü
+
+## V2 testleri
+
+```bash
+node tests/learning-engine-v2.cjs
+node tests/learning-quiz-v2.cjs
+node tests/smoke.cjs
+```
+
+Önceki CI çalıştırmalarında öğrenme motoru, smoke testleri ve Android debug derlemesi başarılıdır. Güncel commit sonuçları Actions üzerinden kontrol edilmelidir. V2 ilerleme kayıtları ayrı localStorage anahtarlarında tutulur; eski yedekleme modülü bunların tamamını kapsamayabilir. PWA ilk çevrimiçi yükleme ve HTTPS gerektirir; seslendirme cihaz desteğine bağlıdır.
+
+## Önceki sürümden korunan modüller
 
 ## İçerik ve özellikler
 
@@ -33,7 +110,7 @@ Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırl
 ## Kurulum
 
 ```bash
-git clone https://github.com/cavusogluercument/wordspring-english.git
+git clone -b feature/wordspring-v2 https://github.com/cavusogluercument/wordspring-english.git
 cd wordspring-english
 python -m http.server 8000
 ```
