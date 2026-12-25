@@ -4460,5 +4460,430 @@
     ],
     "answer": "supplement",
     "explanation": "Complement: tamamlayıcı."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-retrieval",
+    "blank": 1,
+    "word": "Psychologists distinguish between the familiarity of information and the ability to retrieve it without assistance. Repeated reading can make a text feel familiar, yet this feeling may lead learners to overestimate what they can recall. Retrieval practice, in contrast, requires learners to reconstruct information from memory. Although this process may feel more demanding, it can strengthen subsequent recall. Feedback is particularly useful when retrieval attempts reveal misunderstandings.\n\nWhat is the main point of the passage?",
+    "options": [
+      "Retrieval practice can improve recall despite feeling demanding.",
+      "Familiarity is the most reliable measure of recall.",
+      "Feedback should precede every reading session.",
+      "Repeated reading prevents misunderstandings.",
+      "Memory reconstruction depends entirely on familiarity."
+    ],
+    "answer": "Retrieval practice can improve recall despite feeling demanding.",
+    "explanation": "Ana fikir, zorlayıcı olsa da aktif hatırlamanın belleği güçlendirebilmesidir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-retrieval",
+    "blank": 2,
+    "word": "Psychologists distinguish between the familiarity of information and the ability to retrieve it without assistance. Repeated reading can make a text feel familiar, yet this feeling may lead learners to overestimate what they can recall. Retrieval practice, in contrast, requires learners to reconstruct information from memory. Although this process may feel more demanding, it can strengthen subsequent recall. Feedback is particularly useful when retrieval attempts reveal misunderstandings.\n\nWhy might learners overestimate their knowledge?",
+    "options": [
+      "They confuse familiarity with unaided recall.",
+      "They receive feedback too frequently.",
+      "They reconstruct information before reading it.",
+      "They avoid recognizing familiar material.",
+      "They underestimate the difficulty of reading aloud."
+    ],
+    "answer": "They confuse familiarity with unaided recall.",
+    "explanation": "Aşinalık hissi, yardımsız hatırlama becerisiyle karıştırılabilir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-retrieval",
+    "blank": 3,
+    "word": "Psychologists distinguish between the familiarity of information and the ability to retrieve it without assistance. Repeated reading can make a text feel familiar, yet this feeling may lead learners to overestimate what they can recall. Retrieval practice, in contrast, requires learners to reconstruct information from memory. Although this process may feel more demanding, it can strengthen subsequent recall. Feedback is particularly useful when retrieval attempts reveal misunderstandings.\n\nWhat role does feedback play?",
+    "options": [
+      "It helps address misunderstandings revealed by retrieval.",
+      "It makes retrieval unnecessary.",
+      "It measures reading speed.",
+      "It prevents information from becoming familiar.",
+      "It replaces the need for memory."
+    ],
+    "answer": "It helps address misunderstandings revealed by retrieval.",
+    "explanation": "Geri bildirim hatırlama sırasında ortaya çıkan yanlış anlamaları düzeltmeye yardım eder."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-ethnography",
+    "blank": 1,
+    "word": "Ethnographic research often involves prolonged engagement with a community. Researchers observe everyday practices and may participate in activities to understand how people interpret their own experiences. However, the presence of a researcher can influence the behaviour being observed. Reflexivity requires researchers to consider how their position and assumptions shape their interpretations. Rather than eliminating every influence, reflexivity makes these influences more explicit.\n\nWhat is the passage mainly concerned with?",
+    "options": [
+      "The role of reflexivity in ethnographic interpretation.",
+      "The statistical analysis of population growth.",
+      "The replacement of observation by laboratory experiments.",
+      "The historical origins of community festivals.",
+      "The measurement of economic productivity."
+    ],
+    "answer": "The role of reflexivity in ethnographic interpretation.",
+    "explanation": "Metin etnografide araştırmacının etkisini fark etmesi ve açıklaması üzerinde durur."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-ethnography",
+    "blank": 2,
+    "word": "Ethnographic research often involves prolonged engagement with a community. Researchers observe everyday practices and may participate in activities to understand how people interpret their own experiences. However, the presence of a researcher can influence the behaviour being observed. Reflexivity requires researchers to consider how their position and assumptions shape their interpretations. Rather than eliminating every influence, reflexivity makes these influences more explicit.\n\nWhy can observation be methodologically challenging?",
+    "options": [
+      "Participants may alter their behaviour in the researcher's presence.",
+      "Communities always refuse participation.",
+      "Researchers cannot observe daily activities.",
+      "Prolonged engagement eliminates all evidence.",
+      "Interpretation requires no assumptions."
+    ],
+    "answer": "Participants may alter their behaviour in the researcher's presence.",
+    "explanation": "Araştırmacının varlığı gözlenen davranışı değiştirebilir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-ethnography",
+    "blank": 3,
+    "word": "Ethnographic research often involves prolonged engagement with a community. Researchers observe everyday practices and may participate in activities to understand how people interpret their own experiences. However, the presence of a researcher can influence the behaviour being observed. Reflexivity requires researchers to consider how their position and assumptions shape their interpretations. Rather than eliminating every influence, reflexivity makes these influences more explicit.\n\nThe word 'explicit' is closest in meaning to _____.",
+    "options": [
+      "clearly expressed",
+      "accidental",
+      "unrelated",
+      "temporary",
+      "concealed"
+    ],
+    "answer": "clearly expressed",
+    "explanation": "Explicit açıkça ifade edilmiş demektir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-precedent",
+    "blank": 1,
+    "word": "In legal systems that rely on judicial precedent, earlier decisions may guide the resolution of later disputes. Courts must nevertheless determine whether the facts and legal issues in a new case are sufficiently similar to those in an earlier one. A court may distinguish a precedent when a material difference justifies a different outcome. This practice allows legal reasoning to maintain continuity while responding to new circumstances.\n\nWhat does the passage suggest about precedent?",
+    "options": [
+      "Its application requires assessment of relevant similarities.",
+      "It requires identical outcomes in all disputes.",
+      "It is unrelated to the facts of a case.",
+      "It prevents legal reasoning from developing.",
+      "It is used only when no earlier decisions exist."
+    ],
+    "answer": "Its application requires assessment of relevant similarities.",
+    "explanation": "Emsalin uygulanması ilgili olguların ve hukuki sorunların benzerliğine bağlıdır."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-precedent",
+    "blank": 2,
+    "word": "In legal systems that rely on judicial precedent, earlier decisions may guide the resolution of later disputes. Courts must nevertheless determine whether the facts and legal issues in a new case are sufficiently similar to those in an earlier one. A court may distinguish a precedent when a material difference justifies a different outcome. This practice allows legal reasoning to maintain continuity while responding to new circumstances.\n\nWhen may a court distinguish an earlier decision?",
+    "options": [
+      "When a significant difference supports another outcome.",
+      "When the earlier decision is merely old.",
+      "When the parties agree on every fact.",
+      "When both cases involve identical issues.",
+      "When continuity is the sole consideration."
+    ],
+    "answer": "When a significant difference supports another outcome.",
+    "explanation": "Material difference sonucu etkileyen önemli farklılıktır."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-precedent",
+    "blank": 3,
+    "word": "In legal systems that rely on judicial precedent, earlier decisions may guide the resolution of later disputes. Courts must nevertheless determine whether the facts and legal issues in a new case are sufficiently similar to those in an earlier one. A court may distinguish a precedent when a material difference justifies a different outcome. This practice allows legal reasoning to maintain continuity while responding to new circumstances.\n\nWhich two objectives are balanced?",
+    "options": [
+      "Continuity and adaptation.",
+      "Speed and confidentiality.",
+      "Punishment and compensation.",
+      "Publicity and anonymity.",
+      "Jurisdiction and taxation."
+    ],
+    "answer": "Continuity and adaptation.",
+    "explanation": "Son cümlede süreklilik ve yeni koşullara uyum birlikte vurgulanır."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-accessibility",
+    "blank": 1,
+    "word": "Urban accessibility is not simply a measure of how quickly vehicles can move. It concerns the ease with which residents can reach employment, education and essential services. A neighbourhood may have relatively slow traffic but high accessibility if destinations are nearby and walking routes are safe. Conversely, a fast road network may offer limited benefits to households without cars. Planners therefore need to consider both transport options and the spatial distribution of opportunities.\n\nWhat distinction is central to the passage?",
+    "options": [
+      "Accessibility differs from vehicle speed.",
+      "Employment differs from education.",
+      "Road maintenance differs from road construction.",
+      "Walking speed determines population density.",
+      "Traffic volume determines household income."
+    ],
+    "answer": "Accessibility differs from vehicle speed.",
+    "explanation": "Erişilebilirlik araç hızından farklı olarak hedeflere ulaşabilme kolaylığıdır."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-accessibility",
+    "blank": 2,
+    "word": "Urban accessibility is not simply a measure of how quickly vehicles can move. It concerns the ease with which residents can reach employment, education and essential services. A neighbourhood may have relatively slow traffic but high accessibility if destinations are nearby and walking routes are safe. Conversely, a fast road network may offer limited benefits to households without cars. Planners therefore need to consider both transport options and the spatial distribution of opportunities.\n\nWhy might a fast road network provide limited benefits?",
+    "options": [
+      "Some households do not have access to cars.",
+      "All destinations are necessarily nearby.",
+      "Walking routes are always unsafe.",
+      "Fast roads eliminate employment opportunities.",
+      "Education is independent of location."
+    ],
+    "answer": "Some households do not have access to cars.",
+    "explanation": "Araç sahibi olmayan haneler hızlı karayolundan sınırlı fayda görebilir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-accessibility",
+    "blank": 3,
+    "word": "Urban accessibility is not simply a measure of how quickly vehicles can move. It concerns the ease with which residents can reach employment, education and essential services. A neighbourhood may have relatively slow traffic but high accessibility if destinations are nearby and walking routes are safe. Conversely, a fast road network may offer limited benefits to households without cars. Planners therefore need to consider both transport options and the spatial distribution of opportunities.\n\nWhat should planners consider together?",
+    "options": [
+      "Transport choices and the location of opportunities.",
+      "Vehicle colour and road width.",
+      "Household size and annual rainfall.",
+      "Traffic signals and school curricula.",
+      "Fuel prices and architectural styles."
+    ],
+    "answer": "Transport choices and the location of opportunities.",
+    "explanation": "Son cümle ulaşım seçenekleri ve fırsatların mekânsal dağılımını belirtir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-cooperation",
+    "blank": 1,
+    "word": "International cooperation can be difficult when governments are uncertain whether other states will fulfil their commitments. Institutions may reduce this uncertainty by providing mechanisms for reporting, monitoring and resolving disputes. These mechanisms do not remove conflicting national interests, but they can make compliance easier to assess. The effectiveness of an institution consequently depends in part on the credibility of its procedures.\n\nWhat is the main argument?",
+    "options": [
+      "Institutions can facilitate cooperation by reducing uncertainty.",
+      "Institutions eliminate all national conflicts.",
+      "Governments cooperate only without monitoring.",
+      "Reporting mechanisms make commitments irrelevant.",
+      "International disputes arise solely from geography."
+    ],
+    "answer": "Institutions can facilitate cooperation by reducing uncertainty.",
+    "explanation": "Kurumlar belirsizliği azaltarak iş birliğini kolaylaştırabilir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-cooperation",
+    "blank": 2,
+    "word": "International cooperation can be difficult when governments are uncertain whether other states will fulfil their commitments. Institutions may reduce this uncertainty by providing mechanisms for reporting, monitoring and resolving disputes. These mechanisms do not remove conflicting national interests, but they can make compliance easier to assess. The effectiveness of an institution consequently depends in part on the credibility of its procedures.\n\nWhat limitation is acknowledged?",
+    "options": [
+      "Conflicting national interests may persist.",
+      "Monitoring cannot provide any information.",
+      "Reporting always prevents cooperation.",
+      "Governments cannot make commitments.",
+      "Dispute resolution requires identical national laws."
+    ],
+    "answer": "Conflicting national interests may persist.",
+    "explanation": "Metin ulusal çıkar çatışmalarının ortadan kalkmadığını açıkça belirtir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-cooperation",
+    "blank": 3,
+    "word": "International cooperation can be difficult when governments are uncertain whether other states will fulfil their commitments. Institutions may reduce this uncertainty by providing mechanisms for reporting, monitoring and resolving disputes. These mechanisms do not remove conflicting national interests, but they can make compliance easier to assess. The effectiveness of an institution consequently depends in part on the credibility of its procedures.\n\nWhat does institutional effectiveness partly depend on?",
+    "options": [
+      "The credibility of institutional procedures.",
+      "The geographical size of member states.",
+      "The number of languages spoken.",
+      "The absence of any reporting system.",
+      "The age of national constitutions."
+    ],
+    "answer": "The credibility of institutional procedures.",
+    "explanation": "Son cümle prosedürlerin güvenilirliğine işaret eder."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-social-psychology",
+    "blank": 1,
+    "word": "People sometimes rely on mental shortcuts when making decisions under uncertainty. (1) _____ these shortcuts can save time, they may also produce systematic errors. Researchers investigate the conditions (2) _____ which such errors occur. Participants may be asked to (3) _____ the likelihood of an event after reading a brief description. The resulting estimates are compared (4) _____ objective probabilities. This approach helps researchers determine whether judgments (5) _____ by irrelevant information.\n\n(1) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "Although",
+      "Unless",
+      "So that",
+      "As soon as",
+      "Provided that"
+    ],
+    "answer": "Although",
+    "explanation": "Although yarar ile hata riskini karşılaştırır."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-social-psychology",
+    "blank": 2,
+    "word": "People sometimes rely on mental shortcuts when making decisions under uncertainty. (1) _____ these shortcuts can save time, they may also produce systematic errors. Researchers investigate the conditions (2) _____ which such errors occur. Participants may be asked to (3) _____ the likelihood of an event after reading a brief description. The resulting estimates are compared (4) _____ objective probabilities. This approach helps researchers determine whether judgments (5) _____ by irrelevant information.\n\n(2) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "under",
+      "onto",
+      "from",
+      "towards",
+      "beyond"
+    ],
+    "answer": "under",
+    "explanation": "Under which conditions: hangi koşullar altında."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-social-psychology",
+    "blank": 3,
+    "word": "People sometimes rely on mental shortcuts when making decisions under uncertainty. (1) _____ these shortcuts can save time, they may also produce systematic errors. Researchers investigate the conditions (2) _____ which such errors occur. Participants may be asked to (3) _____ the likelihood of an event after reading a brief description. The resulting estimates are compared (4) _____ objective probabilities. This approach helps researchers determine whether judgments (5) _____ by irrelevant information.\n\n(3) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "estimate",
+      "conceal",
+      "abolish",
+      "inherit",
+      "enforce"
+    ],
+    "answer": "estimate",
+    "explanation": "Estimate olasılığı tahmin etmek anlamındadır."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-social-psychology",
+    "blank": 4,
+    "word": "People sometimes rely on mental shortcuts when making decisions under uncertainty. (1) _____ these shortcuts can save time, they may also produce systematic errors. Researchers investigate the conditions (2) _____ which such errors occur. Participants may be asked to (3) _____ the likelihood of an event after reading a brief description. The resulting estimates are compared (4) _____ objective probabilities. This approach helps researchers determine whether judgments (5) _____ by irrelevant information.\n\n(4) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "with",
+      "into",
+      "upon",
+      "beneath",
+      "throughout"
+    ],
+    "answer": "with",
+    "explanation": "Compare with: ile karşılaştırmak."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-social-psychology",
+    "blank": 5,
+    "word": "People sometimes rely on mental shortcuts when making decisions under uncertainty. (1) _____ these shortcuts can save time, they may also produce systematic errors. Researchers investigate the conditions (2) _____ which such errors occur. Participants may be asked to (3) _____ the likelihood of an event after reading a brief description. The resulting estimates are compared (4) _____ objective probabilities. This approach helps researchers determine whether judgments (5) _____ by irrelevant information.\n\n(5) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "are influenced",
+      "have influencing",
+      "influences",
+      "are influence",
+      "to influence"
+    ],
+    "answer": "are influenced",
+    "explanation": "Judgments çoğul özne; by ile edilgen yapı gerekir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-social-geography",
+    "blank": 1,
+    "word": "Flood risk varies across urban areas. Impermeable surfaces prevent rainwater (1) _____ entering the soil, increasing surface runoff. Municipal authorities may introduce green infrastructure (2) _____ reduce this effect. The effectiveness of such measures depends (3) _____ local conditions, including soil characteristics and rainfall intensity. If drainage capacity is insufficient, even moderate rainfall may (4) _____ local flooding. Risk assessments should therefore be updated (5) _____ new development changes land use.\n\n(1) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "from",
+      "to",
+      "at",
+      "by",
+      "with"
+    ],
+    "answer": "from",
+    "explanation": "Prevent from + V-ing kalıbı."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-social-geography",
+    "blank": 2,
+    "word": "Flood risk varies across urban areas. Impermeable surfaces prevent rainwater (1) _____ entering the soil, increasing surface runoff. Municipal authorities may introduce green infrastructure (2) _____ reduce this effect. The effectiveness of such measures depends (3) _____ local conditions, including soil characteristics and rainfall intensity. If drainage capacity is insufficient, even moderate rainfall may (4) _____ local flooding. Risk assessments should therefore be updated (5) _____ new development changes land use.\n\n(2) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "in order to",
+      "despite",
+      "whereas",
+      "unless",
+      "owing to"
+    ],
+    "answer": "in order to",
+    "explanation": "In order to amaç bildirir ve fiilin yalın biçimini alır."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-social-geography",
+    "blank": 3,
+    "word": "Flood risk varies across urban areas. Impermeable surfaces prevent rainwater (1) _____ entering the soil, increasing surface runoff. Municipal authorities may introduce green infrastructure (2) _____ reduce this effect. The effectiveness of such measures depends (3) _____ local conditions, including soil characteristics and rainfall intensity. If drainage capacity is insufficient, even moderate rainfall may (4) _____ local flooding. Risk assessments should therefore be updated (5) _____ new development changes land use.\n\n(3) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "on",
+      "into",
+      "across",
+      "between",
+      "through"
+    ],
+    "answer": "on",
+    "explanation": "Depend on: bağlı olmak."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-social-geography",
+    "blank": 4,
+    "word": "Flood risk varies across urban areas. Impermeable surfaces prevent rainwater (1) _____ entering the soil, increasing surface runoff. Municipal authorities may introduce green infrastructure (2) _____ reduce this effect. The effectiveness of such measures depends (3) _____ local conditions, including soil characteristics and rainfall intensity. If drainage capacity is insufficient, even moderate rainfall may (4) _____ local flooding. Risk assessments should therefore be updated (5) _____ new development changes land use.\n\n(4) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "trigger",
+      "withstand",
+      "conceal",
+      "reverse",
+      "classify"
+    ],
+    "answer": "trigger",
+    "explanation": "Trigger: tetiklemek."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-social-geography",
+    "blank": 5,
+    "word": "Flood risk varies across urban areas. Impermeable surfaces prevent rainwater (1) _____ entering the soil, increasing surface runoff. Municipal authorities may introduce green infrastructure (2) _____ reduce this effect. The effectiveness of such measures depends (3) _____ local conditions, including soil characteristics and rainfall intensity. If drainage capacity is insufficient, even moderate rainfall may (4) _____ local flooding. Risk assessments should therefore be updated (5) _____ new development changes land use.\n\n(5) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "whenever",
+      "unless",
+      "although",
+      "beforehand",
+      "nevertheless"
+    ],
+    "answer": "whenever",
+    "explanation": "Whenever: her gerçekleştiğinde; arazi kullanımı değiştiğinde güncelleme gerekir."
   }
 ]
