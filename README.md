@@ -215,3 +215,6 @@ The [Visual module audit workflow](https://github.com/cavusogluercument/wordspri
 
 ### Adaptif çalışma planı
 Son 7 günlük başarı ve en az 20 işlem üzerinden kural tabanlı süre önerisi; yanlış kelimeler öncelik listesinde gösterilir. Sınav puanı tahmini değildir.
+
+### Deneme sınavları 2.0
+80 soru ve 180 dakika destekleyen motor; mevcut akademik paketlerden 20 soruya kadar kelime mini denemeleri, süre, sonuç ve yerel geçmiş kaydı. Tam kapsamlı sınav bankası henüz hazır değildir.
