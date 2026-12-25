@@ -315,3 +315,5 @@ Aşama 77: 36 akademik bağlam eklendi; toplam 78 bağlam. Yeni kayıtlarda 29 y
 Aşama 78: 36 yeni akademik kelime kalıbı, örnek cümle ve Türkçe çeviri eklendi. Toplam bağlam kaydı 114. Mevcut bağlam testi ve sözlük altyapısı kullanılır.
 
 Aşama 79: 73 yeni beş seçenekli gramer sorusu eklendi; toplam 100 (önceki 27 soru dört seçenekli). Dokuz konu başlığı tekilleştirildi, konu içi karışık sırada soru çözümü ve sonraki soru düğmesi eklendi. CI ve dilsel kalite denetimi bekleniyor.
+
+Aşama 80: 9 özgün B2 akademik metin, 27 beş seçenekli soru, Türkçe açıklamalar ve 45 sözlük kaydı eklendi. Toplam 18 metin (alan başına 6), 51 soru. Yeni metinler mevcut okuma modülünü kullanır; CI ve APK doğrulaması bekleniyor.
