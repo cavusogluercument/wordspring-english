@@ -298,3 +298,10 @@ Aşama 70: 60 aday terim eklendi. Kaynak dizilerinin tekilleştirilmiş sayımı
 Aşama 71: YDS ve üç YÖKDİL alanı için 40 soruluk hedefli pratik modu eklendi (20 alan kelimesi + 20 karma soru, 90 dakika). Resmi sınav dağılımı değildir; kelime soruları mevcut dört seçenekli motoru kullanır.
 
 Aşama 72: önceki smoke, öğrenme motoru ve görsel denetim başarılı. Okuma, gramer, bağlam, hafıza ve kelime ailesi veri bütünlüğü kontrolleri genişletildi; çevrimdışı önbellek sürümü yenilendi. Yeni kontrollerin CI sonucu bekleniyor.
+
+
+### 25 Aralık 2026 – Güncel Android beta
+- [APK arşivi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51803157247/artifacts/17855886131) — 4.085.526 bayt, derleme 51803157247 başarılı.
+- Kaynak commit: a1736ab; 80 karma soru, 27 gramer sorusu, 9 okuma metni, 36 kelime ailesi, 36 hafıza hikâyesi ve 326 benzersiz akademik kelime/kalıp.
+- Arşiv son erişim tarihi: 25 Mart 2027 (GitHub saklama süresine bağlı).
+- Fiziksel cihaz ses, mikrofon ve çevrimdışı testleri ile üretim imzası bekliyor.
