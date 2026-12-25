@@ -3645,5 +3645,379 @@
     ],
     "answer": "an observed association does not necessarily establish causation",
     "explanation": "Gözlemsel ilişki tek başına nedensellik kanıtı değildir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-health-neonatal",
+    "blank": 1,
+    "word": "Newborn screening aims to identify selected disorders before symptoms become apparent. Early detection may allow treatment to begin before irreversible damage occurs. However, an abnormal screening result does not necessarily establish a diagnosis. Confirmatory investigations are needed to distinguish affected infants from those with false-positive results.\n\nWhat is the primary aim of newborn screening?",
+    "options": [
+      "To identify selected disorders before symptoms appear.",
+      "To diagnose every genetic disorder.",
+      "To replace all clinical examinations.",
+      "To delay treatment until symptoms emerge.",
+      "To eliminate the need for laboratory tests."
+    ],
+    "answer": "To identify selected disorders before symptoms appear.",
+    "explanation": "Taramanın amacı semptom öncesi belirli hastalıkları saptamaktır."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-health-neonatal",
+    "blank": 2,
+    "word": "Newborn screening aims to identify selected disorders before symptoms become apparent. Early detection may allow treatment to begin before irreversible damage occurs. However, an abnormal screening result does not necessarily establish a diagnosis. Confirmatory investigations are needed to distinguish affected infants from those with false-positive results.\n\nWhy are confirmatory investigations needed?",
+    "options": [
+      "To distinguish affected infants from false-positive cases.",
+      "To ensure every infant receives treatment.",
+      "To prevent all inherited disorders.",
+      "To measure the duration of pregnancy.",
+      "To avoid interpreting screening results."
+    ],
+    "answer": "To distinguish affected infants from false-positive cases.",
+    "explanation": "Pozitif tarama kesin tanı değildir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-health-neonatal",
+    "blank": 3,
+    "word": "Newborn screening aims to identify selected disorders before symptoms become apparent. Early detection may allow treatment to begin before irreversible damage occurs. However, an abnormal screening result does not necessarily establish a diagnosis. Confirmatory investigations are needed to distinguish affected infants from those with false-positive results.\n\nThe word 'irreversible' means _____.",
+    "options": [
+      "unable to be reversed",
+      "easily detected",
+      "temporarily delayed",
+      "frequently repeated",
+      "unlikely to occur"
+    ],
+    "answer": "unable to be reversed",
+    "explanation": "Irreversible: geri dönüşümsüz."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-health-cardiac",
+    "blank": 1,
+    "word": "Blood pressure varies throughout the day in response to physical activity, emotional stress and sleep. A single measurement in a clinic may not reflect an individual's usual pressure. Ambulatory monitoring provides repeated measurements during daily activities and sleep, helping clinicians identify patterns that might otherwise remain unnoticed.\n\nWhy may a single clinic measurement be insufficient?",
+    "options": [
+      "Blood pressure changes with daily conditions.",
+      "Blood pressure is identical throughout the day.",
+      "Clinic devices never measure pressure accurately.",
+      "Sleep has no influence on circulation.",
+      "Repeated measurements always produce identical results."
+    ],
+    "answer": "Blood pressure changes with daily conditions.",
+    "explanation": "Kan basıncı günlük koşullarla değişir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-health-cardiac",
+    "blank": 2,
+    "word": "Blood pressure varies throughout the day in response to physical activity, emotional stress and sleep. A single measurement in a clinic may not reflect an individual's usual pressure. Ambulatory monitoring provides repeated measurements during daily activities and sleep, helping clinicians identify patterns that might otherwise remain unnoticed.\n\nWhat is an advantage of ambulatory monitoring?",
+    "options": [
+      "It provides measurements during activities and sleep.",
+      "It eliminates all cardiovascular risk.",
+      "It measures blood glucose continuously.",
+      "It prevents every rise in pressure.",
+      "It replaces all medical assessments."
+    ],
+    "answer": "It provides measurements during activities and sleep.",
+    "explanation": "Günlük aktivite ve uyku sırasında ölçüm sağlar."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-health-cardiac",
+    "blank": 3,
+    "word": "Blood pressure varies throughout the day in response to physical activity, emotional stress and sleep. A single measurement in a clinic may not reflect an individual's usual pressure. Ambulatory monitoring provides repeated measurements during daily activities and sleep, helping clinicians identify patterns that might otherwise remain unnoticed.\n\nThe word 'otherwise' refers to what might happen _____.",
+    "options": [
+      "without ambulatory monitoring",
+      "after every treatment",
+      "during every clinic visit",
+      "only in healthy people",
+      "because of laboratory errors"
+    ],
+    "answer": "without ambulatory monitoring",
+    "explanation": "Otherwise burada ambulatuvar izlem olmadan anlamındadır."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-health-immunity",
+    "blank": 1,
+    "word": "Immune memory allows the body to respond more rapidly to certain previously encountered antigens. Vaccination exploits this property by exposing the immune system to an antigen or instructions for producing it without requiring the corresponding natural infection. The duration and strength of protection vary depending on the vaccine, pathogen and individual immune response.\n\nWhich property is exploited by vaccination?",
+    "options": [
+      "Immune memory.",
+      "Reduced blood circulation.",
+      "Loss of antigen recognition.",
+      "Inhibition of all immune responses.",
+      "Permanent elimination of every pathogen."
+    ],
+    "answer": "Immune memory.",
+    "explanation": "Aşılar immün hafızadan yararlanır."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-health-immunity",
+    "blank": 2,
+    "word": "Immune memory allows the body to respond more rapidly to certain previously encountered antigens. Vaccination exploits this property by exposing the immune system to an antigen or instructions for producing it without requiring the corresponding natural infection. The duration and strength of protection vary depending on the vaccine, pathogen and individual immune response.\n\nWhat influences the duration of protection?",
+    "options": [
+      "Vaccine, pathogen and individual immune response.",
+      "Only the injection site.",
+      "Only the patient's height.",
+      "The absence of all antigens.",
+      "The number of clinic visits alone."
+    ],
+    "answer": "Vaccine, pathogen and individual immune response.",
+    "explanation": "Son cümlede üç etken belirtilir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-health-immunity",
+    "blank": 3,
+    "word": "Immune memory allows the body to respond more rapidly to certain previously encountered antigens. Vaccination exploits this property by exposing the immune system to an antigen or instructions for producing it without requiring the corresponding natural infection. The duration and strength of protection vary depending on the vaccine, pathogen and individual immune response.\n\nWhat does 'encountered' mean?",
+    "options": [
+      "Previously come into contact with",
+      "Permanently destroyed",
+      "Never recognized",
+      "Artificially measured",
+      "Completely avoided"
+    ],
+    "answer": "Previously come into contact with",
+    "explanation": "Encounter: karşılaşmak."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-health-pharma",
+    "blank": 1,
+    "word": "Renal impairment can alter the elimination of drugs that are primarily excreted by the kidneys. Consequently, standard dosing regimens may produce higher drug exposure in some patients with reduced renal function. Clinicians may adjust the dose or dosing interval according to the drug's properties and the patient's renal function. Monitoring may also be necessary for drugs with a narrow therapeutic range.\n\nWhy may drug exposure increase in renal impairment?",
+    "options": [
+      "Renal elimination of certain drugs may be reduced.",
+      "All drugs are absorbed more rapidly.",
+      "The kidneys produce every drug.",
+      "Drug metabolism always stops completely.",
+      "Every drug becomes inactive."
+    ],
+    "answer": "Renal elimination of certain drugs may be reduced.",
+    "explanation": "Renal eliminasyon azalabilir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-health-pharma",
+    "blank": 2,
+    "word": "Renal impairment can alter the elimination of drugs that are primarily excreted by the kidneys. Consequently, standard dosing regimens may produce higher drug exposure in some patients with reduced renal function. Clinicians may adjust the dose or dosing interval according to the drug's properties and the patient's renal function. Monitoring may also be necessary for drugs with a narrow therapeutic range.\n\nWhich adjustment is mentioned?",
+    "options": [
+      "Changing the dose or dosing interval.",
+      "Stopping every medication permanently.",
+      "Increasing all doses regardless of renal function.",
+      "Replacing all oral drugs with vaccines.",
+      "Ignoring drug properties."
+    ],
+    "answer": "Changing the dose or dosing interval.",
+    "explanation": "Doz veya doz aralığı değiştirilebilir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-health-pharma",
+    "blank": 3,
+    "word": "Renal impairment can alter the elimination of drugs that are primarily excreted by the kidneys. Consequently, standard dosing regimens may produce higher drug exposure in some patients with reduced renal function. Clinicians may adjust the dose or dosing interval according to the drug's properties and the patient's renal function. Monitoring may also be necessary for drugs with a narrow therapeutic range.\n\nThe phrase 'narrow therapeutic range' refers to _____.",
+    "options": [
+      "a relatively small margin between effective and harmful concentrations",
+      "a drug that treats only one organ",
+      "a short period of drug absorption",
+      "a medication with no adverse effects",
+      "a drug that cannot be monitored"
+    ],
+    "answer": "a relatively small margin between effective and harmful concentrations",
+    "explanation": "Dar terapötik aralık etkin ve zararlı konsantrasyonlar arasındaki sınırlı farktır."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-health-infection",
+    "blank": 1,
+    "word": "Antimicrobial resistance occurs when microorganisms become less susceptible (1) _____ drugs that were previously effective against them. Inappropriate antimicrobial use can (2) _____ the selection of resistant organisms. Infection prevention measures are important (3) _____ they reduce opportunities for transmission. Treatment decisions should be based on clinical findings and microbiological evidence (4) _____ available. These strategies can help preserve the (5) _____ of existing drugs.\n\n(1) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "to",
+      "at",
+      "of",
+      "by",
+      "into"
+    ],
+    "answer": "to",
+    "explanation": "Susceptible to kalıbı."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-health-infection",
+    "blank": 2,
+    "word": "Antimicrobial resistance occurs when microorganisms become less susceptible (1) _____ drugs that were previously effective against them. Inappropriate antimicrobial use can (2) _____ the selection of resistant organisms. Infection prevention measures are important (3) _____ they reduce opportunities for transmission. Treatment decisions should be based on clinical findings and microbiological evidence (4) _____ available. These strategies can help preserve the (5) _____ of existing drugs.\n\n(2) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "promote",
+      "promotion",
+      "promoted",
+      "promoting",
+      "promotes"
+    ],
+    "answer": "promote",
+    "explanation": "Can sonrası yalın fiil."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-health-infection",
+    "blank": 3,
+    "word": "Antimicrobial resistance occurs when microorganisms become less susceptible (1) _____ drugs that were previously effective against them. Inappropriate antimicrobial use can (2) _____ the selection of resistant organisms. Infection prevention measures are important (3) _____ they reduce opportunities for transmission. Treatment decisions should be based on clinical findings and microbiological evidence (4) _____ available. These strategies can help preserve the (5) _____ of existing drugs.\n\n(3) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "because",
+      "despite",
+      "unless",
+      "whereas",
+      "although"
+    ],
+    "answer": "because",
+    "explanation": "Because neden bildirir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-health-infection",
+    "blank": 4,
+    "word": "Antimicrobial resistance occurs when microorganisms become less susceptible (1) _____ drugs that were previously effective against them. Inappropriate antimicrobial use can (2) _____ the selection of resistant organisms. Infection prevention measures are important (3) _____ they reduce opportunities for transmission. Treatment decisions should be based on clinical findings and microbiological evidence (4) _____ available. These strategies can help preserve the (5) _____ of existing drugs.\n\n(4) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "when",
+      "whose",
+      "whom",
+      "what",
+      "which"
+    ],
+    "answer": "when",
+    "explanation": "When available: mevcut olduğunda."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-health-infection",
+    "blank": 5,
+    "word": "Antimicrobial resistance occurs when microorganisms become less susceptible (1) _____ drugs that were previously effective against them. Inappropriate antimicrobial use can (2) _____ the selection of resistant organisms. Infection prevention measures are important (3) _____ they reduce opportunities for transmission. Treatment decisions should be based on clinical findings and microbiological evidence (4) _____ available. These strategies can help preserve the (5) _____ of existing drugs.\n\n(5) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "effectiveness",
+      "effective",
+      "effectively",
+      "affect",
+      "effecting"
+    ],
+    "answer": "effectiveness",
+    "explanation": "The effectiveness of: etkinliği."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-health-genetics",
+    "blank": 1,
+    "word": "Genetic variants may influence an individual's susceptibility to disease. However, carrying a particular variant does not (1) _____ mean that a disorder will develop. Environmental exposures and other genetic factors may contribute (2) _____ the eventual outcome. Genetic counselling helps individuals understand the implications of test results, (3) _____ may be uncertain. Decisions about further testing should be made (4) _____ careful consideration of potential benefits and limitations. This approach supports informed decision (5) _____.\n\n(1) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "necessarily",
+      "necessary",
+      "necessity",
+      "necessitate",
+      "necessitated"
+    ],
+    "answer": "necessarily",
+    "explanation": "Not necessarily: mutlaka değil."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-health-genetics",
+    "blank": 2,
+    "word": "Genetic variants may influence an individual's susceptibility to disease. However, carrying a particular variant does not (1) _____ mean that a disorder will develop. Environmental exposures and other genetic factors may contribute (2) _____ the eventual outcome. Genetic counselling helps individuals understand the implications of test results, (3) _____ may be uncertain. Decisions about further testing should be made (4) _____ careful consideration of potential benefits and limitations. This approach supports informed decision (5) _____.\n\n(2) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "to",
+      "of",
+      "at",
+      "by",
+      "into"
+    ],
+    "answer": "to",
+    "explanation": "Contribute to: katkıda bulunmak."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-health-genetics",
+    "blank": 3,
+    "word": "Genetic variants may influence an individual's susceptibility to disease. However, carrying a particular variant does not (1) _____ mean that a disorder will develop. Environmental exposures and other genetic factors may contribute (2) _____ the eventual outcome. Genetic counselling helps individuals understand the implications of test results, (3) _____ may be uncertain. Decisions about further testing should be made (4) _____ careful consideration of potential benefits and limitations. This approach supports informed decision (5) _____.\n\n(3) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "which",
+      "who",
+      "whose",
+      "whom",
+      "what"
+    ],
+    "answer": "which",
+    "explanation": "Which önceki test sonuçlarına gönderme yapar."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-health-genetics",
+    "blank": 4,
+    "word": "Genetic variants may influence an individual's susceptibility to disease. However, carrying a particular variant does not (1) _____ mean that a disorder will develop. Environmental exposures and other genetic factors may contribute (2) _____ the eventual outcome. Genetic counselling helps individuals understand the implications of test results, (3) _____ may be uncertain. Decisions about further testing should be made (4) _____ careful consideration of potential benefits and limitations. This approach supports informed decision (5) _____.\n\n(4) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "after",
+      "among",
+      "onto",
+      "between",
+      "across"
+    ],
+    "answer": "after",
+    "explanation": "After careful consideration: dikkatli değerlendirme sonrasında."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-health-genetics",
+    "blank": 5,
+    "word": "Genetic variants may influence an individual's susceptibility to disease. However, carrying a particular variant does not (1) _____ mean that a disorder will develop. Environmental exposures and other genetic factors may contribute (2) _____ the eventual outcome. Genetic counselling helps individuals understand the implications of test results, (3) _____ may be uncertain. Decisions about further testing should be made (4) _____ careful consideration of potential benefits and limitations. This approach supports informed decision (5) _____.\n\n(5) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "making",
+      "made",
+      "makes",
+      "make",
+      "maker"
+    ],
+    "answer": "making",
+    "explanation": "Decision making: karar verme."
   }
 ]
