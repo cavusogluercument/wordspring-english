@@ -18,3 +18,4 @@ jobs:
       - run: node tests/learning-engine-v2.cjs
       - run: node tests/learning-quiz-v2.cjs
       - run: node tests/academic-packs-v2.cjs
+      - run: node tests/context-quiz-v2.cjs
