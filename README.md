@@ -355,3 +355,5 @@ Aşama 98: 40 kelime ailesi kaydı eklendi/güncellendi; türevler, örnek cüml
 Aşama 99: 40 yeni hafıza hikâyesi, emoji çağrışımı, örnek cümle ve çeviri eklendi. Görseller emoji tabanlıdır; bağımsız çizim dosyaları eklenmedi. CI ve cihaz doğrulaması bekleniyor.
 
 Aşama 100: GitHub Actions 51810732162 denetiminde altı v2 test adımı başarılı; entegrasyon 99/100 benzersiz gramer sorusu nedeniyle durdu. Tekrarlanan soru metni düzeltildi (cd53ddb). Yeni CI ve APK sonucu bekleniyor; fiziksel cihaz ses/mikrofon testi yapılmadı.
+
+Aşama 100 doğrulama: [V2 testleri](https://github.com/cavusogluercument/wordspring-english/actions/runs/51810890512), [smoke](https://github.com/cavusogluercument/wordspring-english/actions/runs/51810890508) ve [Android debug APK](https://github.com/cavusogluercument/wordspring-english/actions/runs/51810890543/artifacts/17857039923) başarılı. Ses testi mock köprü ile yapılmıştır; fiziksel cihaz, gerçek mikrofon ve çevrimdışı kullanım doğrulaması bekleniyor. Üretim imzası yoktur.
