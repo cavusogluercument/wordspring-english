@@ -8,3 +8,5 @@ for(const [name,entries,min] of [["context",context,114],["stories",stories,36],
 console.log("Expanded content integrity checks passed");
 
 const packs=require("../data/academic-packs-v2.js");const unique=new Set(Object.values(packs).flat().map(x=>x.word.trim().toLowerCase()));a.ok(unique.size>=524,"Academic vocabulary milestone");a.ok(reading.reduce((n,d)=>n+d.questions.length,0)>=51);for(const category of ["Fen","Sağlık","Sosyal"])a.ok(reading.filter(d=>d.category===category).length>=6,category);a.equal(new Set(grammar.map(q=>q.prompt)).size,grammar.length);console.log("Stage 81 content milestones passed");
+
+const pilot=require("../data/exam-practice-osym-v2.json");a.ok(pilot.length>=12);for(const field of ["YDS","Fen","Sağlık","Sosyal"])a.ok(pilot.filter(q=>q.field===field).length>=3);for(const q of pilot){a.equal(q.options.length,5);a.equal(new Set(q.options).size,5);a.ok(q.options.includes(q.answer)&&q.explanation&&q.word); }a.ok(core.includes("./data/exam-practice-osym-v2.json"));console.log("Exam pilot checks passed");
