@@ -16,6 +16,7 @@ Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / Y
 | Kelime Akademisi | Birleştirilmiş katalog, 10 kelimelik seviyeler, üç ayrı günde doğru cevapla öğrenme |
 | Kelime Testleri | Çoktan seçmeli test, eşleştirme, yanlışlar defteri |
 | Akademik paketler | YDS, Fen, Sağlık ve Sosyal alanlarında 30'ar kayıt; toplam 120 kayıt |
+| Akademik bağlam | 18 çift dilli örnek, kelime öbekleri ve uygun yakın anlamlar |
 | Hafıza hikâyeleri | 12 özgün hikâye, örnekler ve kelime ilişkileri |
 | Performans | 7/30 günlük geçmiş, XP, seri, başarı oranı ve tekrar önerileri |
 | Mobil | Alt hızlı navigasyon, dokunma hedefleri ve güvenli ekran alanı |
