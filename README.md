@@ -270,3 +270,6 @@ Aşama 57: karma deneme bankası 26 özgün, beş seçenekli ve açıklamalı so
 - [Gerçek tarayıcı ekran görüntüleri (ZIP)](https://github.com/cavusogluercument/wordspring-english/actions/runs/51796046660/artifacts/17852608346) — 27,6 MB, başarılı görsel denetim.
 - [Android derlemeleri](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml): başarılı çalıştırmayı seç, artifact ZIP dosyasını indir, APK'yı çıkar ve Android cihazında kur. Debug sürümdür; fiziksel cihaz doğrulaması bekleniyor.
 - 025d37f: smoke, öğrenme motoru ve görsel denetim başarılı. Android Java hatası sonraki commit ile düzeltildi; yeni derleme sonucu bekleniyor.
+
+## Aşama 60 — Beta sürüm adayı
+[Sürüm notları ve kabul kontrol listesi](RELEASE_NOTES_V2.md). Son Android derleme: [51796217005](https://github.com/cavusogluercument/wordspring-english/actions/runs/51796217005). Kararlı yayın, fiziksel cihaz testi ve içerik hedefleri henüz tamamlanmadı.
