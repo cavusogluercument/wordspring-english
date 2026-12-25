@@ -359,3 +359,5 @@ Aşama 100: GitHub Actions 51810732162 denetiminde altı v2 test adımı başar�
 Aşama 100 doğrulama: [V2 testleri](https://github.com/cavusogluercument/wordspring-english/actions/runs/51810890512), [smoke](https://github.com/cavusogluercument/wordspring-english/actions/runs/51810890508) ve [Android debug APK](https://github.com/cavusogluercument/wordspring-english/actions/runs/51810890543/artifacts/17857039923) başarılı. Ses testi mock köprü ile yapılmıştır; fiziksel cihaz, gerçek mikrofon ve çevrimdışı kullanım doğrulaması bekleniyor. Üretim imzası yoktur.
 
 Aşama 101: YDS alanına 12 özgün soru eklendi. YDS havuzu 41/80, pilot banka 128 soru. Tam 80 soruluk deneme henüz tamamlanmadı; yeni CI bekleniyor.
+
+Aşama 101 devamı: iki özgün okuma metni (8 soru) ve bir 5 boşluklu cloze metni eklendi. YDS 54/80, pilot banka 141 soru. Yapısal kontrol başarılı; CI ve dilsel inceleme bekleniyor.
