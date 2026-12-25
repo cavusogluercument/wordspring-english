@@ -1,0 +1,5 @@
+(function(root){
+function shuffle(a,rng=Math.random){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function questions(data,mode="cloze",rng=Math.random){const entries=Object.entries(data||{});return shuffle(entries,rng).flatMap(([word,row])=>{let prompt,answer,pool;if(mode==="synonym"){if(!row.synonym)return [];prompt=word;answer=row.synonym;pool=entries.map(([w,r])=>r.synonym).filter(Boolean);}else{const escaped=word.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");const re=new RegExp("\\b"+escaped+"\\b","i");if(!re.test(row.example))return [];prompt=row.example.replace(re,"_____");answer=word;pool=entries.map(([w])=>w);}const wrong=shuffle([...new Set(pool.filter(x=>x.toLowerCase()!==answer.toLowerCase()))],rng).slice(0,3);if(wrong.length<3)return [];return [{word,prompt,answer,options:shuffle([answer,...wrong],rng),translation:row.translation,example:row.example}];});}
+const api={questions};if(typeof module==="object"&&module.exports)module.exports=api;else root.WordSpringContextQuizV2=api;
+})(globalThis);
