@@ -78,13 +78,13 @@
     "field": "Sağlık",
     "category": "Kelime",
     "level": "B2",
-    "word": "Symptoms may _____ after treatment, even when the underlying condition has not been eliminated.",
+    "word": "Symptoms may _____ after treatment, even though the underlying condition remains and the improvement may be temporary.",
     "options": [
       "subside",
       "emerge",
       "intensify",
       "accumulate",
-      "persist"
+      "recur"
     ],
     "answer": "subside",
     "explanation": "Subside azalmak; even when karşıtlık oluşturur."
@@ -318,7 +318,7 @@
     "field": "Fen",
     "category": "Anlam bütünlüğü",
     "level": "B2",
-    "word": "(I) Thermal insulation reduces heat transfer through building walls. (II) Its effectiveness depends partly on material thickness. (III) Air pockets can also reduce heat conduction. (IV) The orbital period of Mars is longer than that of Earth. (V) Proper installation helps prevent thermal bridges.",
+    "word": "(I) Thermal insulation reduces heat transfer through building walls. (II) Its effectiveness depends partly on material thickness. (III) Air pockets can also reduce heat conduction. (IV) Thermal expansion is used to estimate dimensional changes in metal components. (V) Proper installation helps prevent thermal bridges.",
     "options": [
       "IV",
       "I",
@@ -327,13 +327,13 @@
       "V"
     ],
     "answer": "IV",
-    "explanation": "IV astronomiyle ilgilidir; diğer cümleler ısı yalıtımını anlatır."
+    "explanation": "IV diğer cümlelerin ortak odağından ayrılır: ısı yalıtımı yerine boyutsal genleşme."
   },
   {
     "field": "Sağlık",
     "category": "Anlam bütünlüğü",
     "level": "B2",
-    "word": "(I) Hand hygiene helps reduce the transmission of pathogens. (II) Healthcare workers should clean their hands at appropriate times. (III) Alcohol-based hand rubs are useful in many clinical situations. (IV) Some genetic disorders follow an autosomal recessive inheritance pattern. (V) Access to hand hygiene supplies supports adherence.",
+    "word": "(I) Hand hygiene helps reduce the transmission of pathogens. (II) Healthcare workers should clean their hands at appropriate times. (III) Alcohol-based hand rubs are useful in many clinical situations. (IV) Antibiotic susceptibility testing helps clinicians select treatment for bacterial infections. (V) Access to hand hygiene supplies supports adherence.",
     "options": [
       "IV",
       "I",
@@ -342,13 +342,13 @@
       "V"
     ],
     "answer": "IV",
-    "explanation": "IV genetik kalıtımla ilgilidir; diğerleri el hijyenini anlatır."
+    "explanation": "IV diğer cümlelerin ortak odağından ayrılır: el hijyeni yerine antibiyotik seçimi."
   },
   {
     "field": "Sosyal",
     "category": "Anlam bütünlüğü",
     "level": "B2",
-    "word": "(I) Migration can change the demographic composition of cities. (II) New residents may increase demand for housing. (III) Local authorities may need to adapt public services. (IV) The melting point of pure copper is approximately 1085°C. (V) Integration policies can help address emerging social needs.",
+    "word": "(I) Migration can change the demographic composition of cities. (II) New residents may increase demand for housing. (III) Local authorities may need to adapt public services. (IV) International trade agreements can influence tariffs on manufactured goods. (V) Integration policies can help address emerging social needs.",
     "options": [
       "IV",
       "I",
@@ -357,7 +357,7 @@
       "V"
     ],
     "answer": "IV",
-    "explanation": "IV metalin erime noktasıyla ilgilidir; diğerleri göçün kentsel etkilerini anlatır."
+    "explanation": "IV diğer cümlelerin ortak odağından ayrılır: göçün kentsel etkileri yerine ticaret tarifeleri."
   },
   {
     "field": "Fen",
@@ -371,7 +371,7 @@
       "Unless",
       "Although",
       "Whereas",
-      "Once"
+      "Provided that"
     ],
     "answer": "Because",
     "explanation": "Because neden bildirir."
