@@ -365,3 +365,5 @@ Aşama 101 devamı: iki özgün okuma metni (8 soru) ve bir 5 boşluklu cloze me
 Aşama 101.3: YDS havuzu 80 özgün soruya ulaştı (180 dakika); pilot banka 167 soru. Dağılım resmi ÖSYM sınavıyla birebir aynı değildir. Yapısal kontrol başarılı, yeni CI ve uzman incelemesi bekleniyor.
 
 Aşama 102: YÖKDİL Fen havuzuna 12 özgün soru eklendi. Fen 41/80, YDS 80/80, pilot banka 179 soru. Yapısal kontrol başarılı; CI ve uzman incelemesi bekleniyor.
+
+Aşama 102.2: Fen alanına üç okuma metni (9 soru) ve iki cloze metni (10 soru) eklendi. Fen 60/80, pilot banka 198 soru. Yapısal kontrol başarılı; CI ve uzman incelemesi bekleniyor.
