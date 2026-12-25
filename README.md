@@ -265,3 +265,8 @@ Kişisel koleksiyonlarda isteğe bağlı İngilizce kelime + Türkçe anlam sesl
 Aşama 56: YDS, Fen, Sağlık ve Sosyal paketlerine 15'er aday terim eklendi; paket içi tekrarlar otomatik elenir.
 
 Aşama 57: karma deneme bankası 26 özgün, beş seçenekli ve açıklamalı soruya genişletildi; kelime bilgisi ve anlam bütünlüğü kategorileri eklendi. Tam 80 soruluk deneme henüz hazır değil.
+
+## Görsel denetim ve kurulum
+- [Gerçek tarayıcı ekran görüntüleri (ZIP)](https://github.com/cavusogluercument/wordspring-english/actions/runs/51796046660/artifacts/17852608346) — 27,6 MB, başarılı görsel denetim.
+- [Android derlemeleri](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml): başarılı çalıştırmayı seç, artifact ZIP dosyasını indir, APK'yı çıkar ve Android cihazında kur. Debug sürümdür; fiziksel cihaz doğrulaması bekleniyor.
+- 025d37f: smoke, öğrenme motoru ve görsel denetim başarılı. Android Java hatası sonraki commit ile düzeltildi; yeni derleme sonucu bekleniyor.
