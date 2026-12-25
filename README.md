@@ -375,3 +375,5 @@ Aşama 103: Sağlık alanına 15 özgün soru eklendi. Sağlık 44/80, pilot ban
 Aşama 103.2: Sağlık alanına dört okuma metni (12 soru) ve iki cloze metni (10 soru) eklendi. Sağlık 66/80, pilot banka 255 soru. Yapısal kontrol başarılı; CI ve uzman incelemesi bekleniyor.
 
 Aşama 103.3: Sağlık havuzu 80 özgün soruya, pilot banka 269 soruya ulaştı. YDS, Fen ve Sağlık tam uzunlukta. Dağılımlar resmi ÖSYM ile birebir değildir; yapısal kontrol başarılı, CI ve uzman incelemesi bekleniyor.
+
+Aşama 104: Sosyal alanına 15 özgün soru eklendi (bir okuma metni dahil). Sosyal 44/80, pilot banka 284 soru. Yapısal kontrol başarılı; CI ve uzman incelemesi bekleniyor.
