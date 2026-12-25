@@ -339,3 +339,5 @@ Aşama 90: alan denemesi oluşturucu eklendi. Soru türlerine göre sıralama, m
 Aşama 91: hedef puan (55–100), kategori doğruluğu, yanlış/boş sayısı, gereken ek doğru, 80 soru hedefi ve 30–120 dakikalık ağırlıklı çalışma önerisi sınav sonuçlarına eklendi. Hedef cihazda saklanır; kısa test puanı gerçek sınav tahmini değildir. Kural tabanlı analiz, çevrimdışı v15 ve testler eklendi; CI bekleniyor.
 
 Aşama 92: 240 aday akademik terim eklendi; tekrarlar ayıklandı. Benzersiz akademik havuz 731 kelime ({"yds":193,"fen":185,"saglik":179,"sosyal":178}). 1000 kelime hedefi devam ediyor; CI ve dilsel uzman incelemesi bekleniyor.
+
+Aşama 93: 320 aday terim eklendi. Benzersiz akademik havuz 1018; alan dağılımı {"yds":271,"fen":262,"saglik":248,"sosyal":242}. Sayımlar kaynak kayıtlarından tekrarlar ayıklanarak hesaplandı; dilsel uzman denetimi ve CI bekleniyor.
