@@ -178,5 +178,185 @@
     ],
     "answer": "representative",
     "explanation": "Representative of temsil edici anlamındadır."
+  },
+  {
+    "field": "Fen",
+    "category": "Çeviri EN-TR",
+    "level": "B2",
+    "word": "Although the efficiency of solar cells has improved, their performance still depends on environmental conditions.",
+    "options": [
+      "Güneş hücrelerinin verimi artmış olsa da performansları hâlâ çevresel koşullara bağlıdır.",
+      "Çevresel koşullar iyileştiği için güneş hücrelerinin verimi artmıştır.",
+      "Güneş hücrelerinin performansı artık çevresel koşullardan bağımsızdır.",
+      "Güneş hücrelerinin verimi artmadıkça çevresel koşullar değişmez.",
+      "Çevresel koşullara rağmen güneş hücrelerinin verimi azalmıştır."
+    ],
+    "answer": "Güneş hücrelerinin verimi artmış olsa da performansları hâlâ çevresel koşullara bağlıdır.",
+    "explanation": "Although karşıtlık, still ise devamlılık bildirir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Çeviri EN-TR",
+    "level": "B2",
+    "word": "Early intervention may reduce the risk of complications, particularly in patients with chronic conditions.",
+    "options": [
+      "Erken müdahale, özellikle kronik hastalığı olan kişilerde komplikasyon riskini azaltabilir.",
+      "Erken müdahale yalnızca akut hastalıklarda komplikasyonları önler.",
+      "Kronik hastalıklar erken müdahale riskini artırabilir.",
+      "Komplikasyonlar özellikle erken müdahale edilen hastalarda artar.",
+      "Erken müdahale kronik hastalığı olan herkesin iyileşmesini sağlar."
+    ],
+    "answer": "Erken müdahale, özellikle kronik hastalığı olan kişilerde komplikasyon riskini azaltabilir.",
+    "explanation": "May olasılık, particularly özellikle anlamındadır."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Çeviri TR-EN",
+    "level": "B2",
+    "word": "Eğitime erişimin artması, gelir eşitsizliğinin mutlaka azalacağı anlamına gelmez.",
+    "options": [
+      "Greater access to education does not necessarily mean that income inequality will decrease.",
+      "Greater access to education necessarily reduces income inequality.",
+      "Income inequality prevents any increase in access to education.",
+      "Access to education decreases whenever income inequality falls.",
+      "Income inequality must decline before education becomes accessible."
+    ],
+    "answer": "Greater access to education does not necessarily mean that income inequality will decrease.",
+    "explanation": "Not necessarily mutlaka değil anlamındadır."
+  },
+  {
+    "field": "YDS",
+    "category": "Çeviri TR-EN",
+    "level": "B2",
+    "word": "Araştırmacılar, sonuçların başka çalışmalarla doğrulanması gerektiğini vurgulamaktadır.",
+    "options": [
+      "Researchers emphasize that the findings need to be confirmed by other studies.",
+      "Researchers claim that other studies have already confirmed the findings.",
+      "Researchers deny that the findings require further investigation.",
+      "Other studies emphasize that researchers must change their findings.",
+      "Researchers suggest that the findings cannot be confirmed by other studies."
+    ],
+    "answer": "Researchers emphasize that the findings need to be confirmed by other studies.",
+    "explanation": "Need to be confirmed edilgen gereklilik bildirir."
+  },
+  {
+    "field": "Fen",
+    "category": "Paragraf tamamlama",
+    "level": "B2",
+    "word": "Materials used in bridges are exposed to repeated loads. Over time, these loads may cause microscopic cracks. _____. For this reason, regular inspections are essential.",
+    "options": [
+      "Such cracks can gradually grow and compromise structural integrity",
+      "Repeated loads always improve the strength of materials",
+      "Bridge inspections eliminate the need for engineering design",
+      "Microscopic cracks occur only during manufacturing",
+      "The cost of construction depends primarily on land prices"
+    ],
+    "answer": "Such cracks can gradually grow and compromise structural integrity",
+    "explanation": "Boşluk çatlaklar ile düzenli denetim gerekliliği arasında bağlantı kurar."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Paragraf tamamlama",
+    "level": "B2",
+    "word": "Antibiotics are effective against susceptible bacteria. However, their unnecessary use can contribute to resistance. _____. These measures can help preserve the effectiveness of existing drugs.",
+    "options": [
+      "Prescribing antibiotics appropriately and preventing infections are therefore important",
+      "Antibiotics are equally effective against all viruses",
+      "Resistance makes every bacterial infection harmless",
+      "All infections require immediate antibiotic treatment",
+      "The development of resistance is unrelated to antibiotic exposure"
+    ],
+    "answer": "Prescribing antibiotics appropriately and preventing infections are therefore important",
+    "explanation": "These measures önceki cümledeki uygun reçeteleme ve enfeksiyon önlemeye gönderme yapar."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Paragraf tamamlama",
+    "level": "B2",
+    "word": "Urban green spaces can improve residents' quality of life. Yet access to such spaces is often uneven. _____. Urban planning should therefore consider the distribution as well as the total area of parks.",
+    "options": [
+      "Some neighborhoods may have far fewer accessible parks than others",
+      "All urban residents have identical access to parks",
+      "The history of agriculture extends over thousands of years",
+      "Public parks are unrelated to urban planning",
+      "Increasing the total park area always eliminates access disparities"
+    ],
+    "answer": "Some neighborhoods may have far fewer accessible parks than others",
+    "explanation": "Eşitsiz erişim ile parkların dağılımı arasındaki bağlantı kurulur."
+  },
+  {
+    "field": "YDS",
+    "category": "Yakın anlam",
+    "level": "B2",
+    "word": "The benefits of the new policy are unlikely to become apparent unless it is implemented consistently.",
+    "options": [
+      "The advantages of the policy will probably remain unclear if its implementation is inconsistent.",
+      "The policy will certainly succeed regardless of how it is implemented.",
+      "The policy cannot be implemented until its benefits become apparent.",
+      "Consistent implementation is unlikely because the policy has no benefits.",
+      "The benefits of the policy are already apparent despite inconsistent implementation."
+    ],
+    "answer": "The advantages of the policy will probably remain unclear if its implementation is inconsistent.",
+    "explanation": "Unless koşulu ve unlikely olasılık derecesi korunmalıdır."
+  },
+  {
+    "field": "YDS",
+    "category": "Diyalog",
+    "level": "B2",
+    "word": "A: Why are the researchers reluctant to generalize their findings? B: _____ A: So a larger and more diverse sample would be helpful.",
+    "options": [
+      "Because their participants were drawn from a relatively narrow population.",
+      "Because their sample represents every demographic group.",
+      "Because the study has already been replicated worldwide.",
+      "Because they intend to reduce the diversity of participants.",
+      "Because generalization requires no empirical evidence."
+    ],
+    "answer": "Because their participants were drawn from a relatively narrow population.",
+    "explanation": "Son replik örneklemin dar kapsamlı olduğunu gösterir."
+  },
+  {
+    "field": "Fen",
+    "category": "Anlam bütünlüğü",
+    "level": "B2",
+    "word": "(I) Thermal insulation reduces heat transfer through building walls. (II) Its effectiveness depends partly on material thickness. (III) Air pockets can also reduce heat conduction. (IV) The orbital period of Mars is longer than that of Earth. (V) Proper installation helps prevent thermal bridges.",
+    "options": [
+      "IV",
+      "I",
+      "II",
+      "III",
+      "V"
+    ],
+    "answer": "IV",
+    "explanation": "IV astronomiyle ilgilidir; diğer cümleler ısı yalıtımını anlatır."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Anlam bütünlüğü",
+    "level": "B2",
+    "word": "(I) Hand hygiene helps reduce the transmission of pathogens. (II) Healthcare workers should clean their hands at appropriate times. (III) Alcohol-based hand rubs are useful in many clinical situations. (IV) Some genetic disorders follow an autosomal recessive inheritance pattern. (V) Access to hand hygiene supplies supports adherence.",
+    "options": [
+      "IV",
+      "I",
+      "II",
+      "III",
+      "V"
+    ],
+    "answer": "IV",
+    "explanation": "IV genetik kalıtımla ilgilidir; diğerleri el hijyenini anlatır."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Anlam bütünlüğü",
+    "level": "B2",
+    "word": "(I) Migration can change the demographic composition of cities. (II) New residents may increase demand for housing. (III) Local authorities may need to adapt public services. (IV) The melting point of pure copper is approximately 1085°C. (V) Integration policies can help address emerging social needs.",
+    "options": [
+      "IV",
+      "I",
+      "II",
+      "III",
+      "V"
+    ],
+    "answer": "IV",
+    "explanation": "IV metalin erime noktasıyla ilgilidir; diğerleri göçün kentsel etkilerini anlatır."
   }
 ]
