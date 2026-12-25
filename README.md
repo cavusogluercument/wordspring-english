@@ -9,7 +9,7 @@ Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / Y
 [![Learning engine](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml)
 [![Android APK](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml)
 
-## Güncel V2 durumu — Aşama 105.6 (test doğrulaması bekliyor)
+## Güncel V2 durumu — Aşama 106.1
 
 | Gösterge | Durum |
 | --- | --- |
@@ -409,3 +409,5 @@ Aşama 105.4: vary, consistent, valid, precise, efficient, stable ve immune içi
 Aşama 105.5: 16 özgün akademik kalıp için çift dilli bağlam kaydı eklendi. Tekrar ve kayıt biçimi kontrolleri başarılı. Bu kayıtların katalog ve alıştırma arayüzünde erişilebilirliği 105.6 entegrasyonunda doğrulanmalıdır. Kaynak commit: 81e3f27.
 
 Aşama 105.6: 320 soru, alan başına 80 soru, 180 dakika, benzersiz seçenekler, yeni bağlamlar, kelime aileleri ve bağlam alıştırmaları için regresyon testleri eklendi. Kaynak commit: 362c58e. CI sonucu henüz görünmüyor; sözlük arayüzü ve cihaz doğrulaması tamamlanmadı.
+
+Aşama 105.6 CI doğrulaması: learning engine 51822344546 ve smoke 51822344572 başarılı; fiziksel cihaz ve sözlük arayüzü doğrulaması bekliyor. Aşama 106.1: aynı sınav etiketindeki son 10 sonuç için ortalama, en iyi puan, son değişim ve grafik; 70/80/90 hedef karşılaştırması eklendi. Kaynak 6788afa, arayüz 77c569f, test 5d4c4bc. Yeni CI ve tarayıcı doğrulaması bekliyor. Farklı etiketler karıştırılmaz; aynı etiketli farklı zorluktaki denemeler eşdeğer kabul edilmemelidir.
