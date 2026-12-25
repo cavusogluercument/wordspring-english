@@ -321,3 +321,5 @@ Aşama 80: 9 özgün B2 akademik metin, 27 beş seçenekli soru, Türkçe açık
 Aşama 81: çevrimdışı önbellek v12, akademik içerik ve öğrenme modülü değişikliklerinde Android CI tetikleyicileri, 524 benzersiz akademik kelime, 114 bağlam, 100 gramer sorusu, 18 metin ve 51 okuma sorusu için minimum entegrasyon kontrolleri eklendi. Yeni derleme sonucu bekleniyor.
 
 Aşama 83: `data/exam-practice-osym-v2.json` dosyasında 12 özgün, beş seçenekli B2 pilot soru (YDS, Fen, Sağlık, Sosyal) hazırlandı. Henüz uygulama arayüzüne bağlanmadı; mevcut 80 soruluk deneme bankası değişmedi. Referans: https://www.osym.gov.tr/2025yds1-temel-soru-kitapciklarinin-yayimlanmasi-10 ve https://osym.gov.tr/2025yokdil1-temel-soru-kitapciklarinin-yayimlanmasi-10 . ÖSYM soruları kopyalanmadı.
+
+Aşama 84: ÖSYM tarzı 12 özgün pilot soru Deneme Sınavları 2.0 ekranına bağlandı. Alan ve soru türü filtreleri, karışık seçenekler, mevcut süre/sonuç/yanlış tekrar altyapısı, çevrimdışı önbellek v13 ve entegrasyon kontrolleri eklendi. Tam ÖSYM denemesi değildir; CI ve cihaz doğrulaması bekleniyor.
