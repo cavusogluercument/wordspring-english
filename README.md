@@ -325,3 +325,5 @@ Aşama 83: `data/exam-practice-osym-v2.json` dosyasında 12 özgün, beş seçen
 Aşama 84: ÖSYM tarzı 12 özgün pilot soru Deneme Sınavları 2.0 ekranına bağlandı. Alan ve soru türü filtreleri, karışık seçenekler, mevcut süre/sonuç/yanlış tekrar altyapısı, çevrimdışı önbellek v13 ve entegrasyon kontrolleri eklendi. Tam ÖSYM denemesi değildir; CI ve cihaz doğrulaması bekleniyor.
 
 Aşama 85: 12 özgün soru eklendi (çeviri, paragraf tamamlama, anlam bütünlüğü, YDS yakın anlam ve diyalog). Pilot toplam 24 soru; alan ve kategori filtreleri mevcut altyapıdan beslenir. Cloze test ve kalite denetimi sonraki aşamada.
+
+Aşama 86: dört sınav alanına birer özgün beş boşluklu cloze metni (20 soru) eklendi. Pilot banka 44 soru, alan başına 11. Cloze soruları aynı metin altında ardışık tutulur; seçenekler karıştırılır. CI ve cihaz doğrulaması bekleniyor.
