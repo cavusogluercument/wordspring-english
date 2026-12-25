@@ -1804,5 +1804,185 @@
     ],
     "answer": "Since participation had already begun to fall, the new policy cannot readily be regarded as the only explanation.",
     "explanation": "Preceded önce gerçekleştiğini, solely yalnızca anlamını taşır."
+  },
+  {
+    "field": "YDS",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The committee postponed its decision because the available evidence was too _____ to support a definitive conclusion.",
+    "options": [
+      "inconclusive",
+      "abundant",
+      "explicit",
+      "unanimous",
+      "decisive"
+    ],
+    "answer": "inconclusive",
+    "explanation": "Inconclusive kesin sonuca ulaştırmayan anlamındadır."
+  },
+  {
+    "field": "YDS",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The new regulations are intended to _____ the adverse effects of industrial pollution.",
+    "options": [
+      "mitigate",
+      "intensify",
+      "conceal",
+      "replicate",
+      "anticipate"
+    ],
+    "answer": "mitigate",
+    "explanation": "Mitigate olumsuz etkileri hafifletmek demektir."
+  },
+  {
+    "field": "YDS",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "By the time the revised guidelines are published, the panel _____ all submitted comments.",
+    "options": [
+      "will have reviewed",
+      "had reviewed",
+      "reviews",
+      "would review",
+      "was reviewing"
+    ],
+    "answer": "will have reviewed",
+    "explanation": "Gelecekteki bir noktadan önce tamamlanacak eylem future perfect gerektirir."
+  },
+  {
+    "field": "YDS",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The researchers insisted that the original data _____ available to independent reviewers.",
+    "options": [
+      "be made",
+      "was making",
+      "has made",
+      "makes",
+      "to make"
+    ],
+    "answer": "be made",
+    "explanation": "Insist that ile talep bildiren mandative subjunctive: be made."
+  },
+  {
+    "field": "YDS",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Unless the underlying assumptions are explicitly stated, _____.",
+    "options": [
+      "readers may struggle to evaluate the validity of the conclusions",
+      "the conclusions must be accepted without question",
+      "all readers will reach identical conclusions",
+      "the assumptions become universally valid",
+      "the results cannot contain any uncertainty"
+    ],
+    "answer": "readers may struggle to evaluate the validity of the conclusions",
+    "explanation": "Unless koşul bildirir; varsayımlar açıklanmazsa değerlendirme zorlaşabilir."
+  },
+  {
+    "field": "YDS",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Although digital archives can improve access to historical documents, _____.",
+    "options": [
+      "their long-term preservation still requires careful planning",
+      "physical documents never deteriorate",
+      "digitization eliminates all maintenance costs",
+      "every historical document is already online",
+      "accessibility is unrelated to archival practices"
+    ],
+    "answer": "their long-term preservation still requires careful planning",
+    "explanation": "Although ile erişim avantajına karşı koruma güçlüğü vurgulanır."
+  },
+  {
+    "field": "YDS",
+    "category": "Çeviri EN-TR",
+    "level": "B2",
+    "word": "The extent to which a policy succeeds depends partly on how effectively it is implemented.",
+    "options": [
+      "Bir politikanın ne ölçüde başarılı olduğu, kısmen ne kadar etkili uygulandığına bağlıdır.",
+      "Bir politika yalnızca uygulanmadan önce başarılı olabilir.",
+      "Politikanın uygulanması başarısının hiçbir yönünü etkilemez.",
+      "Bir politikanın başarısı tamamen maliyetine bağlıdır.",
+      "Politikanın etkili uygulanması her zaman başarısızlıkla sonuçlanır."
+    ],
+    "answer": "Bir politikanın ne ölçüde başarılı olduğu, kısmen ne kadar etkili uygulandığına bağlıdır.",
+    "explanation": "The extent to which: ne ölçüde; partly: kısmen."
+  },
+  {
+    "field": "YDS",
+    "category": "Çeviri TR-EN",
+    "level": "B2",
+    "word": "Yeni kanıtlar ortaya çıktıkça mevcut açıklamaların yeniden değerlendirilmesi gerekebilir.",
+    "options": [
+      "Existing explanations may need to be reassessed as new evidence emerges.",
+      "Existing explanations must prevent new evidence from emerging.",
+      "New evidence emerges only when existing explanations are rejected.",
+      "Existing explanations have never been reassessed despite new evidence.",
+      "New evidence makes every existing explanation irrelevant."
+    ],
+    "answer": "Existing explanations may need to be reassessed as new evidence emerges.",
+    "explanation": "As: -dıkça; may need to be reassessed: yeniden değerlendirilmesi gerekebilir."
+  },
+  {
+    "field": "YDS",
+    "category": "Diyalog",
+    "level": "B2",
+    "word": "A: Why did the team repeat the experiment? B: _____. A: So they wanted to check whether the initial result was reproducible.",
+    "options": [
+      "Because they needed to see if the same result could be obtained again",
+      "Because they had decided to abandon the research entirely",
+      "Because the initial results had already been independently replicated",
+      "Because the equipment was no longer available",
+      "Because they were preparing a historical review"
+    ],
+    "answer": "Because they needed to see if the same result could be obtained again",
+    "explanation": "Son replik tekrarlanabilirliği doğrulama amacını gösterir."
+  },
+  {
+    "field": "YDS",
+    "category": "Yakın anlam",
+    "level": "B2",
+    "word": "A decline in costs need not lead to a corresponding increase in demand.",
+    "options": [
+      "Lower costs do not necessarily produce a matching rise in demand.",
+      "Demand always rises when costs fall.",
+      "Costs can decline only when demand increases.",
+      "A rise in demand inevitably reduces costs.",
+      "Demand and costs must change at identical rates."
+    ],
+    "answer": "Lower costs do not necessarily produce a matching rise in demand.",
+    "explanation": "Need not: zorunlu değildir; corresponding: karşılık gelen."
+  },
+  {
+    "field": "YDS",
+    "category": "Paragraf tamamlama",
+    "level": "B2",
+    "word": "Public libraries increasingly provide access to digital resources. However, not all users possess the skills required to navigate online platforms. _____. Such support can help reduce barriers to information access.",
+    "options": [
+      "For this reason, many libraries offer training in basic digital skills",
+      "Consequently, printed books have ceased to exist",
+      "Digital platforms never require users to learn new skills",
+      "Libraries have no role in supporting access to information",
+      "All users already possess advanced technical expertise"
+    ],
+    "answer": "For this reason, many libraries offer training in basic digital skills",
+    "explanation": "Such support önceki cümledeki eğitim desteğine gönderme yapar."
+  },
+  {
+    "field": "YDS",
+    "category": "Anlam bütünlüğü",
+    "level": "B2",
+    "word": "(I) Urban trees provide shade during hot weather. (II) They can also reduce surface temperatures. (III) Their effectiveness varies with species and canopy size. (IV) The first commercial typewriters appeared in the nineteenth century. (V) Careful selection of trees can therefore improve urban cooling. Anlam bütünlüğünü bozan cümleyi seçiniz.",
+    "options": [
+      "IV",
+      "I",
+      "II",
+      "III",
+      "V"
+    ],
+    "answer": "IV",
+    "explanation": "IV daktilo tarihiyle ilgilidir; diğer cümleler kentsel ağaçların serinletici etkisini anlatır."
   }
 ]
