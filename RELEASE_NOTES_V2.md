@@ -24,3 +24,10 @@ This is a beta candidate on feature/wordspring-v2, not a stable release. Main re
 
 Verified Android debug APK (37182b8): https://github.com/cavusogluercument/wordspring-english/actions/runs/51796217005/artifacts/17851554606
 Gradle build and artifact upload passed; physical device validation remains pending.
+
+
+### 25 Aralık 2026 – Güncel Android beta
+- [APK arşivi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51803157247/artifacts/17855886131) — 4.085.526 bayt, derleme 51803157247 başarılı.
+- Kaynak commit: a1736ab; 80 karma soru, 27 gramer sorusu, 9 okuma metni, 36 kelime ailesi, 36 hafıza hikâyesi ve 326 benzersiz akademik kelime/kalıp.
+- Arşiv son erişim tarihi: 25 Mart 2027 (GitHub saklama süresine bağlı).
+- Fiziksel cihaz ses, mikrofon ve çevrimdışı testleri ile üretim imzası bekliyor.
