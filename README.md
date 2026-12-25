@@ -329,3 +329,5 @@ Aşama 85: 12 özgün soru eklendi (çeviri, paragraf tamamlama, anlam bütünl�
 Aşama 86: dört sınav alanına birer özgün beş boşluklu cloze metni (20 soru) eklendi. Pilot banka 44 soru, alan başına 11. Cloze soruları aynı metin altında ardışık tutulur; seçenekler karıştırılır. CI ve cihaz doğrulaması bekleniyor.
 
 Aşama 87: dört özgün akademik okuma metni ve 13 soru eklendi (YDS 4, her YÖKDİL alanı 3). Pilot toplam 57 soru. Ana fikir, ayrıntı, çıkarım, yazar tutumu ve bağlamda kelime anlamı ölçülür. Mevcut grup sıralama altyapısı kullanılır; CI ve cihaz doğrulaması bekleniyor.
+
+Aşama 88: seçili soru kökleri ve anlam bütünlüğü çeldiricileri gözden geçirildi. 57 pilot soru için benzersiz kök, beş farklı seçenek, geçerli cevap, alan/seviye ve metin grubu bütünlüğü kontrolleri genişletildi. Psikometrik zorluk ve tek doğru cevap garantisi otomatik kontrollerle sağlanamaz; uzman incelemesi ve CI sonucu bekleniyor.
