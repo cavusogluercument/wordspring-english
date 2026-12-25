@@ -263,3 +263,5 @@ Kişisel koleksiyonlarda isteğe bağlı İngilizce kelime + Türkçe anlam sesl
 10 kelimelik sesli yazım testi, hız seçimi, kayıtlı aksan, yanlış kelimelerin tekrar edilmesi ve performans kaydı.
 
 Aşama 56: YDS, Fen, Sağlık ve Sosyal paketlerine 15'er aday terim eklendi; paket içi tekrarlar otomatik elenir.
+
+Aşama 57: karma deneme bankası 26 özgün, beş seçenekli ve açıklamalı soruya genişletildi; kelime bilgisi ve anlam bütünlüğü kategorileri eklendi. Tam 80 soruluk deneme henüz hazır değil.
