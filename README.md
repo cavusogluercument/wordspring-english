@@ -222,3 +222,6 @@ Son 7 günlük başarı ve en az 20 işlem üzerinden kural tabanlı süre öner
 Karma akademik mini deneme: 10 özgün soru, 6 kategori, açıklamalı cevaplar ve kategori sonuçları. Resmi sınav soruları değildir.
 
 Sınav merkezi: yerel deneme geçmişi, puan çubukları, kategori sonuçları, soru işaretleme, tek aktif denemeyi sürdürme ve yanlış/boş soruları yeniden çözme. Sınav süresi çıkışta durmaz.
+
+### Akademik kelime genişletmesi
+YDS, Fen, Sağlık ve Sosyal paketlerine toplam 100 aday terim eklendi; paket içi tekrarlar otomatik elenir. 6.000 kelime hedefi devam etmektedir.
