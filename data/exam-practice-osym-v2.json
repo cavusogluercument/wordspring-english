@@ -4229,5 +4229,236 @@
     ],
     "answer": "II",
     "explanation": "II jeolojiyle ilgilidir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The transfer of decision-making authority from central government to local institutions is known as _____.",
+    "options": [
+      "decentralization",
+      "assimilation",
+      "urbanization",
+      "privatization",
+      "industrialization"
+    ],
+    "answer": "decentralization",
+    "explanation": "Decentralization: yetkinin yerel birimlere devri."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The ability of individuals to move between socioeconomic positions is called social _____.",
+    "options": [
+      "mobility",
+      "cohesion",
+      "isolation",
+      "conformity",
+      "identity"
+    ],
+    "answer": "mobility",
+    "explanation": "Social mobility: toplumsal hareketlilik."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "A tax that takes a larger percentage of income from higher earners is described as _____.",
+    "options": [
+      "progressive",
+      "regressive",
+      "voluntary",
+      "nominal",
+      "indirect"
+    ],
+    "answer": "progressive",
+    "explanation": "Progressive tax: artan oranlı vergi."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The policy, _____ was introduced in 2015, has undergone several revisions.",
+    "options": [
+      "which",
+      "who",
+      "where",
+      "what",
+      "whom"
+    ],
+    "answer": "which",
+    "explanation": "Virgüllü relative clause için which kullanılır."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "Had the archives been accessible earlier, historians _____ their conclusions sooner.",
+    "options": [
+      "might have revised",
+      "will revise",
+      "have revise",
+      "are revising",
+      "revise"
+    ],
+    "answer": "might have revised",
+    "explanation": "Devrik third conditional."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The survey was designed _____ differences in public attitudes across regions.",
+    "options": [
+      "to examine",
+      "examined",
+      "to examining",
+      "examines",
+      "having examine"
+    ],
+    "answer": "to examine",
+    "explanation": "Designed to + yalın fiil."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Although economic growth may increase national income, _____.",
+    "options": [
+      "its benefits may be distributed unevenly across society",
+      "income inequality must disappear immediately",
+      "every household necessarily gains equally",
+      "distributional outcomes become irrelevant",
+      "all public services must be privatized"
+    ],
+    "answer": "its benefits may be distributed unevenly across society",
+    "explanation": "Büyüme ve gelir dağılımı farklı kavramlardır."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Because historical records often reflect the perspectives of those who produced them, _____.",
+    "options": [
+      "historians should consider their context and potential biases",
+      "all records must be accepted as neutral accounts",
+      "historical interpretation requires no evidence",
+      "the identity of authors is always irrelevant",
+      "every source necessarily describes identical events"
+    ],
+    "answer": "historians should consider their context and potential biases",
+    "explanation": "Kaynakların bağlamı ve olası yanlılığı değerlendirilmelidir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Çeviri EN-TR",
+    "level": "B2",
+    "word": "Access to education can influence an individual's opportunities for social mobility.",
+    "options": [
+      "Eğitime erişim, bireyin toplumsal hareketlilik fırsatlarını etkileyebilir.",
+      "Toplumsal hareketlilik eğitime erişimi her zaman engeller.",
+      "Eğitim fırsatları bireysel hareketlilikten bağımsızdır.",
+      "Eğitime erişim bütün toplumsal eşitsizlikleri kesin olarak giderir.",
+      "Bireylerin eğitimi yalnızca gelirlerine bağlıdır."
+    ],
+    "answer": "Eğitime erişim, bireyin toplumsal hareketlilik fırsatlarını etkileyebilir.",
+    "explanation": "Access to: erişim; opportunities: fırsatlar."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Çeviri TR-EN",
+    "level": "B2",
+    "word": "Kamu politikalarının etkileri farklı toplumsal gruplar arasında değişebilir.",
+    "options": [
+      "The effects of public policies may vary across different social groups.",
+      "Public policies affect every social group identically.",
+      "Social groups cannot influence public policy.",
+      "Public policies are independent of social outcomes.",
+      "The effects of policies must remain constant over time."
+    ],
+    "answer": "The effects of public policies may vary across different social groups.",
+    "explanation": "Vary across: arasında değişmek."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Paragraf tamamlama",
+    "level": "B2",
+    "word": "Museums preserve objects that provide evidence of past societies. Yet the interpretation of these objects can change as new evidence emerges. _____. Such revisions can help visitors understand the historical context more accurately.",
+    "options": [
+      "Curators may therefore update exhibition descriptions in response to new research",
+      "Museum objects never require interpretation",
+      "Historical evidence cannot alter existing explanations",
+      "Visitors must ignore exhibition descriptions",
+      "Curators always reject new research"
+    ],
+    "answer": "Curators may therefore update exhibition descriptions in response to new research",
+    "explanation": "Such revisions güncellenen sergi açıklamalarına gönderme yapar."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Anlam bütünlüğü",
+    "level": "B2",
+    "word": "(I) Public libraries provide access to information. (II) They may offer digital literacy programs. (III) These programs can help reduce barriers to online services. (IV) Ocean currents redistribute heat across the planet. (V) Libraries can therefore support participation in digital society. Anlam bütünlüğünü bozan cümleyi seçiniz.",
+    "options": [
+      "IV",
+      "I",
+      "II",
+      "III",
+      "V"
+    ],
+    "answer": "IV",
+    "explanation": "IV okyanus akıntılarıyla ilgilidir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-trust",
+    "blank": 1,
+    "word": "Public trust in institutions can influence the effectiveness of government policies. When citizens perceive decision-making procedures as fair, they may be more willing to accept outcomes even if these outcomes do not fully reflect their preferences. Transparency can support trust, but providing information alone may be insufficient if citizens have no meaningful opportunity to express concerns. Institutional responsiveness is therefore an important complement to transparency.\n\nWhat is the main argument?",
+    "options": [
+      "Trust can be supported by fair procedures, transparency and responsiveness.",
+      "Transparency alone guarantees trust.",
+      "Citizens accept only outcomes they prefer.",
+      "Government policies never depend on public trust.",
+      "Fair procedures eliminate all disagreement."
+    ],
+    "answer": "Trust can be supported by fair procedures, transparency and responsiveness.",
+    "explanation": "Metin adil süreç, şeffaflık ve duyarlılığın önemini vurgular."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-trust",
+    "blank": 2,
+    "word": "Public trust in institutions can influence the effectiveness of government policies. When citizens perceive decision-making procedures as fair, they may be more willing to accept outcomes even if these outcomes do not fully reflect their preferences. Transparency can support trust, but providing information alone may be insufficient if citizens have no meaningful opportunity to express concerns. Institutional responsiveness is therefore an important complement to transparency.\n\nWhy may providing information alone be insufficient?",
+    "options": [
+      "Citizens may lack meaningful opportunities to express concerns.",
+      "Information always reduces public trust.",
+      "Citizens never have preferences.",
+      "All decisions are necessarily confidential.",
+      "Fair procedures prevent public participation."
+    ],
+    "answer": "Citizens may lack meaningful opportunities to express concerns.",
+    "explanation": "Bilgi sunmanın yanında görüş bildirme fırsatı gerekir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-social-trust",
+    "blank": 3,
+    "word": "Public trust in institutions can influence the effectiveness of government policies. When citizens perceive decision-making procedures as fair, they may be more willing to accept outcomes even if these outcomes do not fully reflect their preferences. Transparency can support trust, but providing information alone may be insufficient if citizens have no meaningful opportunity to express concerns. Institutional responsiveness is therefore an important complement to transparency.\n\nThe word 'complement' is closest in meaning to _____.",
+    "options": [
+      "supplement",
+      "obstacle",
+      "substitute",
+      "restriction",
+      "contradiction"
+    ],
+    "answer": "supplement",
+    "explanation": "Complement: tamamlayıcı."
   }
 ]
