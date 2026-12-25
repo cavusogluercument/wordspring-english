@@ -477,3 +477,5 @@ Focus Studio / sınav çalışma merkezi: ortak yerel sınav tarihi ve günlük 
 
 ### 109A.4 — Günlük çalışma koçu
 5 günlük görev, 15–240 dk dağılımı, manuel zayıf alan önceliği, yerel tamamlanma kaydı, görev başına 10 koç XP, 100 XP/seviye, gün başına tek ödül. Kaynak 29478c7, UI 12069f6. Görevler manuel işaretlenir; otomatik seviye/deneme analizi, gerçek çalışma doğrulaması ve mevcut genel XP sistemiyle birleşim henüz yok. CI bekleniyor.
+
+Menü sadeleştirme: telaffuz modülleri ortak başlıkta, görsel hafıza Kelime Akademisi içinde, altı sınav/planlama girişi YDS/YÖKDİL Sınav Merkezi altında (b8e86d4). Alt ekranlar ve ayrı yerel veri kayıtları korunuyor; işlevsel veri birleşimi ve mobil/CI doğrulaması bekliyor.
