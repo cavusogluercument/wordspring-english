@@ -13,6 +13,7 @@ Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / Y
 
 | Modül | Kapsam |
 | --- | --- |
+| Akıllı takvim | Sınav geri sayımı, günlük süre dağılımı, hedef puan ve kayıtlı tekrar takvimi |
 | Kişisel koleksiyonlar | Özel listeler, favori aktarımı, CSV dışa aktarma, JSON yedekleme, kişisel testler ve aralıklı tekrar |
 | Akıllı Sözlük | İngilizce/Türkçe arama, kategori ve mevcut CEFR filtreleri, yerel favoriler, telaffuz |
 | Kelime Akademisi | Birleştirilmiş katalog, 10 kelimelik seviyeler, üç ayrı günde doğru cevapla öğrenme |
