@@ -439,3 +439,5 @@ Aşama 108.1: Mevcut en-US/en-GB ve 0.6/0.85/1/1.2 hız tercihleri merkezi WordS
 Aşama 108.2: Dinleme Akademisi ve Dikte 2.0 merkezi ses API'sine bağlandı. Global aksan ve başlangıç hızı korunur; alıştırma içi geçici hız 0.6/0.85/1/1.2 seçilebilir. Soru geçişlerinde ses iptal edilir. Kaynak 83327e7, 549644b, f0ed9d0; test 1959202. Gerçek ses ve CI doğrulaması bekliyor.
 
 Aşama 108.3: Speaking Coach merkezi aksan ve seslendirme tercihlerini kullanır; eski mikrofon oturumlarının gecikmiş olaylarına karşı koruma ve örnek cümleyle kelime sırasına duyarlı metin eşleşmesi eklendi. Fonetik telaffuz puanı değildir; yazılı cevap da değerlendirilebilir. Kaynak 49f526a, test 1613dc8. CI, mikrofon izinleri ve gerçek cihaz doğrulaması bekliyor.
+
+Aşama 108.4: Merkezi ses API'sinde iptal, eski ses olaylarının yok sayılması, boş metin kontrolü ve Türkçe hata açıklamaları; Speaking Coach'ta çift mikrofon başlatma koruması, menüden ayrılınca ve sayfa gizlenince durdurma eklendi. Kaynak e708747, 4e8312d; test fe0a2ff. CI ve gerçek cihaz izin/yaşam döngüsü doğrulaması bekliyor.
