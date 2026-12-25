@@ -130,3 +130,26 @@ The [Visual module audit workflow](https://github.com/cavusogluercument/wordspri
 - Telefonda alt gezinme çubuğu ve her ekranda tek soru gösteren deneme görünümü.
 - YDS modu: `data/yds-set1.js` içinde YDS dağılımında 80 özgün soru (aynı uyarılar geçerli).
 - Pomodoro: 25/5/15 dakika (ayarlanabilir), sayfa yenilense de süren zamanlayıcı.
+
+## Kalan geliştirme yol haritası — Aşama 104.2–108
+
+| Deneme | Özgün pilot soru sayısı |
+| --- | ---: |
+| YDS | 80/80 |
+| YÖKDİL Fen | 80/80 |
+| YÖKDİL Sağlık | 80/80 |
+| YÖKDİL Sosyal | 44/80 |
+| Toplam | 284/320 (%88,75) |
+
+Aşama 104 sonrasında kalan soru sayısı 36'dır. Bu sayılar önceki içerik ilerleme kaydına dayanır; bu README güncellemesinde soru bankası yeniden test edilmemiştir.
+
+- [ ] **104.2:** Psikoloji, antropoloji, hukuk, coğrafya ve uluslararası ilişkiler için özgün akademik okuma metinleri ve Cloze Test soruları.
+- [ ] **104.3:** Sosyal bilimler havuzunu 80 soruya, pilot bankayı 320 soruya tamamla; Türkçe açıklamalar, seçenek bütünlüğü ve tekrar kontrolü.
+- [ ] **105:** Akademik kelime bankasını eş anlamlar, örnek cümleler, kelime aileleri ve akademik kalıplarla genişlet.
+- [ ] **106:** Soru tipi ve konu bazlı performans analizi, kişiselleştirilmiş çalışma önerileri.
+- [ ] **107:** Görsel hafıza materyalleri, kelime kartları ve aralıklı tekrar entegrasyonu.
+- [ ] **108:** Ses modülleri, hata kontrolleri, otomatik testler, mobil uyumluluk, APK derlemesi ve Google Play yayın hazırlıkları.
+
+**Sürüm kabul ölçütleri:** İçeriklerin bağımsız uzman incelemesi, başarılı CI sonuçları, tarayıcı ve cihaz testleri, doğrulanmış APK ve yayın gereksinimlerinin kontrolü. Google Play yayını ayrıca hesap ve yayın onayı gerektirir.
+
+**Durum:** Bu güncelleme yalnızca dokümantasyon değişikliğidir. Yeni soru, özellik, test sonucu veya APK teslimi olarak değerlendirilmemelidir. Önceki içerik durumunu belgeleyen commit: `8d4a858`.
