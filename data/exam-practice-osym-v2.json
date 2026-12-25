@@ -1564,5 +1564,245 @@
     ],
     "answer": "did",
     "explanation": "Only after başta olduğunda ana cümlede did ile devriklik."
+  },
+  {
+    "field": "YDS",
+    "category": "Kelime",
+    "level": "C1",
+    "word": "The apparent agreement between the two reports is misleading, since their authors use fundamentally different definitions of the same term. The agreement is therefore _____.",
+    "options": [
+      "superficial",
+      "unprecedented",
+      "indispensable",
+      "reciprocal",
+      "irreversible"
+    ],
+    "answer": "superficial",
+    "explanation": "Superficial yüzeysel demektir; tanımların farklı olması görünürdeki uyumu açıklar."
+  },
+  {
+    "field": "YDS",
+    "category": "Gramer",
+    "level": "C1",
+    "word": "Had the investigators disclosed the limitation earlier, the committee _____ its decision before publication.",
+    "options": [
+      "might have reconsidered",
+      "might reconsider",
+      "will reconsider",
+      "had reconsidered",
+      "would be reconsidering"
+    ],
+    "answer": "might have reconsidered",
+    "explanation": "Had + özne + V3 geçmişe yönelik koşul devrikliğidir; sonuç might have + V3 olabilir."
+  },
+  {
+    "field": "YDS",
+    "category": "Cümle tamamlama",
+    "level": "C1",
+    "word": "Although the reform was intended to simplify administrative procedures, _____.",
+    "options": [
+      "its implementation introduced several additional approval stages",
+      "the procedures had been abolished before the reform was proposed",
+      "simplification was its primary stated objective",
+      "administrative procedures are generally governed by regulations",
+      "the reform was designed to reduce administrative complexity"
+    ],
+    "answer": "its implementation introduced several additional approval stages",
+    "explanation": "Although karşıtlık gerektirir; ek onay aşamaları sadeleştirme amacıyla çelişir."
+  },
+  {
+    "field": "YDS",
+    "category": "Yakın anlam",
+    "level": "C1",
+    "word": "The absence of conclusive evidence does not necessarily invalidate the hypothesis.",
+    "options": [
+      "A hypothesis is not automatically disproved merely because decisive evidence is lacking.",
+      "The hypothesis must be accepted until decisive evidence is obtained.",
+      "Conclusive evidence is unnecessary whenever a hypothesis is plausible.",
+      "The hypothesis has been invalidated by the available evidence.",
+      "A lack of evidence confirms that the hypothesis is correct."
+    ],
+    "answer": "A hypothesis is not automatically disproved merely because decisive evidence is lacking.",
+    "explanation": "Not necessarily otomatik bir sonuç çıkarılamayacağını belirtir."
+  },
+  {
+    "field": "Fen",
+    "category": "Kelime",
+    "level": "C1",
+    "word": "A coating that prevents moisture from entering a material may nevertheless be _____ to certain gases.",
+    "options": [
+      "permeable",
+      "opaque",
+      "ductile",
+      "isothermal",
+      "ferromagnetic"
+    ],
+    "answer": "permeable",
+    "explanation": "Permeable geçirgen demektir; su ve gaz geçirgenliği farklı olabilir."
+  },
+  {
+    "field": "Fen",
+    "category": "Gramer",
+    "level": "C1",
+    "word": "The sensor would have detected the fluctuation _____ its sampling frequency been sufficiently high.",
+    "options": [
+      "had",
+      "were",
+      "should",
+      "has",
+      "did"
+    ],
+    "answer": "had",
+    "explanation": "Had its sampling frequency been, if its sampling frequency had been yapısının devrik biçimidir."
+  },
+  {
+    "field": "Fen",
+    "category": "Cümle tamamlama",
+    "level": "C1",
+    "word": "Since random measurement errors tend to cancel out when independent observations are averaged, _____.",
+    "options": [
+      "repeated measurements can improve the precision of an estimated mean",
+      "systematic calibration errors necessarily disappear as well",
+      "a single observation always provides the most precise estimate",
+      "the true value becomes known without uncertainty",
+      "the measuring instrument no longer requires calibration"
+    ],
+    "answer": "repeated measurements can improve the precision of an estimated mean",
+    "explanation": "Bağımsız rastgele hataların ortalaması alınarak ortalama tahmininin hassasiyeti artırılabilir; sistematik hata kendiliğinden yok olmaz."
+  },
+  {
+    "field": "Fen",
+    "category": "Yakın anlam",
+    "level": "C1",
+    "word": "Increasing the thermal conductivity of a layer does not guarantee a proportional reduction in the total thermal resistance of a multilayer system.",
+    "options": [
+      "Other layers may limit the reduction in overall resistance even if one layer becomes more conductive.",
+      "The total resistance always decreases in direct proportion to conductivity.",
+      "All layers must have identical conductivity for heat to flow.",
+      "Increasing conductivity necessarily increases the total resistance.",
+      "Thermal resistance is independent of the properties of individual layers."
+    ],
+    "answer": "Other layers may limit the reduction in overall resistance even if one layer becomes more conductive.",
+    "explanation": "Toplam direnç diğer katmanların dirençlerini de içerir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Kelime",
+    "level": "C1",
+    "word": "Because the symptoms overlap with those of several unrelated disorders, they are considered _____ rather than diagnostic of a particular disease.",
+    "options": [
+      "nonspecific",
+      "pathognomonic",
+      "iatrogenic",
+      "hereditary",
+      "asymptomatic"
+    ],
+    "answer": "nonspecific",
+    "explanation": "Nonspecific özgül olmayan demektir; pathognomonic ise belirli hastalığı güçlü biçimde tanımlayan bulgudur."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Gramer",
+    "level": "C1",
+    "word": "Not until the follow-up period had ended _____ whether the intervention had produced a sustained benefit.",
+    "options": [
+      "could the researchers determine",
+      "the researchers could determine",
+      "had the researchers determining",
+      "the researchers determine",
+      "could determine the researchers"
+    ],
+    "answer": "could the researchers determine",
+    "explanation": "Not until ile başlayan olumsuz zaman ifadesinden sonra ana cümlede devrik yapı gerekir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cümle tamamlama",
+    "level": "C1",
+    "word": "Even when a screening test has high sensitivity, _____.",
+    "options": [
+      "a positive result may still require confirmation by a diagnostic test",
+      "every positive result establishes the diagnosis",
+      "false-positive results are impossible",
+      "the prevalence of disease has no bearing on predictive values",
+      "specificity becomes identical to sensitivity"
+    ],
+    "answer": "a positive result may still require confirmation by a diagnostic test",
+    "explanation": "Yüksek duyarlılık tek başına pozitif sonucun kesin tanı olduğunu göstermez."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Yakın anlam",
+    "level": "C1",
+    "word": "The association observed in the cohort cannot by itself establish that the exposure caused the outcome.",
+    "options": [
+      "The cohort findings alone are insufficient to demonstrate a causal relationship.",
+      "The exposure has been shown to have no effect on the outcome.",
+      "The outcome necessarily preceded the exposure.",
+      "The association proves causation if the cohort is large enough.",
+      "Causal relationships cannot be investigated using any observational data."
+    ],
+    "answer": "The cohort findings alone are insufficient to demonstrate a causal relationship.",
+    "explanation": "İlişki tek başına nedensellik kanıtı değildir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Kelime",
+    "level": "C1",
+    "word": "A policy that benefits affluent households disproportionately may _____ existing economic disparities.",
+    "options": [
+      "exacerbate",
+      "reconcile",
+      "offset",
+      "alleviate",
+      "eradicate"
+    ],
+    "answer": "exacerbate",
+    "explanation": "Exacerbate kötüleştirmek, artırmak anlamındadır."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Gramer",
+    "level": "C1",
+    "word": "Were public services more evenly distributed, residents in remote districts _____ fewer barriers to accessing them.",
+    "options": [
+      "might encounter",
+      "might have encountered yesterday",
+      "had encountered",
+      "will have encountered",
+      "encountered last year"
+    ],
+    "answer": "might encounter",
+    "explanation": "Were ile devrik ikinci koşul yapısı, varsayımsal şimdiki durum için might + V1 alabilir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cümle tamamlama",
+    "level": "C1",
+    "word": "While formal equality grants individuals the same legal rights, _____.",
+    "options": [
+      "differences in material resources may prevent them from exercising those rights equally",
+      "all individuals necessarily possess identical economic resources",
+      "legal rights are by definition unrelated to legislation",
+      "formal equality eliminates every form of social disadvantage",
+      "equal legal rights cannot exist in any society"
+    ],
+    "answer": "differences in material resources may prevent them from exercising those rights equally",
+    "explanation": "While karşıtlık kurar; hukuki eşitlik fiilî erişim eşitliğini garanti etmez."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Yakın anlam",
+    "level": "C1",
+    "word": "The decline in participation preceded the introduction of the new policy, making it difficult to attribute the decline solely to that policy.",
+    "options": [
+      "Since participation had already begun to fall, the new policy cannot readily be regarded as the only explanation.",
+      "Participation began to decline only after the policy was introduced.",
+      "The new policy has been established as the sole cause of the decline.",
+      "The decline in participation caused the policy to be withdrawn.",
+      "Participation remained unchanged until the policy was implemented."
+    ],
+    "answer": "Since participation had already begun to fall, the new policy cannot readily be regarded as the only explanation.",
+    "explanation": "Preceded önce gerçekleştiğini, solely yalnızca anlamını taşır."
   }
 ]
