@@ -2791,5 +2791,328 @@
     ],
     "answer": "IV",
     "explanation": "IV el yazmalarıyla ilgilidir; diğer cümleler kompozit malzemeleri anlatır."
+  },
+  {
+    "field": "Fen",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-fen-battery",
+    "blank": 1,
+    "word": "Battery performance depends on both temperature and operating conditions. At low temperatures, ion transport may slow, increasing internal resistance and reducing available power. At elevated temperatures, some degradation reactions accelerate. Thermal management systems therefore aim to maintain cells within an appropriate operating range rather than simply cooling them as much as possible.\n\nWhat is the main purpose of thermal management?",
+    "options": [
+      "To maintain an appropriate operating temperature.",
+      "To maximize cell temperature.",
+      "To eliminate all internal resistance.",
+      "To prevent ion transport.",
+      "To cool cells without limit."
+    ],
+    "answer": "To maintain an appropriate operating temperature.",
+    "explanation": "Amaç uygun sıcaklık aralığını korumaktır."
+  },
+  {
+    "field": "Fen",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-fen-battery",
+    "blank": 2,
+    "word": "Battery performance depends on both temperature and operating conditions. At low temperatures, ion transport may slow, increasing internal resistance and reducing available power. At elevated temperatures, some degradation reactions accelerate. Thermal management systems therefore aim to maintain cells within an appropriate operating range rather than simply cooling them as much as possible.\n\nWhat may happen at low temperatures?",
+    "options": [
+      "Ion transport may become slower.",
+      "All degradation reactions stop permanently.",
+      "Internal resistance necessarily decreases.",
+      "Available power always increases.",
+      "Cells produce unlimited energy."
+    ],
+    "answer": "Ion transport may become slower.",
+    "explanation": "Düşük sıcaklık iyon taşınımını yavaşlatabilir."
+  },
+  {
+    "field": "Fen",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-fen-battery",
+    "blank": 3,
+    "word": "Battery performance depends on both temperature and operating conditions. At low temperatures, ion transport may slow, increasing internal resistance and reducing available power. At elevated temperatures, some degradation reactions accelerate. Thermal management systems therefore aim to maintain cells within an appropriate operating range rather than simply cooling them as much as possible.\n\nWhat does 'accelerate' mean in the passage?",
+    "options": [
+      "Speed up",
+      "Reverse",
+      "Measure",
+      "Prevent",
+      "Conceal"
+    ],
+    "answer": "Speed up",
+    "explanation": "Accelerate: hızlanmak."
+  },
+  {
+    "field": "Fen",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-fen-water",
+    "blank": 1,
+    "word": "Membrane filtration can remove suspended particles from water. Over time, material may accumulate on the membrane surface, reducing the rate at which water passes through it. This phenomenon, known as fouling, can increase energy requirements. Pretreatment and periodic cleaning can help maintain performance, although their costs must be considered when designing a filtration system.\n\nWhat is fouling?",
+    "options": [
+      "Accumulation of material that reduces membrane flow.",
+      "An increase in membrane pore size.",
+      "A method of measuring water temperature.",
+      "The complete evaporation of water.",
+      "A reduction in particle concentration before filtration."
+    ],
+    "answer": "Accumulation of material that reduces membrane flow.",
+    "explanation": "Fouling membran yüzeyinde birikimdir."
+  },
+  {
+    "field": "Fen",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-fen-water",
+    "blank": 2,
+    "word": "Membrane filtration can remove suspended particles from water. Over time, material may accumulate on the membrane surface, reducing the rate at which water passes through it. This phenomenon, known as fouling, can increase energy requirements. Pretreatment and periodic cleaning can help maintain performance, although their costs must be considered when designing a filtration system.\n\nWhat consequence is mentioned?",
+    "options": [
+      "Higher energy requirements.",
+      "Unlimited membrane lifetime.",
+      "Reduced need for maintenance.",
+      "Automatic removal of all dissolved salts.",
+      "Increased water flow in every case."
+    ],
+    "answer": "Higher energy requirements.",
+    "explanation": "Enerji gereksinimi artabilir."
+  },
+  {
+    "field": "Fen",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-fen-water",
+    "blank": 3,
+    "word": "Membrane filtration can remove suspended particles from water. Over time, material may accumulate on the membrane surface, reducing the rate at which water passes through it. This phenomenon, known as fouling, can increase energy requirements. Pretreatment and periodic cleaning can help maintain performance, although their costs must be considered when designing a filtration system.\n\nWhat should designers consider alongside cleaning benefits?",
+    "options": [
+      "The costs of cleaning and pretreatment.",
+      "The color of the equipment only.",
+      "The age of the operator.",
+      "The elimination of all filtration stages.",
+      "The assumption that fouling never occurs."
+    ],
+    "answer": "The costs of cleaning and pretreatment.",
+    "explanation": "Son cümlede maliyetler vurgulanır."
+  },
+  {
+    "field": "Fen",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-fen-ecology",
+    "blank": 1,
+    "word": "Species diversity can influence ecosystem functioning, but the relationship depends on the roles of individual species. Some species perform similar functions, whereas others contribute processes that are difficult to replace. Losing a species with a unique ecological role may therefore have a greater effect than losing one whose function is shared by several others.\n\nWhat is the central argument?",
+    "options": [
+      "Ecological effects of species loss depend partly on functional roles.",
+      "Every species performs an identical function.",
+      "Species diversity never affects ecosystems.",
+      "All species losses have equal consequences.",
+      "Unique ecological roles are always easily replaced."
+    ],
+    "answer": "Ecological effects of species loss depend partly on functional roles.",
+    "explanation": "Tür kaybının etkisi işlevsel rollere bağlıdır."
+  },
+  {
+    "field": "Fen",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-fen-ecology",
+    "blank": 2,
+    "word": "Species diversity can influence ecosystem functioning, but the relationship depends on the roles of individual species. Some species perform similar functions, whereas others contribute processes that are difficult to replace. Losing a species with a unique ecological role may therefore have a greater effect than losing one whose function is shared by several others.\n\nWhich loss may have a greater effect?",
+    "options": [
+      "Loss of a species with a unique ecological role.",
+      "Loss of any species regardless of function.",
+      "Loss of a species whose role is shared, in every case.",
+      "Loss of a species outside the ecosystem.",
+      "Loss of a species that has no ecological role."
+    ],
+    "answer": "Loss of a species with a unique ecological role.",
+    "explanation": "Benzersiz işlevi olan türün kaybı daha etkili olabilir."
+  },
+  {
+    "field": "Fen",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-fen-ecology",
+    "blank": 3,
+    "word": "Species diversity can influence ecosystem functioning, but the relationship depends on the roles of individual species. Some species perform similar functions, whereas others contribute processes that are difficult to replace. Losing a species with a unique ecological role may therefore have a greater effect than losing one whose function is shared by several others.\n\nThe word 'whereas' introduces _____.",
+    "options": [
+      "a contrast",
+      "a purpose",
+      "a numerical result",
+      "a definition",
+      "a chronological sequence"
+    ],
+    "answer": "a contrast",
+    "explanation": "Whereas karşıtlık bildirir."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-fen-sensor",
+    "blank": 1,
+    "word": "Sensors convert physical quantities into signals that can be processed electronically. Their output may be affected (1) _____ environmental conditions. To obtain reliable measurements, engineers must (2) _____ the instrument against a reference. Calibration does not necessarily eliminate every source of error, (3) _____ it helps identify systematic deviations. Measurements should also be repeated (4) _____ estimate random variability. The resulting uncertainty should be (5) _____ reported.\n\n(1) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "by",
+      "at",
+      "of",
+      "from",
+      "into"
+    ],
+    "answer": "by",
+    "explanation": "Affected by: etkilenmek."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-fen-sensor",
+    "blank": 2,
+    "word": "Sensors convert physical quantities into signals that can be processed electronically. Their output may be affected (1) _____ environmental conditions. To obtain reliable measurements, engineers must (2) _____ the instrument against a reference. Calibration does not necessarily eliminate every source of error, (3) _____ it helps identify systematic deviations. Measurements should also be repeated (4) _____ estimate random variability. The resulting uncertainty should be (5) _____ reported.\n\n(2) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "calibrate",
+      "calibration",
+      "calibrated",
+      "calibrating",
+      "calibrates"
+    ],
+    "answer": "calibrate",
+    "explanation": "Must sonrası yalın fiil."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-fen-sensor",
+    "blank": 3,
+    "word": "Sensors convert physical quantities into signals that can be processed electronically. Their output may be affected (1) _____ environmental conditions. To obtain reliable measurements, engineers must (2) _____ the instrument against a reference. Calibration does not necessarily eliminate every source of error, (3) _____ it helps identify systematic deviations. Measurements should also be repeated (4) _____ estimate random variability. The resulting uncertainty should be (5) _____ reported.\n\n(3) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "but",
+      "because of",
+      "despite",
+      "unless",
+      "so as to"
+    ],
+    "answer": "but",
+    "explanation": "But karşıtlık kurar."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-fen-sensor",
+    "blank": 4,
+    "word": "Sensors convert physical quantities into signals that can be processed electronically. Their output may be affected (1) _____ environmental conditions. To obtain reliable measurements, engineers must (2) _____ the instrument against a reference. Calibration does not necessarily eliminate every source of error, (3) _____ it helps identify systematic deviations. Measurements should also be repeated (4) _____ estimate random variability. The resulting uncertainty should be (5) _____ reported.\n\n(4) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "to",
+      "for",
+      "of",
+      "by",
+      "with"
+    ],
+    "answer": "to",
+    "explanation": "To + fiil amaç bildirir."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-fen-sensor",
+    "blank": 5,
+    "word": "Sensors convert physical quantities into signals that can be processed electronically. Their output may be affected (1) _____ environmental conditions. To obtain reliable measurements, engineers must (2) _____ the instrument against a reference. Calibration does not necessarily eliminate every source of error, (3) _____ it helps identify systematic deviations. Measurements should also be repeated (4) _____ estimate random variability. The resulting uncertainty should be (5) _____ reported.\n\n(5) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "explicitly",
+      "explicit",
+      "explicitness",
+      "explain",
+      "explanation"
+    ],
+    "answer": "explicitly",
+    "explanation": "Reported fiilini zarf niteler."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-fen-polymer",
+    "blank": 1,
+    "word": "Polymers consist of long molecular chains (1) _____ structures influence their properties. Some polymers soften when heated and can be reshaped, (2) _____ others form cross-linked networks that cannot be melted and reshaped in the same way. Material selection depends (3) _____ the intended application. Engineers may add reinforcing fibers (4) _____ improve stiffness. However, the resulting composite must be evaluated (5) _____ actual service conditions.\n\n(1) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "whose",
+      "whom",
+      "who",
+      "what",
+      "where"
+    ],
+    "answer": "whose",
+    "explanation": "Whose aitlik bildirir."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-fen-polymer",
+    "blank": 2,
+    "word": "Polymers consist of long molecular chains (1) _____ structures influence their properties. Some polymers soften when heated and can be reshaped, (2) _____ others form cross-linked networks that cannot be melted and reshaped in the same way. Material selection depends (3) _____ the intended application. Engineers may add reinforcing fibers (4) _____ improve stiffness. However, the resulting composite must be evaluated (5) _____ actual service conditions.\n\n(2) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "whereas",
+      "because of",
+      "despite",
+      "unless",
+      "in order to"
+    ],
+    "answer": "whereas",
+    "explanation": "Whereas karşıtlık kurar."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-fen-polymer",
+    "blank": 3,
+    "word": "Polymers consist of long molecular chains (1) _____ structures influence their properties. Some polymers soften when heated and can be reshaped, (2) _____ others form cross-linked networks that cannot be melted and reshaped in the same way. Material selection depends (3) _____ the intended application. Engineers may add reinforcing fibers (4) _____ improve stiffness. However, the resulting composite must be evaluated (5) _____ actual service conditions.\n\n(3) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "on",
+      "at",
+      "of",
+      "by",
+      "into"
+    ],
+    "answer": "on",
+    "explanation": "Depend on kalıbı."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-fen-polymer",
+    "blank": 4,
+    "word": "Polymers consist of long molecular chains (1) _____ structures influence their properties. Some polymers soften when heated and can be reshaped, (2) _____ others form cross-linked networks that cannot be melted and reshaped in the same way. Material selection depends (3) _____ the intended application. Engineers may add reinforcing fibers (4) _____ improve stiffness. However, the resulting composite must be evaluated (5) _____ actual service conditions.\n\n(4) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "to",
+      "of",
+      "with",
+      "by",
+      "from"
+    ],
+    "answer": "to",
+    "explanation": "To improve amaç bildirir."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-fen-polymer",
+    "blank": 5,
+    "word": "Polymers consist of long molecular chains (1) _____ structures influence their properties. Some polymers soften when heated and can be reshaped, (2) _____ others form cross-linked networks that cannot be melted and reshaped in the same way. Material selection depends (3) _____ the intended application. Engineers may add reinforcing fibers (4) _____ improve stiffness. However, the resulting composite must be evaluated (5) _____ actual service conditions.\n\n(5) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "under",
+      "onto",
+      "among",
+      "toward",
+      "between"
+    ],
+    "answer": "under",
+    "explanation": "Under conditions: koşullar altında."
   }
 ]
