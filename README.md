@@ -470,3 +470,5 @@ Focus Studio immersive mode: CSS tabanlı tam ekran paneli, Escape ile çıkış
 Motivasyon kişiselleştirme: kişi filtresi, Türkçe/İngilizce gösterim, yerel favoriler, favori görünümü ve cihaz TTS ile sesli okuma. Kaynak 59fb706. Seslendirme cihazın dil desteğine bağlıdır; UI/CI doğrulaması bekleniyor. Arşiv 16 kayıt, 300 hedefi henüz tamamlanmadı.
 
 Focus Studio istatistikleri: tamamlanan odak oturumlarının yerel kaydı (son 5000), bugün/7/30 gün/toplam dakika, seri, günlük hedef ve tamamlanma saati dağılımı. Kaynak 0f1e804, Pomodoro 957738f. Tamamlanan planlı süre ölçülür; gerçek dikkat veya verimlilik ölçülmez. Yarım oturumlar ve eski geçmiş dahil değildir. Grafik, sınav geri sayımı, rozetler ve CI/cihaz doğrulaması bekliyor.
+
+Focus Studio: son 7 günlük gerçek oturum verilerinden yatay çubuk grafik, dört koşullu başarı rozeti ve yerel sınav tarihi geri sayımı eklendi (fac206a). Rozetler güncel istatistikten hesaplanır, kalıcı ödül geçmişi değildir. Sınav tarihi elle seçilir; çalışma merkeziyle ortak tarih senkronizasyonu ve CI/Android doğrulaması bekliyor.
