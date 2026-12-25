@@ -45,15 +45,15 @@ document.getElementById("sp-back").addEventListener("click",function(){stop();re
 }
 function compare(expected,actual){const tokens=s=>String(s).toLowerCase().replace(/[’']/g,"").match(/[a-z0-9]+/g)||[];const a=tokens(expected),b=tokens(actual),d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=0;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return {score:Math.max(0,Math.round(100*(1-d[a.length][b.length]/Math.max(1,a.length,b.length)))),expected:a.length,recognized:b.length};}window.WordSpringSpeakingV2={compare};
 function status(s){var e=document.getElementById("sp-status");if(e)e.textContent=s;}
-function start(){
+function start(){if(recognition)return;
 var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 if(!SR){status("Bu tarayıcı konuşma tanımayı desteklemiyor. Metin alanına yazarak pratik yapabilirsin.");return;}
 stop();recognition=new SR();recognition.lang=window.WordSpringAudioSettingsV2?.preferences().lang||"en-US";recognition.interimResults=true;recognition.continuous=true;
 const session=recognition;recognition.onstart=function(){if(recognition!==session||!document.getElementById("sp-mic"))return;isRecording=true;document.getElementById("sp-mic").disabled=true;document.getElementById("sp-stop").disabled=false;status("Dinliyorum... İngilizce konuşabilirsin.");};
 recognition.onresult=function(e){if(recognition!==session||!document.getElementById("sp-answer"))return;var out="";for(var i=0;i<e.results.length;i++)out+=e.results[i][0].transcript+" ";document.getElementById("sp-answer").value=out.trim();};
-recognition.onerror=function(e){if(recognition!==session)return;status("Konuşma tanıma hatası: "+e.error+". İstersen metin alanına yazarak devam et.");};
+recognition.onerror=function(e){if(recognition!==session)return;status((window.WordSpringAudioSettingsV2?.errorMessage(e.error)||("Konuşma tanıma hatası: "+e.error))+" İstersen metin alanına yazarak devam et.");stop();};
 recognition.onend=function(){if(recognition!==session)return;recognition=null;isRecording=false;var m=document.getElementById("sp-mic"),s=document.getElementById("sp-stop");if(m)m.disabled=false;if(s)s.disabled=true;};
-try{recognition.start();}catch(e){status("Mikrofon başlatılamadı. Tarayıcı izinlerini kontrol et.");}
+try{document.getElementById("sp-mic").disabled=true;recognition.start();}catch(e){stop();status("Mikrofon başlatılamadı. Tarayıcı izinlerini kontrol et.");}
 }
-function stop(){if(recognition){const old=recognition;recognition=null;try{old.stop();}catch(e){}}const m=document.getElementById("sp-mic"),s=document.getElementById("sp-stop");if(m)m.disabled=false;if(s)s.disabled=true;isRecording=false;if(window.speechSynthesis)window.speechSynthesis.cancel();}
+nav.addEventListener?.("click",function(e){if(!btn.contains(e.target))stop();},true);document.addEventListener?.("visibilitychange",function(){if(document.hidden)stop();});function stop(){if(recognition){const old=recognition;recognition=null;try{old.stop();}catch(e){}}const m=document.getElementById("sp-mic"),s=document.getElementById("sp-stop");if(m)m.disabled=false;if(s)s.disabled=true;isRecording=false;if(window.speechSynthesis)window.speechSynthesis.cancel();}
 })();
