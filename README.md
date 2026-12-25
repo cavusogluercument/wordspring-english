@@ -337,3 +337,5 @@ Aşama 89: 43 özgün kelime, gramer ve cümle tamamlama sorusu eklendi. Pilot b
 Aşama 90: alan denemesi oluşturucu eklendi. Soru türlerine göre sıralama, metin gruplarını koruma, başlamadan önce dağılım/süre gösterimi ve yetersiz içerik uyarısı. Şu an alan başına 25 soru, 57 dakika; resmi 80 soru dağılımı henüz doğrulanmadı. Çevrimdışı v14, entegrasyon testleri eklendi; CI sonucu bekleniyor.
 
 Aşama 91: hedef puan (55–100), kategori doğruluğu, yanlış/boş sayısı, gereken ek doğru, 80 soru hedefi ve 30–120 dakikalık ağırlıklı çalışma önerisi sınav sonuçlarına eklendi. Hedef cihazda saklanır; kısa test puanı gerçek sınav tahmini değildir. Kural tabanlı analiz, çevrimdışı v15 ve testler eklendi; CI bekleniyor.
+
+Aşama 92: 240 aday akademik terim eklendi; tekrarlar ayıklandı. Benzersiz akademik havuz 731 kelime ({"yds":193,"fen":185,"saglik":179,"sosyal":178}). 1000 kelime hedefi devam ediyor; CI ve dilsel uzman incelemesi bekleniyor.
