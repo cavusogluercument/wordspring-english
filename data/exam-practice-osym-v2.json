@@ -1,0 +1,182 @@
+[
+  {
+    "field": "Fen",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "Although renewable energy technologies have become more affordable, inadequate storage capacity continues to _____ their widespread adoption.",
+    "options": [
+      "hinder",
+      "facilitate",
+      "justify",
+      "reinforce",
+      "accelerate"
+    ],
+    "answer": "hinder",
+    "explanation": "Hinder engellemek; inadequate olumsuz koşulu belirtir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "By the time the clinical trial was suspended, the researchers _____ sufficient data to identify several potential adverse effects.",
+    "options": [
+      "had collected",
+      "will collect",
+      "have collected",
+      "are collecting",
+      "would collect"
+    ],
+    "answer": "had collected",
+    "explanation": "Geçmişteki başka olaydan önce tamamlanan eylem past perfect gerektirir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "_____ digital technologies have expanded access to educational resources, inequalities in internet connectivity remain a major concern.",
+    "options": [
+      "Although",
+      "Provided that",
+      "Unless",
+      "As soon as",
+      "So that"
+    ],
+    "answer": "Although",
+    "explanation": "Although iki karşıt durumu bağlar."
+  },
+  {
+    "field": "YDS",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The effectiveness of environmental regulations depends largely on whether authorities can _____ compliance among industrial organizations.",
+    "options": [
+      "ensure",
+      "conceal",
+      "undermine",
+      "postpone",
+      "overlook"
+    ],
+    "answer": "ensure",
+    "explanation": "Ensure compliance kurallara uyulmasını sağlamak demektir."
+  },
+  {
+    "field": "Fen",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The accuracy of the simulation is largely _____ upon the quality of the input data.",
+    "options": [
+      "dependent",
+      "resistant",
+      "adjacent",
+      "equivalent",
+      "indifferent"
+    ],
+    "answer": "dependent",
+    "explanation": "Dependent upon bağımlı olmak kalıbıdır."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "Symptoms may _____ after treatment, even when the underlying condition has not been eliminated.",
+    "options": [
+      "subside",
+      "emerge",
+      "intensify",
+      "accumulate",
+      "persist"
+    ],
+    "answer": "subside",
+    "explanation": "Subside azalmak; even when karşıtlık oluşturur."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The survey was designed to _____ differences in access to education across income groups.",
+    "options": [
+      "identify",
+      "conceal",
+      "eliminate",
+      "justify",
+      "impose"
+    ],
+    "answer": "identify",
+    "explanation": "Identify farklılıkları belirlemek anlamındadır."
+  },
+  {
+    "field": "YDS",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The report recommends that additional safeguards _____ before the system is deployed.",
+    "options": [
+      "be introduced",
+      "are introducing",
+      "have introduced",
+      "will introduce",
+      "introduced"
+    ],
+    "answer": "be introduced",
+    "explanation": "Recommend that sonrası mandative subjunctive, edilgen be + V3."
+  },
+  {
+    "field": "Fen",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Since the material expands considerably when heated, _____.",
+    "options": [
+      "engineers must allow for changes in its dimensions",
+      "its dimensions remain constant at all temperatures",
+      "thermal expansion is irrelevant to its design",
+      "the temperature has no effect on its structure",
+      "engineers can disregard dimensional changes"
+    ],
+    "answer": "engineers must allow for changes in its dimensions",
+    "explanation": "Since neden bildirir; sonuç tasarımda genleşmeyi hesaba katmaktır."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Although a screening test may detect disease at an early stage, _____.",
+    "options": [
+      "a positive result may still require diagnostic confirmation",
+      "every positive result establishes a definitive diagnosis",
+      "further assessment is never necessary",
+      "all screening programs have identical benefits",
+      "false positive results are impossible"
+    ],
+    "answer": "a positive result may still require diagnostic confirmation",
+    "explanation": "Although karşıtlık kurar; tarama kesin tanı değildir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Unless local residents are involved in the planning process, _____.",
+    "options": [
+      "the project may fail to address their actual needs",
+      "their preferences will necessarily shape every decision",
+      "public participation will automatically increase",
+      "the planners will always understand local priorities",
+      "community consultation will be guaranteed"
+    ],
+    "answer": "the project may fail to address their actual needs",
+    "explanation": "Unless koşulu, katılım yoksa ihtiyaçların karşılanmayabileceğini belirtir."
+  },
+  {
+    "field": "YDS",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The findings should be interpreted with caution because the sample is not _____ of the wider population.",
+    "options": [
+      "representative",
+      "independent",
+      "aware",
+      "capable",
+      "responsible"
+    ],
+    "answer": "representative",
+    "explanation": "Representative of temsil edici anlamındadır."
+  }
+]
