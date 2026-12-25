@@ -437,3 +437,5 @@ Aşama 107.6: Önceki 107.5 test commitinde öğrenme motoru (51827233614), smok
 Aşama 108.1: Mevcut en-US/en-GB ve 0.6/0.85/1/1.2 hız tercihleri merkezi WordSpringAudioSettingsV2 API üzerinden Kelime Akademisi ve Akıllı Sözlük ile birleştirildi. Geçersiz ayarlar varsayılana döner; tarayıcıda uygun ses varsa seçilir. Android köprüsü korunur. Kaynak 2d6e2ff, 065919d, 44a5047; izole ses testi 383ec33. Gerçek aksan, cihaz sesi, diğer modüller ve CI doğrulaması bekliyor.
 
 Aşama 108.2: Dinleme Akademisi ve Dikte 2.0 merkezi ses API'sine bağlandı. Global aksan ve başlangıç hızı korunur; alıştırma içi geçici hız 0.6/0.85/1/1.2 seçilebilir. Soru geçişlerinde ses iptal edilir. Kaynak 83327e7, 549644b, f0ed9d0; test 1959202. Gerçek ses ve CI doğrulaması bekliyor.
+
+Aşama 108.3: Speaking Coach merkezi aksan ve seslendirme tercihlerini kullanır; eski mikrofon oturumlarının gecikmiş olaylarına karşı koruma ve örnek cümleyle kelime sırasına duyarlı metin eşleşmesi eklendi. Fonetik telaffuz puanı değildir; yazılı cevap da değerlendirilebilir. Kaynak 49f526a, test 1613dc8. CI, mikrofon izinleri ve gerçek cihaz doğrulaması bekliyor.
