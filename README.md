@@ -288,3 +288,5 @@ Aşama 65: Grammar Academy 2.0 dokuz konuda 27 açıklamalı alıştırmaya geni
 Aşama 66: karma deneme bankası 46 özgün açıklamalı soruya genişletildi; paragraf tamamlama kategorisi eklendi. 80 soruluk hedef ve ayrı sınav dağılımları henüz tamamlanmadı.
 
 Aşama 67: karma deneme bankası 80 özgün soruya ulaştı. Yakın anlam ve diyalog tamamlama eklendi. Bu banka resmi sınav dağılımına göre doğrulanmış bir YDS/YÖKDİL denemesi değildir.
+
+Aşama 68: kelime aileleri 12'den 36'ya genişletildi; 24 yeni aile, örnek cümle, çeviri, kalıp ve ek açıklamaları eklendi.
