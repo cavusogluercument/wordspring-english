@@ -21,3 +21,4 @@ jobs:
       - run: node tests/context-quiz-v2.cjs
       - run: node tests/adaptive-v2.cjs
       - run: node tests/exam-v2.cjs
+      - run: node tests/integration-v2.cjs
