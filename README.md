@@ -225,3 +225,6 @@ Sınav merkezi: yerel deneme geçmişi, puan çubukları, kategori sonuçları, 
 
 ### Akademik kelime genişletmesi
 YDS, Fen, Sağlık ve Sosyal paketlerine toplam 100 aday terim eklendi; paket içi tekrarlar otomatik elenir. 6.000 kelime hedefi devam etmektedir.
+
+### Derinlemesine kelime öğrenme
+12 akademik kelime ailesi, örnek cümle, Türkçe çeviri, collocation ve uygun olduğunda yakın anlam ve ek açıklaması sözlükte gösterilir.
