@@ -343,3 +343,5 @@ Aşama 92: 240 aday akademik terim eklendi; tekrarlar ayıklandı. Benzersiz aka
 Aşama 93: 320 aday terim eklendi. Benzersiz akademik havuz 1018; alan dağılımı {"yds":271,"fen":262,"saglik":248,"sosyal":242}. Sayımlar kaynak kayıtlarından tekrarlar ayıklanarak hesaplandı; dilsel uzman denetimi ve CI bekleniyor.
 
 Aşama 94: dört alanda 48 yeni akademik bağlam kaydı, örnek cümle, Türkçe çeviri ve kalıp eklendi; uygun olanlarda yakın anlam verildi. Bağlam bankası hedefi 162 kayıt; uzman incelemesi ve CI bekleniyor.
+
+Aşama 95: 32 bağlam kaydı ve 28 karşıt/kontrast ilişkisi adayı eklendi; teknik terimlerde yanıltıcı eş anlamlardan kaçınıldı. Mevcut bağlam testleri bu kayıtları kullanır. Bazı kayıtlar önceki kelimeleri günceller; CI ve dilsel inceleme bekleniyor.
