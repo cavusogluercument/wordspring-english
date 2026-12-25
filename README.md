@@ -474,3 +474,6 @@ Focus Studio istatistikleri: tamamlanan odak oturumlarının yerel kaydı (son 5
 Focus Studio: son 7 günlük gerçek oturum verilerinden yatay çubuk grafik, dört koşullu başarı rozeti ve yerel sınav tarihi geri sayımı eklendi (fac206a). Rozetler güncel istatistikten hesaplanır, kalıcı ödül geçmişi değildir. Sınav tarihi elle seçilir; çalışma merkeziyle ortak tarih senkronizasyonu ve CI/Android doğrulaması bekliyor.
 
 Focus Studio / sınav çalışma merkezi: ortak yerel sınav tarihi ve günlük hedef köprüsü, merkezde bugün/seri özeti, ayar değişikliği olayları ve mobil panel kaydırma desteği (8ef63d2, bf7593c). Takvim hedefi 240 dk ile sınırlı, Focus Studio 480 dk destekler; özet oturum bitişinde canlı güncellenmez, ekran yeniden açıldığında veya ayar değiştiğinde yenilenir. CI ve cihaz doğrulaması bekliyor.
+
+### 109A.4 — Günlük çalışma koçu
+5 günlük görev, 15–240 dk dağılımı, manuel zayıf alan önceliği, yerel tamamlanma kaydı, görev başına 10 koç XP, 100 XP/seviye, gün başına tek ödül. Kaynak 29478c7, UI 12069f6. Görevler manuel işaretlenir; otomatik seviye/deneme analizi, gerçek çalışma doğrulaması ve mevcut genel XP sistemiyle birleşim henüz yok. CI bekleniyor.
