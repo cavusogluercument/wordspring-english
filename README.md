@@ -292,3 +292,5 @@ Aşama 67: karma deneme bankası 80 özgün soruya ulaştı. Yakın anlam ve diy
 Aşama 68: kelime aileleri 12'den 36'ya genişletildi; 24 yeni aile, örnek cümle, çeviri, kalıp ve ek açıklamaları eklendi.
 
 Aşama 69: hafıza hikâyeleri 12'den 36'ya genişletildi; 24 yeni çağrışım, örnek cümle, çeviri, kalıp ve emoji eklendi. Görsel dosyalar eklenmedi.
+
+Aşama 70: 60 aday terim eklendi. Kaynak dizilerinin tekilleştirilmiş sayımı: YDS 88, Fen 81, Sağlık 82, Sosyal 75; paketler genelinde 326 benzersiz kelime/kalıp. Bu sayım genel 4000 kelime modülünü kapsamaz.
