@@ -435,3 +435,5 @@ Aşama 107.5: Görsel Hafıza Merkezi üzerinden oyun, Kelime Akademisi ve Akıl
 Aşama 107.6: Önceki 107.5 test commitinde öğrenme motoru (51827233614), smoke (51827233671) ve Android debug APK (51827233744) başarılı. İzole DOM ile 10 soruluk oyun, seçenek kilitleme, sonuç kaydı, merkezde istatistik ve yarım kalan oyunun kaydedilmemesi için davranış testi e687d58 eklendi. Yeni test sonucu ve fiziksel cihaz doğrulaması bekliyor.
 
 Aşama 108.1: Mevcut en-US/en-GB ve 0.6/0.85/1/1.2 hız tercihleri merkezi WordSpringAudioSettingsV2 API üzerinden Kelime Akademisi ve Akıllı Sözlük ile birleştirildi. Geçersiz ayarlar varsayılana döner; tarayıcıda uygun ses varsa seçilir. Android köprüsü korunur. Kaynak 2d6e2ff, 065919d, 44a5047; izole ses testi 383ec33. Gerçek aksan, cihaz sesi, diğer modüller ve CI doğrulaması bekliyor.
+
+Aşama 108.2: Dinleme Akademisi ve Dikte 2.0 merkezi ses API'sine bağlandı. Global aksan ve başlangıç hızı korunur; alıştırma içi geçici hız 0.6/0.85/1/1.2 seçilebilir. Soru geçişlerinde ses iptal edilir. Kaynak 83327e7, 549644b, f0ed9d0; test 1959202. Gerçek ses ve CI doğrulaması bekliyor.
