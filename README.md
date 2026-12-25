@@ -317,3 +317,5 @@ Aşama 78: 36 yeni akademik kelime kalıbı, örnek cümle ve Türkçe çeviri e
 Aşama 79: 73 yeni beş seçenekli gramer sorusu eklendi; toplam 100 (önceki 27 soru dört seçenekli). Dokuz konu başlığı tekilleştirildi, konu içi karışık sırada soru çözümü ve sonraki soru düğmesi eklendi. CI ve dilsel kalite denetimi bekleniyor.
 
 Aşama 80: 9 özgün B2 akademik metin, 27 beş seçenekli soru, Türkçe açıklamalar ve 45 sözlük kaydı eklendi. Toplam 18 metin (alan başına 6), 51 soru. Yeni metinler mevcut okuma modülünü kullanır; CI ve APK doğrulaması bekleniyor.
+
+Aşama 81: çevrimdışı önbellek v12, akademik içerik ve öğrenme modülü değişikliklerinde Android CI tetikleyicileri, 524 benzersiz akademik kelime, 114 bağlam, 100 gramer sorusu, 18 metin ve 51 okuma sorusu için minimum entegrasyon kontrolleri eklendi. Yeni derleme sonucu bekleniyor.
