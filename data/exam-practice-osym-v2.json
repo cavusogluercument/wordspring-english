@@ -358,5 +358,345 @@
     ],
     "answer": "IV",
     "explanation": "IV metalin erime noktasıyla ilgilidir; diğerleri göçün kentsel etkilerini anlatır."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-0",
+    "blank": 1,
+    "word": "Energy storage is essential for integrating renewable electricity into power grids. (1) _____ solar and wind output varies over time, storage systems help balance supply and demand. Batteries can (2) _____ excess electricity for later use. Their performance, however, depends (3) _____ operating conditions. Researchers are developing materials that are more durable (4) _____ reducing production costs. If these efforts succeed, storage technologies (5) _____ more widely adopted.\n\n(1) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "Because",
+      "Unless",
+      "Although",
+      "Whereas",
+      "Once"
+    ],
+    "answer": "Because",
+    "explanation": "Because neden bildirir."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-0",
+    "blank": 2,
+    "word": "Energy storage is essential for integrating renewable electricity into power grids. (1) _____ solar and wind output varies over time, storage systems help balance supply and demand. Batteries can (2) _____ excess electricity for later use. Their performance, however, depends (3) _____ operating conditions. Researchers are developing materials that are more durable (4) _____ reducing production costs. If these efforts succeed, storage technologies (5) _____ more widely adopted.\n\n(2) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "retain",
+      "discard",
+      "consume",
+      "interrupt",
+      "restrict"
+    ],
+    "answer": "retain",
+    "explanation": "Retain burada depolayıp muhafaza etmek anlamındadır."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-0",
+    "blank": 3,
+    "word": "Energy storage is essential for integrating renewable electricity into power grids. (1) _____ solar and wind output varies over time, storage systems help balance supply and demand. Batteries can (2) _____ excess electricity for later use. Their performance, however, depends (3) _____ operating conditions. Researchers are developing materials that are more durable (4) _____ reducing production costs. If these efforts succeed, storage technologies (5) _____ more widely adopted.\n\n(3) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "on",
+      "at",
+      "by",
+      "from",
+      "into"
+    ],
+    "answer": "on",
+    "explanation": "Depend on sabit kalıptır."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-0",
+    "blank": 4,
+    "word": "Energy storage is essential for integrating renewable electricity into power grids. (1) _____ solar and wind output varies over time, storage systems help balance supply and demand. Batteries can (2) _____ excess electricity for later use. Their performance, however, depends (3) _____ operating conditions. Researchers are developing materials that are more durable (4) _____ reducing production costs. If these efforts succeed, storage technologies (5) _____ more widely adopted.\n\n(4) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "while",
+      "unless",
+      "despite",
+      "because of",
+      "instead of"
+    ],
+    "answer": "while",
+    "explanation": "While eşzamanlı iki hedefi bağlar."
+  },
+  {
+    "field": "Fen",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-0",
+    "blank": 5,
+    "word": "Energy storage is essential for integrating renewable electricity into power grids. (1) _____ solar and wind output varies over time, storage systems help balance supply and demand. Batteries can (2) _____ excess electricity for later use. Their performance, however, depends (3) _____ operating conditions. Researchers are developing materials that are more durable (4) _____ reducing production costs. If these efforts succeed, storage technologies (5) _____ more widely adopted.\n\n(5) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "may be",
+      "had been",
+      "would have been",
+      "were being",
+      "have been"
+    ],
+    "answer": "may be",
+    "explanation": "If + present simple ile olası gelecek için may be kullanılır."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-1",
+    "blank": 1,
+    "word": "Vaccination programs aim to reduce the incidence of infectious diseases. Their effectiveness depends (1) _____ several factors, including coverage and vaccine characteristics. When a large proportion of a population is immunized, transmission may (2) _____. (3) _____, protection is not identical for every pathogen. Health authorities therefore monitor disease patterns (4) _____ identify changes in risk. Such surveillance can help determine whether additional measures (5) _____.\n\n(1) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "on",
+      "for",
+      "with",
+      "into",
+      "at"
+    ],
+    "answer": "on",
+    "explanation": "Depend on kalıbı."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-1",
+    "blank": 2,
+    "word": "Vaccination programs aim to reduce the incidence of infectious diseases. Their effectiveness depends (1) _____ several factors, including coverage and vaccine characteristics. When a large proportion of a population is immunized, transmission may (2) _____. (3) _____, protection is not identical for every pathogen. Health authorities therefore monitor disease patterns (4) _____ identify changes in risk. Such surveillance can help determine whether additional measures (5) _____.\n\n(2) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "decline",
+      "accelerate",
+      "persist",
+      "emerge",
+      "intensify"
+    ],
+    "answer": "decline",
+    "explanation": "Bağışıklama bulaşmayı azaltabilir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-1",
+    "blank": 3,
+    "word": "Vaccination programs aim to reduce the incidence of infectious diseases. Their effectiveness depends (1) _____ several factors, including coverage and vaccine characteristics. When a large proportion of a population is immunized, transmission may (2) _____. (3) _____, protection is not identical for every pathogen. Health authorities therefore monitor disease patterns (4) _____ identify changes in risk. Such surveillance can help determine whether additional measures (5) _____.\n\n(3) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "However",
+      "Similarly",
+      "Consequently",
+      "For instance",
+      "Moreover"
+    ],
+    "answer": "However",
+    "explanation": "However önceki olumlu bilgiye sınırlama getirir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-1",
+    "blank": 4,
+    "word": "Vaccination programs aim to reduce the incidence of infectious diseases. Their effectiveness depends (1) _____ several factors, including coverage and vaccine characteristics. When a large proportion of a population is immunized, transmission may (2) _____. (3) _____, protection is not identical for every pathogen. Health authorities therefore monitor disease patterns (4) _____ identify changes in risk. Such surveillance can help determine whether additional measures (5) _____.\n\n(4) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "in order to",
+      "in spite of",
+      "as opposed to",
+      "rather than",
+      "because of"
+    ],
+    "answer": "in order to",
+    "explanation": "In order to amaç bildirir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-1",
+    "blank": 5,
+    "word": "Vaccination programs aim to reduce the incidence of infectious diseases. Their effectiveness depends (1) _____ several factors, including coverage and vaccine characteristics. When a large proportion of a population is immunized, transmission may (2) _____. (3) _____, protection is not identical for every pathogen. Health authorities therefore monitor disease patterns (4) _____ identify changes in risk. Such surveillance can help determine whether additional measures (5) _____.\n\n(5) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "are needed",
+      "have needed",
+      "are needing",
+      "need to",
+      "had needed"
+    ],
+    "answer": "are needed",
+    "explanation": "Measures öznesi için edilgen are needed gerekir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-2",
+    "blank": 1,
+    "word": "Public transport can improve access to employment and education. Its benefits are particularly important for people who cannot (1) _____ private vehicles. (2) _____ transport services are affordable, they may remain inaccessible if routes are poorly designed. Planners must therefore take local needs (3) _____ account. Reliable data can help authorities (4) _____ areas with inadequate service. Investments based on such evidence are more likely (5) _____ equitable outcomes.\n\n(1) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "afford",
+      "assign",
+      "impose",
+      "withdraw",
+      "retain"
+    ],
+    "answer": "afford",
+    "explanation": "Afford satın almaya gücü yetmek."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-2",
+    "blank": 2,
+    "word": "Public transport can improve access to employment and education. Its benefits are particularly important for people who cannot (1) _____ private vehicles. (2) _____ transport services are affordable, they may remain inaccessible if routes are poorly designed. Planners must therefore take local needs (3) _____ account. Reliable data can help authorities (4) _____ areas with inadequate service. Investments based on such evidence are more likely (5) _____ equitable outcomes.\n\n(2) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "Even if",
+      "As soon as",
+      "So that",
+      "Now that",
+      "In case"
+    ],
+    "answer": "Even if",
+    "explanation": "Even if -se bile anlamında karşıt koşul kurar."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-2",
+    "blank": 3,
+    "word": "Public transport can improve access to employment and education. Its benefits are particularly important for people who cannot (1) _____ private vehicles. (2) _____ transport services are affordable, they may remain inaccessible if routes are poorly designed. Planners must therefore take local needs (3) _____ account. Reliable data can help authorities (4) _____ areas with inadequate service. Investments based on such evidence are more likely (5) _____ equitable outcomes.\n\n(3) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "into",
+      "with",
+      "by",
+      "from",
+      "over"
+    ],
+    "answer": "into",
+    "explanation": "Take into account hesaba katmak."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-2",
+    "blank": 4,
+    "word": "Public transport can improve access to employment and education. Its benefits are particularly important for people who cannot (1) _____ private vehicles. (2) _____ transport services are affordable, they may remain inaccessible if routes are poorly designed. Planners must therefore take local needs (3) _____ account. Reliable data can help authorities (4) _____ areas with inadequate service. Investments based on such evidence are more likely (5) _____ equitable outcomes.\n\n(4) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "identify",
+      "conceal",
+      "dismiss",
+      "enforce",
+      "abolish"
+    ],
+    "answer": "identify",
+    "explanation": "Identify hizmet açığı olan bölgeleri belirlemek."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-2",
+    "blank": 5,
+    "word": "Public transport can improve access to employment and education. Its benefits are particularly important for people who cannot (1) _____ private vehicles. (2) _____ transport services are affordable, they may remain inaccessible if routes are poorly designed. Planners must therefore take local needs (3) _____ account. Reliable data can help authorities (4) _____ areas with inadequate service. Investments based on such evidence are more likely (5) _____ equitable outcomes.\n\n(5) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "to produce",
+      "producing",
+      "produced",
+      "produce",
+      "to producing"
+    ],
+    "answer": "to produce",
+    "explanation": "Likely to + fiil kalıbı."
+  },
+  {
+    "field": "YDS",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-3",
+    "blank": 1,
+    "word": "Scientific findings are rarely sufficient to settle complex policy debates. Decisions often involve values as well as evidence. (1) _____, policymakers must distinguish empirical claims from ethical judgments. Evidence may help (2) _____ the likely consequences of an intervention, but it cannot determine which outcomes society should prioritize. This distinction is particularly relevant (3) _____ resources are limited. Open discussion allows competing priorities (4) _____ explicitly. Policies developed through such processes may be more acceptable, (5) _____ disagreements remain.\n\n(1) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "Therefore",
+      "Nevertheless",
+      "Instead",
+      "Otherwise",
+      "Similarly"
+    ],
+    "answer": "Therefore",
+    "explanation": "Therefore önceki önermelerden sonuç çıkarır."
+  },
+  {
+    "field": "YDS",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-3",
+    "blank": 2,
+    "word": "Scientific findings are rarely sufficient to settle complex policy debates. Decisions often involve values as well as evidence. (1) _____, policymakers must distinguish empirical claims from ethical judgments. Evidence may help (2) _____ the likely consequences of an intervention, but it cannot determine which outcomes society should prioritize. This distinction is particularly relevant (3) _____ resources are limited. Open discussion allows competing priorities (4) _____ explicitly. Policies developed through such processes may be more acceptable, (5) _____ disagreements remain.\n\n(2) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "assess",
+      "conceal",
+      "distort",
+      "dismiss",
+      "prevent"
+    ],
+    "answer": "assess",
+    "explanation": "Assess sonuçları değerlendirmek."
+  },
+  {
+    "field": "YDS",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-3",
+    "blank": 3,
+    "word": "Scientific findings are rarely sufficient to settle complex policy debates. Decisions often involve values as well as evidence. (1) _____, policymakers must distinguish empirical claims from ethical judgments. Evidence may help (2) _____ the likely consequences of an intervention, but it cannot determine which outcomes society should prioritize. This distinction is particularly relevant (3) _____ resources are limited. Open discussion allows competing priorities (4) _____ explicitly. Policies developed through such processes may be more acceptable, (5) _____ disagreements remain.\n\n(3) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "when",
+      "unless",
+      "until",
+      "lest",
+      "as if"
+    ],
+    "answer": "when",
+    "explanation": "When kaynakların sınırlı olduğu koşulu belirtir."
+  },
+  {
+    "field": "YDS",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-3",
+    "blank": 4,
+    "word": "Scientific findings are rarely sufficient to settle complex policy debates. Decisions often involve values as well as evidence. (1) _____, policymakers must distinguish empirical claims from ethical judgments. Evidence may help (2) _____ the likely consequences of an intervention, but it cannot determine which outcomes society should prioritize. This distinction is particularly relevant (3) _____ resources are limited. Open discussion allows competing priorities (4) _____ explicitly. Policies developed through such processes may be more acceptable, (5) _____ disagreements remain.\n\n(4) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "to be considered",
+      "to consider",
+      "considering",
+      "having considered",
+      "consider"
+    ],
+    "answer": "to be considered",
+    "explanation": "Allow + nesne + to infinitive; öncelikler değerlendirilir, edilgen."
+  },
+  {
+    "field": "YDS",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-3",
+    "blank": 5,
+    "word": "Scientific findings are rarely sufficient to settle complex policy debates. Decisions often involve values as well as evidence. (1) _____, policymakers must distinguish empirical claims from ethical judgments. Evidence may help (2) _____ the likely consequences of an intervention, but it cannot determine which outcomes society should prioritize. This distinction is particularly relevant (3) _____ resources are limited. Open discussion allows competing priorities (4) _____ explicitly. Policies developed through such processes may be more acceptable, (5) _____ disagreements remain.\n\n(5) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "even though",
+      "so that",
+      "as long as",
+      "in case",
+      "now that"
+    ],
+    "answer": "even though",
+    "explanation": "Even though devam eden anlaşmazlıklara rağmen anlamı verir."
   }
 ]
