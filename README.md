@@ -290,3 +290,5 @@ Aşama 66: karma deneme bankası 46 özgün açıklamalı soruya genişletildi; 
 Aşama 67: karma deneme bankası 80 özgün soruya ulaştı. Yakın anlam ve diyalog tamamlama eklendi. Bu banka resmi sınav dağılımına göre doğrulanmış bir YDS/YÖKDİL denemesi değildir.
 
 Aşama 68: kelime aileleri 12'den 36'ya genişletildi; 24 yeni aile, örnek cümle, çeviri, kalıp ve ek açıklamaları eklendi.
+
+Aşama 69: hafıza hikâyeleri 12'den 36'ya genişletildi; 24 yeni çağrışım, örnek cümle, çeviri, kalıp ve emoji eklendi. Görsel dosyalar eklenmedi.
