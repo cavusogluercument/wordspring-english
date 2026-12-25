@@ -50,3 +50,5 @@ const visualUi=fs.readFileSync("learning-ui-v2.js","utf8");for(const w of ["conv
 {const dictionarySource=require("node:fs").readFileSync("learning-dictionary-v2.js","utf8");for(const token of ["Kelime ailesi zihin haritası","family.family","family.morphology","input.value=term","auto-fit"])require("node:assert/strict").ok(dictionarySource.includes(token),token);}
 
 {const source=require("node:fs").readFileSync("learning-ui-v2.js","utf8");for(const token of ["function openMatch()","round%2","controls.forEach(b=>b.disabled=true)","x.word!==q.word","slice(0,10)","q.translation"])require("node:assert/strict").ok(source.includes(token),token);}
+
+{const source=require("node:fs").readFileSync("learning-ui-v2.js","utf8");for(const token of ["ws-visual-memory-v2","function memoryHistory()","function recordMemory(score,total)","slice(-100)","recordMemory(score,queue.length)","function memoryHome()","Kelime aileleri ve sözlük"])require("node:assert/strict").ok(source.includes(token),token);}
