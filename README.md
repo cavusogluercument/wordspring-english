@@ -450,3 +450,5 @@ Commit `0aee042` üzerinde [V2 testleri](https://github.com/cavusogluercument/wo
 
 ### 109A — Sıralı YDS/YÖKDİL eğitim yol haritası
 109A.1: `learning-roadmap-v2.js` 12 haftalık ortak müfredat, dört sınav rotası, günlük kelime/tekrar/okuma görevleri ve %80 başarı eşiğine göre sıradaki hafta seçimini sağlar. YDS'ye özgü diyalog/yakın anlam diğer rotalardan çıkarılır. Kaynak 132daea, test 1b94600. Bu aşama veri ve motor katmanıdır; arayüz, seviye tespit, kalıcı ilerleme, konu içeriği eşleştirmesi ve sınav tarihine göre takvim sonraki aşamalardır. CI bekleniyor.
+
+109A.2: `learning-placement-v2.js` 20 özgün tanılayıcı soru (5 gramer, 5 kelime, 5 çeviri, 5 okuma), beceri puanları, açıklamalı cevaplar ve en erken eksik haftaya göre başlangıç önerisi sağlar. Tam doğruysa 8. hafta önerilir; eksik cevaplarda öneri verilmez. Ortak pilot testtir, resmi ÖSYM/CEFR ölçümü değildir ve otomatik konu muafiyeti sağlamaz. Kaynak 9891630, test 33e72a8. Arayüz ve CI doğrulaması bekleniyor.
