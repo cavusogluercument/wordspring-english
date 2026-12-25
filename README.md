@@ -466,3 +466,5 @@ Focus Studio genişletme: orman/şömine benzeri prosedürel sesler ve özgün 8
 Focus Studio mixer: en fazla üç eşzamanlı ses katmanı, ayrı katman seviyesi, ana ses seviyesi, yerel karışım tercihi ve sayaç yaşam döngüsüyle durdurma. Kaynak ea2d694, arayüz 54cec99. Hazır karışım favorileri, tam ekran ve gerçek cihaz/CI doğrulaması henüz tamamlanmadı.
 
 Focus Studio immersive mode: CSS tabanlı tam ekran paneli, Escape ile çıkış, üç hazır ses karışımı (derin odak, gece, doğa), bir yerel favori karışım kaydetme/yükleme. Kaynak e268b16. Sistem seviyesinde tam ekran değildir; erişilebilirlik, CI ve Android cihaz doğrulaması bekleniyor. Motivasyon kişiselleştirme ve çalışma istatistikleri sonraki aşamalardır.
+
+Motivasyon kişiselleştirme: kişi filtresi, Türkçe/İngilizce gösterim, yerel favoriler, favori görünümü ve cihaz TTS ile sesli okuma. Kaynak 59fb706. Seslendirme cihazın dil desteğine bağlıdır; UI/CI doğrulaması bekleniyor. Arşiv 16 kayıt, 300 hedefi henüz tamamlanmadı.
