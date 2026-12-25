@@ -234,3 +234,6 @@ Fen, Sağlık ve Sosyal alanlarında 3 özgün B1–B2 metin, 6 açıklamalı so
 
 ### Grammar Academy 2.0
 9 gramer konusu, Türkçe kural özeti, özgün açıklamalı soru, konu bazlı yerel başarı ve öncelikli tekrar önerisi.
+
+### Entegrasyon denetimi
+Çevrimdışı önbellek 41 yerel script ve 3 temel dosyayı kapsar. Entegrasyon testi script varlığı, JavaScript sözdizimi ve okuma/gramer soru bütünlüğünü denetler. Gerçek cihazda çevrimdışı çalışma henüz doğrulanmadı.
