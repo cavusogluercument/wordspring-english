@@ -3420,5 +3420,230 @@
     ],
     "answer": "Knowledge of the production process.",
     "explanation": "Son cümlede süreç bilgisi vurgulanır."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The presence of excess fluid in the interstitial tissues is referred to as _____.",
+    "options": [
+      "edema",
+      "ischemia",
+      "atrophy",
+      "necrosis",
+      "fibrosis"
+    ],
+    "answer": "edema",
+    "explanation": "Edema: interstisyel sıvı birikimi."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "A drug that reduces fever is classified as an _____.",
+    "options": [
+      "antipyretic",
+      "anticoagulant",
+      "antifungal",
+      "antihistamine",
+      "antacid"
+    ],
+    "answer": "antipyretic",
+    "explanation": "Antipyretic: ateş düşürücü."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The proportion of individuals with a disease who test positive is called the _____ of a diagnostic test.",
+    "options": [
+      "sensitivity",
+      "specificity",
+      "prevalence",
+      "incidence",
+      "precision"
+    ],
+    "answer": "sensitivity",
+    "explanation": "Sensitivity: gerçek hastalar arasında pozitif test oranı."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The ability of a microorganism to cause disease is known as _____.",
+    "options": [
+      "pathogenicity",
+      "permeability",
+      "bioavailability",
+      "osmolarity",
+      "motility"
+    ],
+    "answer": "pathogenicity",
+    "explanation": "Pathogenicity: hastalık oluşturabilme yeteneği."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The participants _____ for adverse events throughout the follow-up period last year.",
+    "options": [
+      "were monitored",
+      "have monitoring",
+      "will monitor",
+      "are monitoring",
+      "had monitor"
+    ],
+    "answer": "were monitored",
+    "explanation": "Last year geçmiş zamanı, participants edilgen yapıyı gerektirir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "If the infection had been detected earlier, treatment _____ sooner.",
+    "options": [
+      "could have begun",
+      "can begin",
+      "will begin",
+      "begins",
+      "has begun"
+    ],
+    "answer": "could have begun",
+    "explanation": "Third conditional: geçmişte gerçekleşmemiş olasılık."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "Patients should inform their physician of any medications _____ they are currently taking.",
+    "options": [
+      "that",
+      "whose",
+      "whom",
+      "where",
+      "when"
+    ],
+    "answer": "that",
+    "explanation": "That nesne konumunda relative clause bağlar."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The trial was conducted _____ determine whether the intervention reduced symptom severity.",
+    "options": [
+      "to",
+      "despite",
+      "because of",
+      "instead of",
+      "although"
+    ],
+    "answer": "to",
+    "explanation": "To + fiil amaç bildirir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Although a screening test may have high sensitivity, _____.",
+    "options": [
+      "positive results may still require confirmatory testing",
+      "every positive result necessarily establishes the diagnosis",
+      "false positives become impossible",
+      "disease prevalence no longer matters",
+      "specificity must always equal sensitivity"
+    ],
+    "answer": "positive results may still require confirmatory testing",
+    "explanation": "Yüksek duyarlılık yanlış pozitifleri dışlamaz."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Because antibiotics target bacterial structures or processes, _____.",
+    "options": [
+      "they are generally ineffective against viral infections",
+      "they eliminate all viruses directly",
+      "viral infections always require antibacterial therapy",
+      "bacteria cannot develop resistance",
+      "antibiotics replace all vaccines"
+    ],
+    "answer": "they are generally ineffective against viral infections",
+    "explanation": "Antibiyotikler genel olarak virüslere etkisizdir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Çeviri EN-TR",
+    "level": "B2",
+    "word": "Early identification of risk factors may help prevent complications associated with chronic diseases.",
+    "options": [
+      "Risk faktörlerinin erken belirlenmesi, kronik hastalıklarla ilişkili komplikasyonların önlenmesine yardımcı olabilir.",
+      "Kronik hastalıklar risk faktörlerinin erken belirlenmesini engeller.",
+      "Risk faktörleri yalnızca komplikasyonlar geliştikten sonra önemlidir.",
+      "Erken tanı bütün kronik hastalıkları kesin olarak önler.",
+      "Komplikasyonlar risk faktörlerinden bağımsızdır."
+    ],
+    "answer": "Risk faktörlerinin erken belirlenmesi, kronik hastalıklarla ilişkili komplikasyonların önlenmesine yardımcı olabilir.",
+    "explanation": "May help prevent: önlenmesine yardımcı olabilir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Çeviri TR-EN",
+    "level": "B2",
+    "word": "Bir ilacın biyoyararlanımı, uygulama yoluna ve ilk geçiş metabolizmasına bağlı olabilir.",
+    "options": [
+      "The bioavailability of a drug may depend on its route of administration and first-pass metabolism.",
+      "Drug administration always eliminates first-pass metabolism.",
+      "Bioavailability determines every route of administration.",
+      "First-pass metabolism is unrelated to drug bioavailability.",
+      "All drugs have identical bioavailability regardless of route."
+    ],
+    "answer": "The bioavailability of a drug may depend on its route of administration and first-pass metabolism.",
+    "explanation": "Route of administration: uygulama yolu; first-pass metabolism: ilk geçiş metabolizması."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Paragraf tamamlama",
+    "level": "B2",
+    "word": "Vaccination can reduce the risk of certain infectious diseases. However, immune responses may vary among individuals. _____. Such studies help determine whether protection is maintained in different populations.",
+    "options": [
+      "Researchers therefore assess vaccine effectiveness in diverse population groups",
+      "All vaccinated individuals develop identical immune responses",
+      "Vaccination makes further research unnecessary",
+      "Population characteristics never affect immune responses",
+      "Infectious diseases cannot be studied in vaccinated groups"
+    ],
+    "answer": "Researchers therefore assess vaccine effectiveness in diverse population groups",
+    "explanation": "Such studies, farklı gruplarda etkinliğin incelenmesine gönderme yapar."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Anlam bütünlüğü",
+    "level": "B2",
+    "word": "(I) The kidneys regulate fluid and electrolyte balance. (II) They also contribute to acid-base homeostasis. (III) Renal dysfunction can disrupt these processes. (IV) The development of railways transformed nineteenth-century transport. (V) Monitoring renal function is therefore important in clinical care. Anlam bütünlüğünü bozan cümleyi seçiniz.",
+    "options": [
+      "IV",
+      "I",
+      "II",
+      "III",
+      "V"
+    ],
+    "answer": "IV",
+    "explanation": "IV demiryolu tarihini anlatır."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Since observational studies may be affected by confounding, _____.",
+    "options": [
+      "an observed association does not necessarily establish causation",
+      "every association proves a causal relationship",
+      "randomization is inherent in all observational studies",
+      "confounding can never influence results",
+      "all participants must receive an experimental treatment"
+    ],
+    "answer": "an observed association does not necessarily establish causation",
+    "explanation": "Gözlemsel ilişki tek başına nedensellik kanıtı değildir."
   }
 ]
