@@ -15,9 +15,12 @@
 ## Release acceptance checklist
 - [x] Automated smoke and learning engine tests
 - [x] Browser visual audit
-- [ ] Final Android build confirmation
+- [x] Final Android build confirmation
 - [ ] Physical device audio, recognition, Turkish voice and offline checks
 - [ ] Signed production release and store publication
 - [ ] 6000-word target and full 80-question exam bank
 
 This is a beta candidate on feature/wordspring-v2, not a stable release. Main remains unchanged. Debug APKs are for testing only.
+
+Verified Android debug APK (37182b8): https://github.com/cavusogluercument/wordspring-english/actions/runs/51796217005/artifacts/17851554606
+Gradle build and artifact upload passed; physical device validation remains pending.
