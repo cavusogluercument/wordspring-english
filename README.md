@@ -240,3 +240,6 @@ Fen, Sağlık ve Sosyal alanlarında 3 özgün B1–B2 metin, 6 açıklamalı so
 
 ### Güncel Android beta adayı
 [APK ZIP](https://github.com/cavusogluercument/wordspring-english/actions/runs/51769952575/artifacts/17842750724) · [Sürüm notları](RELEASE_NOTES_V2.md). Kaynak: 3eff8f8; Android debug, smoke ve öğrenme motoru testleri başarılı. Fiziksel cihaz testi bekliyor.
+
+### Android ses düzeltmesi
+Android yerel TextToSpeech köprüsü, Web Speech API kullanan modüllere uyumluluk katmanı sağlar. İngilizce ses paketi gereklidir. Fiziksel cihazda ses ve mikrofon testi henüz yapılmadı.
