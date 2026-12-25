@@ -1,5 +1,9 @@
 const fs=require("node:fs"),path=require("node:path");const base="android/app/src/main";const java=path.join(base,"java/com/wordspring/english/MainActivity.java");fs.writeFileSync(java,`package com.wordspring.english;
 import android.os.Bundle;
+import android.content.Intent;
+import android.speech.RecognizerIntent;
+import android.app.Activity;
+import org.json.JSONObject;
 import android.speech.tts.TextToSpeech;
 import android.webkit.JavascriptInterface;
 import com.getcapacitor.BridgeActivity;
@@ -7,7 +11,11 @@ import java.util.Locale;
 public class MainActivity extends BridgeActivity {
  private TextToSpeech tts; private volatile boolean ready=false; private volatile boolean failed=false;
  @Override public void onCreate(Bundle state){super.onCreate(state);tts=new TextToSpeech(this,status->{if(status==TextToSpeech.SUCCESS){int lang=tts.setLanguage(Locale.US);ready=lang>=0;failed=!ready;}else failed=true;});getBridge().getWebView().addJavascriptInterface(new AudioBridge(),"WordSpringNativeAudio");}
+ private void emit(String type,String value){getBridge().getWebView().evaluateJavascript("window.WordSpringRecognitionEvent && window.WordSpringRecognitionEvent("+JSONObject.quote(type)+","+JSONObject.quote(value)+")",null);}
+ @Override protected void onActivityResult(int request,int result,Intent data){super.onActivityResult(request,result,data);if(request!=7301)return;if(result==Activity.RESULT_OK&&data!=null){java.util.ArrayList<String> results=data.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS);if(results!=null&&!results.isEmpty())emit("result",results.get(0));else emit("error","no-speech");}else emit("error","aborted");emit("end","");}
  public class AudioBridge {
+ @JavascriptInterface public void recognize(String lang){runOnUiThread(()->{try{Intent i=new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);i.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL,RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);i.putExtra(RecognizerIntent.EXTRA_LANGUAGE,lang);startActivityForResult(i,7301);emit("start","");}catch(Exception e){emit("error","service-unavailable");emit("end","");}});}
+ @JavascriptInterface public void stopRecognition(){runOnUiThread(()->{finishActivity(7301);});}
  @JavascriptInterface public String status(){return ready?"ready":failed?"unavailable":"loading";}
  @JavascriptInterface public void speak(String text,float rate){runOnUiThread(()->{if(ready&&tts!=null){tts.setSpeechRate(Math.max(.4f,Math.min(2f,rate)));tts.speak(text,TextToSpeech.QUEUE_FLUSH,null,"wordspring-"+System.nanoTime());}});}
  @JavascriptInterface public void stop(){runOnUiThread(()->{if(tts!=null)tts.stop();});}
