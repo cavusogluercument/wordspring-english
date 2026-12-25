@@ -427,3 +427,5 @@ Aşama 107.1: convene, defer, confine, dysuria, correlation için beş yeni semb
 Aşama 107.2: Beş kelime için özgün basit SVG çağrışım çizimleri Kelime Akademisi kartlarına eklendi. Çizimler ağ isteği gerektirmez; alternatif metin ve diğer kartlar için emoji yedeği bulunur. Kaynak 287693d, test 900558b. Tarayıcıda görünüm, CSP uyumluluğu, katalog erişimi ve CI henüz doğrulanmadı.
 
 Aşama 107.3: Akıllı Sözlük kelime aileleri için açılır, mobil uyumlu zihin haritası; türevlerin katalogda mevcut anlamları, ek bilgisi ve doğrudan arama bağlantıları eklendi. Katalogda bulunmayan türevlerin anlamı uydurulmaz. Kaynak ed93531, kaynak kontrol testi 8a7982c. CI ve gerçek tarayıcı doğrulaması bekliyor.
+
+Aşama 107.4: Görsel Hafıza Oyunu menüsü, en fazla 10 rastgele kelime, dönüşümlü sembol/hikâyeden kelime ve kelimeden sembol/hikâye seçimi, rastgele seçenekler, anlık cevap ve örnek cümle geri bildirimi eklendi. Puan oturum içidir; özel SVG eşleştirmesi ve kalıcı skor henüz yoktur. Kaynak a641840, kaynak kontrolü 6c4d63f. CI ve tarayıcı doğrulaması bekliyor.
