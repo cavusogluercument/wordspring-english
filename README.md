@@ -379,3 +379,5 @@ Aşama 103.3: Sağlık havuzu 80 özgün soruya, pilot banka 269 soruya ulaştı
 Aşama 104: Sosyal alanına 15 özgün soru eklendi (bir okuma metni dahil). Sosyal 44/80, pilot banka 284 soru. Yapısal kontrol başarılı; CI ve uzman incelemesi bekleniyor.
 
 Aşama 104.2: Psikoloji, antropoloji, hukuk, coğrafya ve uluslararası ilişkiler alanlarında 5 özgün okuma metni (15 soru) ve psikoloji/coğrafya alanlarında 2 cloze metni (10 soru) eklendi. Sosyal 69/80, pilot banka 309/320. Tüm 309 soruda benzersiz soru kökü, beş farklı seçenek, geçerli cevap ve açıklama kontrolleri başarılı. Kaynak commit: fcc2212. CI, bağımsız uzman incelemesi ve güncel APK doğrulaması bekleniyor. Aşama 104.3 için 11 soru kaldı.
+
+Aşama 104.3: Sosyal alanına 11 özgün açıklamalı soru eklendi. Dört alanın her biri 80 soruya, pilot banka 320/320 soruya ulaştı. Tüm 320 soruda benzersiz soru kökü, beş farklı seçenek, geçerli cevap ve açıklama kontrolleri başarılı. Kaynak commit: d142c91. Resmi ÖSYM dağılımıyla birebir eşdeğerlik iddiası yoktur; CI, bağımsız dil uzmanı incelemesi ve güncel APK doğrulaması bekleniyor. Sonraki aşama 105: akademik kelime ve bağlam zenginleştirmesi.
