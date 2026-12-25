@@ -468,3 +468,5 @@ Focus Studio mixer: en fazla üç eşzamanlı ses katmanı, ayrı katman seviyes
 Focus Studio immersive mode: CSS tabanlı tam ekran paneli, Escape ile çıkış, üç hazır ses karışımı (derin odak, gece, doğa), bir yerel favori karışım kaydetme/yükleme. Kaynak e268b16. Sistem seviyesinde tam ekran değildir; erişilebilirlik, CI ve Android cihaz doğrulaması bekleniyor. Motivasyon kişiselleştirme ve çalışma istatistikleri sonraki aşamalardır.
 
 Motivasyon kişiselleştirme: kişi filtresi, Türkçe/İngilizce gösterim, yerel favoriler, favori görünümü ve cihaz TTS ile sesli okuma. Kaynak 59fb706. Seslendirme cihazın dil desteğine bağlıdır; UI/CI doğrulaması bekleniyor. Arşiv 16 kayıt, 300 hedefi henüz tamamlanmadı.
+
+Focus Studio istatistikleri: tamamlanan odak oturumlarının yerel kaydı (son 5000), bugün/7/30 gün/toplam dakika, seri, günlük hedef ve tamamlanma saati dağılımı. Kaynak 0f1e804, Pomodoro 957738f. Tamamlanan planlı süre ölçülür; gerçek dikkat veya verimlilik ölçülmez. Yarım oturumlar ve eski geçmiş dahil değildir. Grafik, sınav geri sayımı, rozetler ve CI/cihaz doğrulaması bekliyor.
