@@ -9,7 +9,7 @@ Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / Y
 [![Learning engine](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml)
 [![Android APK](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml)
 
-## Güncel V2 durumu — Aşama 105.5
+## Güncel V2 durumu — Aşama 105.6 (test doğrulaması bekliyor)
 
 | Gösterge | Durum |
 | --- | --- |
@@ -407,3 +407,5 @@ Aşama 105.3 devamı: 19 mevcut bağlam kaydına yakın anlam veya açıklayıc�
 Aşama 105.4: vary, consistent, valid, precise, efficient, stable ve immune için 7 yeni kelime ailesi ve 28 türev kaydı eklendi. Her aile örnek, çeviri, kalıp ve morfoloji açıklaması içerir. Mevcut aileler korunarak tekrarlar atlandı. Kaynak commit: e26af54. CI ve arayüz doğrulaması bekleniyor.
 
 Aşama 105.5: 16 özgün akademik kalıp için çift dilli bağlam kaydı eklendi. Tekrar ve kayıt biçimi kontrolleri başarılı. Bu kayıtların katalog ve alıştırma arayüzünde erişilebilirliği 105.6 entegrasyonunda doğrulanmalıdır. Kaynak commit: 81e3f27.
+
+Aşama 105.6: 320 soru, alan başına 80 soru, 180 dakika, benzersiz seçenekler, yeni bağlamlar, kelime aileleri ve bağlam alıştırmaları için regresyon testleri eklendi. Kaynak commit: 362c58e. CI sonucu henüz görünmüyor; sözlük arayüzü ve cihaz doğrulaması tamamlanmadı.
