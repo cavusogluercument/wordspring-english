@@ -385,3 +385,5 @@ Aşama 104.3: Sosyal alanına 11 özgün açıklamalı soru eklendi. Dört alan�
 Aşama 105.1: Mevcut akademik paketlerdeki 20 terim (10 Sosyal, 10 Sağlık) için bağlam kaydı eklendi: İngilizce örnek, Türkçe çeviri, kalıp ve uygun yakın anlam. Yeni benzersiz kelime sayısı olarak raporlanmaz. Kaynak commit: b696140. CI, dilsel inceleme ve arayüz doğrulaması bekleniyor.
 
 Aşama 105.2: 11 YDS ve 11 Fen terimine yeni bağlam kaydı eklendi (22 toplam; 105.1 ile 42 yeni kayıt). Önceden mevcut bağlamlar atlandı. İngilizce örnek, Türkçe çeviri, akademik kalıp ve uygun yakın anlam içerir. Kaynak commit: b96b96c. CI ve dilsel/arayüz incelemesi bekleniyor.
+
+Aşama 105.3: Mevcut bağlam kayıtlarına 7 yeni karşıtlık ilişkisi eklendi; mevcut eş anlamlar ve karşıtlıklar korundu. Bazıları bağlamsal karşıtlıktır, mutlak sözlük antonimi değildir. Kaynak commit: 6182f85. CI ve dilsel inceleme bekleniyor; daha geniş eş anlam kapsamı sonraki içerik çalışmalarında geliştirilebilir.
