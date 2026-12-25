@@ -276,3 +276,5 @@ Aşama 57: karma deneme bankası 26 özgün, beş seçenekli ve açıklamalı so
 
 Verified Android debug APK (37182b8): https://github.com/cavusogluercument/wordspring-english/actions/runs/51796217005/artifacts/17851554606
 Gradle build and artifact upload passed; physical device validation remains pending.
+
+Aşama 62: dört akademik pakete 60 aday terim daha eklendi. Paket içi tekrarlar elenir; 6000 benzersiz akademik kelime hedefi henüz tamamlanmadı.
