@@ -16,3 +16,4 @@ jobs:
         with:
           node-version: '22'
       - run: node tests/learning-engine-v2.cjs
+      - run: node tests/learning-quiz-v2.cjs
