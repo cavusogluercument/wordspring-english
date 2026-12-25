@@ -9,7 +9,7 @@ Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / Y
 [![Learning engine](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml)
 [![Android APK](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml)
 
-## Güncel V2 durumu — Aşama 106.2
+## Güncel V2 durumu — Aşama 106.3
 
 | Gösterge | Durum |
 | --- | --- |
@@ -413,3 +413,5 @@ Aşama 105.6: 320 soru, alan başına 80 soru, 180 dakika, benzersiz seçenekler
 Aşama 105.6 CI doğrulaması: learning engine 51822344546 ve smoke 51822344572 başarılı; fiziksel cihaz ve sözlük arayüzü doğrulaması bekliyor. Aşama 106.1: aynı sınav etiketindeki son 10 sonuç için ortalama, en iyi puan, son değişim ve grafik; 70/80/90 hedef karşılaştırması eklendi. Kaynak 6788afa, arayüz 77c569f, test 5d4c4bc. Yeni CI ve tarayıcı doğrulaması bekliyor. Farklı etiketler karıştırılmaz; aynı etiketli farklı zorluktaki denemeler eşdeğer kabul edilmemelidir.
 
 Aşama 106.2: Tek alanlı pilot sınav sonuçlarından yanlış/boş kategorilerine göre en fazla 20 soruluk adaptif pratik önerisi eklendi. Alan izolasyonu ve paragraf/cloze gruplarının bölünmemesi için testler eklendi. Daha önce çözülmüş sorular tekrar gelebilir; karma veya alan etiketsiz sınavlarda öneri sunulmaz. Kaynak ee244a6, arayüz 3749f41, test fb7414c. CI ve tarayıcı doğrulaması bekliyor.
+
+Aşama 106.3: yanlış/boş sorular hemen, doğru tekrarlar 1/3/7/14/30 gün sonra planlanır; hata seriyi sıfırlar. Eski yanlış kayıtları hazır kabul edilir. Yerel kayıt sınırı 500, oturum sınırı 80; tekrar soruları tekil olarak seçilir, paragraf grupları bu modda garanti edilmez. Kaynak ab5c748, arayüz 25ad697, test 09c996a. CI ve cihaz doğrulaması bekliyor.
