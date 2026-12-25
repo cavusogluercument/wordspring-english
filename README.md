@@ -460,3 +460,5 @@ Commit `0aee042` üzerinde [V2 testleri](https://github.com/cavusogluercument/wo
 
 ### Focus Studio — Odak sesleri
 Web Audio ile yerel üretilen White, yaklaşık Pink, Brown, yağmur ve dalga benzeri sesler; sessiz mod, ses seviyesi, ön dinleme ve yerel tercihler eklendi. Odak başlatma/duraklatma/atlama/sıfırlama/bitiş ile ses yaşam döngüsü bağlandı. Sesler gerçek doğa kaydı değildir; Lo-Fi, arka planda ekran kapalı oynatma ve gerçek cihaz ses doğrulaması bekliyor. Kaynak 19262ae, Pomodoro 34291cf. PWA cache güncellendi; CI bekleniyor.
+
+Focus Studio genişletme: orman/şömine benzeri prosedürel sesler ve özgün 8 saniyelik döngüsel Lo-Fi tarzı melodi; 25/5, 50/10, 90/20 hazır süre seçenekleri. Aktif/duraklatılmış sayaçta preset değişimi engellenir. Kaynak 37d620e, UI 1d92e24. Mevcut örnek üretim testi yeni modları da kapsar; CI ve gerçek ses kalitesi doğrulaması bekleniyor. Ses karıştırıcısı henüz yoktur.
