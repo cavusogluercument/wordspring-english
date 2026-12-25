@@ -351,3 +351,5 @@ Aşama 96: 44 çok sözcüklü akademik ifade, örnek cümle ve Türkçe çeviri
 Aşama 97: 16 özgün ileri seviye soru (C1 hedefli, uzman seviye doğrulaması yapılmadı) eklendi. Pilot banka 116 soru, her alan 29 soru. Beş seçenek ve Türkçe açıklamalar mevcut; CI bekleniyor.
 
 Aşama 98: 40 kelime ailesi kaydı eklendi/güncellendi; türevler, örnek cümleler, Türkçe çeviriler ve kalıplar mevcut. Her türev için ayrı sözcük türü etiketi henüz eklenmedi. CI ve dilsel inceleme bekleniyor.
+
+Aşama 99: 40 yeni hafıza hikâyesi, emoji çağrışımı, örnek cümle ve çeviri eklendi. Görseller emoji tabanlıdır; bağımsız çizim dosyaları eklenmedi. CI ve cihaz doğrulaması bekleniyor.
