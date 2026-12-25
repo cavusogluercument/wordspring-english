@@ -305,3 +305,5 @@ Aşama 72: önceki smoke, öğrenme motoru ve görsel denetim başarılı. Okuma
 - Kaynak commit: a1736ab; 80 karma soru, 27 gramer sorusu, 9 okuma metni, 36 kelime ailesi, 36 hafıza hikâyesi ve 326 benzersiz akademik kelime/kalıp.
 - Arşiv son erişim tarihi: 25 Mart 2027 (GitHub saklama süresine bağlı).
 - Fiziksel cihaz ses, mikrofon ve çevrimdışı testleri ile üretim imzası bekliyor.
+
+Aşama 75: 80 aday terim eklendi; kaynak dizilerinin tekilleştirilmiş sayımı 326 → 386. Paketler: {"yds":101,"fen":97,"saglik":98,"sosyal":91}. Önceki APK bu değişikliği içermez.
