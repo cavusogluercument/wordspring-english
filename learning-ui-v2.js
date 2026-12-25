@@ -2,7 +2,7 @@
 "use strict";
 const e=window.WordSpringLearningV2,c=window.WordSpringCatalogV2,nav=document.getElementById("nav"),root=document.getElementById("content");
 if(!e||!c||!nav||!root)return;
-const levels=c.build(e,window.WordSpringOxfordTerms,window.WordSpringImportedTerms);
+const levels=c.build(e,window.WordSpringOxfordTerms,window.WordSpringImportedTerms,...Object.values(window.WordSpringAcademicPacksV2||{}));
 const key="ws-learning-v2";let state={};try{state=JSON.parse(localStorage.getItem(key)||"{}")||{};}catch{}
 let level=0,index=0,revealed=false;
 const button=document.createElement("button");button.textContent="Kelime Akademisi 2.0";nav.append(button);
