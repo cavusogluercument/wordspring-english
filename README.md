@@ -333,3 +333,5 @@ Aşama 87: dört özgün akademik okuma metni ve 13 soru eklendi (YDS 4, her YÖ
 Aşama 88: seçili soru kökleri ve anlam bütünlüğü çeldiricileri gözden geçirildi. 57 pilot soru için benzersiz kök, beş farklı seçenek, geçerli cevap, alan/seviye ve metin grubu bütünlüğü kontrolleri genişletildi. Psikometrik zorluk ve tek doğru cevap garantisi otomatik kontrollerle sağlanamaz; uzman incelemesi ve CI sonucu bekleniyor.
 
 Aşama 89: 43 özgün kelime, gramer ve cümle tamamlama sorusu eklendi. Pilot banka 100 soruya ulaştı (YDS, Fen, Sağlık, Sosyal 25'er). Veri yapısı ve benzersiz soru kökleri yazım sırasında kontrol edildi; resmi sınav dağılımı veya psikometrik eşdeğerlik iddiası yoktur.
+
+Aşama 90: alan denemesi oluşturucu eklendi. Soru türlerine göre sıralama, metin gruplarını koruma, başlamadan önce dağılım/süre gösterimi ve yetersiz içerik uyarısı. Şu an alan başına 25 soru, 57 dakika; resmi 80 soru dağılımı henüz doğrulanmadı. Çevrimdışı v14, entegrasyon testleri eklendi; CI sonucu bekleniyor.
