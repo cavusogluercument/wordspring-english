@@ -19,7 +19,7 @@ public class MainActivity extends BridgeActivity {
  @JavascriptInterface public void recognize(String lang){runOnUiThread(()->{try{Intent i=new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);i.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL,RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);i.putExtra(RecognizerIntent.EXTRA_LANGUAGE,lang);startActivityForResult(i,7301);emit("start","");}catch(Exception e){emit("error","service-unavailable");emit("end","");}});}
  @JavascriptInterface public void stopRecognition(){runOnUiThread(()->{finishActivity(7301);});}
  @JavascriptInterface public String status(){return ready?"ready":failed?"unavailable":"loading";}
- @JavascriptInterface public void speak(String text,float rate,String locale,String id){runOnUiThread(()->{if(ready&&tts!=null){if(tts.setLanguage(Locale.forLanguageTag(locale))<0)tts.setLanguage(Locale.US);tts.setSpeechRate(Math.max(.4f,Math.min(2f,rate)));tts.speak(text,TextToSpeech.QUEUE_FLUSH,null,id);}});}
+ @JavascriptInterface public void speak(String text,float rate,String locale,String id){runOnUiThread(()->{if(ready&&tts!=null){if(tts.setLanguage(Locale.forLanguageTag(locale))<0){if(locale.startsWith("tr")){audioEvent(id,"error");return;}tts.setLanguage(Locale.US);}tts.setSpeechRate(Math.max(.4f,Math.min(2f,rate)));tts.speak(text,TextToSpeech.QUEUE_FLUSH,null,id);}});}
  @JavascriptInterface public void stop(){runOnUiThread(()->{if(tts!=null)tts.stop();});}
  }
  @Override public void onDestroy(){if(tts!=null){tts.stop();tts.shutdown();}super.onDestroy();}
