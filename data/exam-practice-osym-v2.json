@@ -698,5 +698,226 @@
     ],
     "answer": "even though",
     "explanation": "Even though devam eden anlaşmazlıklara rağmen anlamı verir."
+  },
+  {
+    "field": "Fen",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-0",
+    "blank": 1,
+    "word": "Modern sensors can collect measurements at intervals that would have been impractical with manual methods. Yet a large volume of measurements does not necessarily improve accuracy. A sensor may gradually drift away from its calibrated response as its components age or environmental conditions change. If this drift is not detected, repeated measurements can produce a misleading impression of consistency. Periodic calibration against a reliable reference helps identify systematic deviations, whereas averaging repeated readings mainly reduces random variation. In applications such as industrial monitoring, the appropriate calibration interval depends on the stability of the instrument and the consequences of an incorrect reading.\n\nWhat is the main point of the passage?",
+    "options": [
+      "Reliable sensor measurements require attention to systematic errors as well as data quantity.",
+      "Automated measurements are generally less precise than manual ones.",
+      "Calibration intervals should be identical for all industrial sensors.",
+      "Increasing the number of readings eliminates instrument drift.",
+      "Environmental conditions affect only manually operated instruments."
+    ],
+    "answer": "Reliable sensor measurements require attention to systematic errors as well as data quantity.",
+    "explanation": "Metin veri miktarı ile ölçüm güvenilirliğinin farklı olduğunu vurgular."
+  },
+  {
+    "field": "Fen",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-0",
+    "blank": 2,
+    "word": "Modern sensors can collect measurements at intervals that would have been impractical with manual methods. Yet a large volume of measurements does not necessarily improve accuracy. A sensor may gradually drift away from its calibrated response as its components age or environmental conditions change. If this drift is not detected, repeated measurements can produce a misleading impression of consistency. Periodic calibration against a reliable reference helps identify systematic deviations, whereas averaging repeated readings mainly reduces random variation. In applications such as industrial monitoring, the appropriate calibration interval depends on the stability of the instrument and the consequences of an incorrect reading.\n\nAccording to the passage, averaging repeated readings primarily helps to _____.",
+    "options": [
+      "reduce random variation",
+      "detect every systematic deviation",
+      "prevent components from ageing",
+      "establish a reliable reference",
+      "determine the consequences of sensor failure"
+    ],
+    "answer": "reduce random variation",
+    "explanation": "Averaging mainly reduces random variation ifadesi doğrudan belirtilir."
+  },
+  {
+    "field": "Fen",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-0",
+    "blank": 3,
+    "word": "Modern sensors can collect measurements at intervals that would have been impractical with manual methods. Yet a large volume of measurements does not necessarily improve accuracy. A sensor may gradually drift away from its calibrated response as its components age or environmental conditions change. If this drift is not detected, repeated measurements can produce a misleading impression of consistency. Periodic calibration against a reliable reference helps identify systematic deviations, whereas averaging repeated readings mainly reduces random variation. In applications such as industrial monitoring, the appropriate calibration interval depends on the stability of the instrument and the consequences of an incorrect reading.\n\nIt can be inferred that a sensor producing consistent readings _____.",
+    "options": [
+      "may nevertheless be systematically inaccurate",
+      "does not require periodic calibration",
+      "must be unaffected by environmental changes",
+      "is necessarily more accurate than a reference instrument",
+      "cannot experience gradual drift"
+    ],
+    "answer": "may nevertheless be systematically inaccurate",
+    "explanation": "Tutarlılık doğruluk garantisi değildir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-1",
+    "blank": 1,
+    "word": "Screening programs are intended to identify individuals who may have a disease before symptoms develop. However, detecting a condition earlier does not automatically mean that screening improves health outcomes. Some detected abnormalities would never have caused symptoms during a person's lifetime, a phenomenon known as overdiagnosis. Moreover, a positive screening result may lead to additional investigations, which can involve financial costs, anxiety or procedural risks. Evaluating a screening program therefore requires more than measuring how many cases it detects. Researchers must also examine whether it reduces meaningful outcomes such as disease-related mortality and whether its benefits outweigh its harms.\n\nWhat is the passage mainly concerned with?",
+    "options": [
+      "The need to evaluate both benefits and harms of screening programs",
+      "The superiority of screening over diagnostic investigations",
+      "The reasons why all asymptomatic abnormalities require treatment",
+      "The financial advantages of increasing screening frequency",
+      "The elimination of diagnostic uncertainty through screening"
+    ],
+    "answer": "The need to evaluate both benefits and harms of screening programs",
+    "explanation": "Ana düşünce taramanın yarar ve zararlarının birlikte değerlendirilmesidir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-1",
+    "blank": 2,
+    "word": "Screening programs are intended to identify individuals who may have a disease before symptoms develop. However, detecting a condition earlier does not automatically mean that screening improves health outcomes. Some detected abnormalities would never have caused symptoms during a person's lifetime, a phenomenon known as overdiagnosis. Moreover, a positive screening result may lead to additional investigations, which can involve financial costs, anxiety or procedural risks. Evaluating a screening program therefore requires more than measuring how many cases it detects. Researchers must also examine whether it reduces meaningful outcomes such as disease-related mortality and whether its benefits outweigh its harms.\n\nOverdiagnosis refers to the detection of _____.",
+    "options": [
+      "conditions that would not have caused symptoms during a person's lifetime",
+      "diseases that are missed by a screening test",
+      "symptoms that arise after a diagnostic procedure",
+      "abnormalities caused by financial stress",
+      "conditions that inevitably lead to premature death"
+    ],
+    "answer": "conditions that would not have caused symptoms during a person's lifetime",
+    "explanation": "Overdiagnosis tanımı metinde verilir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-1",
+    "blank": 3,
+    "word": "Screening programs are intended to identify individuals who may have a disease before symptoms develop. However, detecting a condition earlier does not automatically mean that screening improves health outcomes. Some detected abnormalities would never have caused symptoms during a person's lifetime, a phenomenon known as overdiagnosis. Moreover, a positive screening result may lead to additional investigations, which can involve financial costs, anxiety or procedural risks. Evaluating a screening program therefore requires more than measuring how many cases it detects. Researchers must also examine whether it reduces meaningful outcomes such as disease-related mortality and whether its benefits outweigh its harms.\n\nWhich outcome would provide stronger evidence of screening benefit than case detection alone?",
+    "options": [
+      "A reduction in disease-related mortality",
+      "An increase in the number of follow-up investigations",
+      "A rise in the proportion of positive results",
+      "An increase in the number of abnormalities identified",
+      "A longer interval between detection and symptom onset"
+    ],
+    "answer": "A reduction in disease-related mortality",
+    "explanation": "Metin mortalite azalmasını anlamlı sonuç örneği olarak verir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-2",
+    "blank": 1,
+    "word": "Digital public services can reduce administrative costs and allow citizens to complete routine procedures without travelling to government offices. Nevertheless, the advantages of digitization are not distributed equally. People with limited internet access, insufficient digital skills or disabilities may encounter barriers that others rarely notice. Simply making a service available online does not ensure that everyone can use it effectively. Some governments have responded by retaining face-to-face assistance and designing interfaces that meet accessibility standards. Such measures may increase initial expenditure, but they can also prevent the exclusion of citizens who would otherwise struggle to exercise their rights.\n\nWhat is the main argument of the passage?",
+    "options": [
+      "Digital public services should be designed with unequal access in mind.",
+      "Online services should replace all face-to-face assistance.",
+      "Digital skills are unrelated to access to public services.",
+      "Administrative costs necessarily increase with digitization.",
+      "Accessibility standards are useful only for private businesses."
+    ],
+    "answer": "Digital public services should be designed with unequal access in mind.",
+    "explanation": "Metin dijitalleşmede erişim eşitsizliğine dikkat çeker."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-2",
+    "blank": 2,
+    "word": "Digital public services can reduce administrative costs and allow citizens to complete routine procedures without travelling to government offices. Nevertheless, the advantages of digitization are not distributed equally. People with limited internet access, insufficient digital skills or disabilities may encounter barriers that others rarely notice. Simply making a service available online does not ensure that everyone can use it effectively. Some governments have responded by retaining face-to-face assistance and designing interfaces that meet accessibility standards. Such measures may increase initial expenditure, but they can also prevent the exclusion of citizens who would otherwise struggle to exercise their rights.\n\nThe author mentions face-to-face assistance as _____.",
+    "options": [
+      "a way to reduce exclusion during digitization",
+      "a cause of insufficient digital skills",
+      "an alternative that always reduces initial expenditure",
+      "a barrier to accessible interface design",
+      "a service intended exclusively for people with disabilities"
+    ],
+    "answer": "a way to reduce exclusion during digitization",
+    "explanation": "Yüz yüze destek dışlanmayı azaltan önlem örneğidir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-2",
+    "blank": 3,
+    "word": "Digital public services can reduce administrative costs and allow citizens to complete routine procedures without travelling to government offices. Nevertheless, the advantages of digitization are not distributed equally. People with limited internet access, insufficient digital skills or disabilities may encounter barriers that others rarely notice. Simply making a service available online does not ensure that everyone can use it effectively. Some governments have responded by retaining face-to-face assistance and designing interfaces that meet accessibility standards. Such measures may increase initial expenditure, but they can also prevent the exclusion of citizens who would otherwise struggle to exercise their rights.\n\nThe passage suggests that accessibility measures _____.",
+    "options": [
+      "may be worthwhile despite additional initial costs",
+      "guarantee equal digital skills among citizens",
+      "make internet access unnecessary for all online procedures",
+      "should be postponed until administrative costs fall",
+      "are incompatible with efficient public services"
+    ],
+    "answer": "may be worthwhile despite additional initial costs",
+    "explanation": "Son cümle başlangıç maliyetine rağmen yararı belirtir."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-3",
+    "blank": 1,
+    "word": "The preservation of historical buildings is sometimes regarded as an obstacle to urban development. However, the adaptive reuse of existing structures can offer advantages that extend beyond cultural heritage. Reusing a building may reduce the demand for new construction materials and avoid some of the environmental costs associated with demolition. At the same time, older buildings may require substantial modifications to meet contemporary safety and energy standards. The environmental value of reuse is therefore not automatic; it depends on the condition of the structure, the scale of renovation and the alternatives available. A careful comparison of these factors is more informative than assuming that either preservation or replacement is always preferable.\n\nWhich statement best summarizes the passage?",
+    "options": [
+      "The merits of reusing historical buildings depend on a comparison of practical and environmental factors.",
+      "Historical buildings should be preserved regardless of renovation requirements.",
+      "Replacing existing buildings is invariably the most sustainable option.",
+      "Cultural heritage is the only relevant consideration in urban development.",
+      "Safety standards make adaptive reuse impossible in most cities."
+    ],
+    "answer": "The merits of reusing historical buildings depend on a comparison of practical and environmental factors.",
+    "explanation": "Ana fikir koşullara göre karşılaştırma yapılmasıdır."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-3",
+    "blank": 2,
+    "word": "The preservation of historical buildings is sometimes regarded as an obstacle to urban development. However, the adaptive reuse of existing structures can offer advantages that extend beyond cultural heritage. Reusing a building may reduce the demand for new construction materials and avoid some of the environmental costs associated with demolition. At the same time, older buildings may require substantial modifications to meet contemporary safety and energy standards. The environmental value of reuse is therefore not automatic; it depends on the condition of the structure, the scale of renovation and the alternatives available. A careful comparison of these factors is more informative than assuming that either preservation or replacement is always preferable.\n\nAccording to the passage, adaptive reuse may reduce _____.",
+    "options": [
+      "the need for new construction materials",
+      "the importance of contemporary safety standards",
+      "the cultural value of existing structures",
+      "the need to assess renovation requirements",
+      "the availability of alternative development plans"
+    ],
+    "answer": "the need for new construction materials",
+    "explanation": "Metin yeni yapı malzemesi talebinin azalabileceğini belirtir."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-3",
+    "blank": 3,
+    "word": "The preservation of historical buildings is sometimes regarded as an obstacle to urban development. However, the adaptive reuse of existing structures can offer advantages that extend beyond cultural heritage. Reusing a building may reduce the demand for new construction materials and avoid some of the environmental costs associated with demolition. At the same time, older buildings may require substantial modifications to meet contemporary safety and energy standards. The environmental value of reuse is therefore not automatic; it depends on the condition of the structure, the scale of renovation and the alternatives available. A careful comparison of these factors is more informative than assuming that either preservation or replacement is always preferable.\n\nThe author's attitude towards adaptive reuse is best described as _____.",
+    "options": [
+      "cautiously supportive",
+      "unconditionally enthusiastic",
+      "strongly dismissive",
+      "entirely indifferent",
+      "openly hostile"
+    ],
+    "answer": "cautiously supportive",
+    "explanation": "Yararları kabul eder ancak koşullara bağlı olduğunu vurgular."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-3",
+    "blank": 4,
+    "word": "The preservation of historical buildings is sometimes regarded as an obstacle to urban development. However, the adaptive reuse of existing structures can offer advantages that extend beyond cultural heritage. Reusing a building may reduce the demand for new construction materials and avoid some of the environmental costs associated with demolition. At the same time, older buildings may require substantial modifications to meet contemporary safety and energy standards. The environmental value of reuse is therefore not automatic; it depends on the condition of the structure, the scale of renovation and the alternatives available. A careful comparison of these factors is more informative than assuming that either preservation or replacement is always preferable.\n\nThe word 'substantial' in the passage is closest in meaning to _____.",
+    "options": [
+      "considerable",
+      "temporary",
+      "optional",
+      "minor",
+      "unpredictable"
+    ],
+    "answer": "considerable",
+    "explanation": "Substantial önemli ölçüde, considerable ile yakın anlamlıdır."
   }
 ]
