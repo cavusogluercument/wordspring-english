@@ -353,3 +353,5 @@ Aşama 97: 16 özgün ileri seviye soru (C1 hedefli, uzman seviye doğrulaması 
 Aşama 98: 40 kelime ailesi kaydı eklendi/güncellendi; türevler, örnek cümleler, Türkçe çeviriler ve kalıplar mevcut. Her türev için ayrı sözcük türü etiketi henüz eklenmedi. CI ve dilsel inceleme bekleniyor.
 
 Aşama 99: 40 yeni hafıza hikâyesi, emoji çağrışımı, örnek cümle ve çeviri eklendi. Görseller emoji tabanlıdır; bağımsız çizim dosyaları eklenmedi. CI ve cihaz doğrulaması bekleniyor.
+
+Aşama 100: GitHub Actions 51810732162 denetiminde altı v2 test adımı başarılı; entegrasyon 99/100 benzersiz gramer sorusu nedeniyle durdu. Tekrarlanan soru metni düzeltildi (cd53ddb). Yeni CI ve APK sonucu bekleniyor; fiziksel cihaz ses/mikrofon testi yapılmadı.
