@@ -423,3 +423,5 @@ Aşama 106.5: Sınav türü filtresi, son 10 aynı etiketli denemenin kategori g
 Aşama 106.6: 106.1–106.5 learning engine (51823252063) ve smoke (51823252007) başarılı. Adaptif seçim → yanlış kayıt → günlük plan → doğru tekrar → sonraki gün hazır olma zinciri ve arayüz çağrıları için yeni entegrasyon testi eklendi (057af24). Yeni testin CI sonucu, APK ve gerçek tarayıcı/cihaz doğrulaması bekliyor. Aşama 107 görsel hafıza materyalleri sonraki geliştirme adımıdır.
 
 Aşama 107.1: convene, defer, confine, dysuria, correlation için beş yeni sembol destekli hafıza hikâyesi eklendi. Mevcut üç kayıt tekrar eklenmedi. Kaynak eee3aff, test 82a3d7f. Bunlar emoji/sembol ve metin kayıtlarıdır, özel çizim değildir. CI ve katalog üzerinden erişim doğrulaması bekliyor.
+
+Aşama 107.2: Beş kelime için özgün basit SVG çağrışım çizimleri Kelime Akademisi kartlarına eklendi. Çizimler ağ isteği gerektirmez; alternatif metin ve diğer kartlar için emoji yedeği bulunur. Kaynak 287693d, test 900558b. Tarayıcıda görünüm, CSP uyumluluğu, katalog erişimi ve CI henüz doğrulanmadı.
