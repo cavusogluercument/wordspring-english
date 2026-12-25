@@ -9,6 +9,10 @@ on:
       - 'scripts/android-branding.cjs'
       - 'scripts/android-audio.cjs'
       - 'audio-compat-v2.js'
+      - 'index.html'
+      - 'audio-settings-v2.js'
+      - 'mobile-v2.js'
+      - 'sw.js'
       - '.github/workflows/android-v2.yml'
 jobs:
   android:
