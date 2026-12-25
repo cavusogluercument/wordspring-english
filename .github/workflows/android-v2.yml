@@ -34,6 +34,9 @@ jobs:
         run: |
           yes | sdkmanager --licenses >/dev/null
           sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+      - name: Initialize npm package if absent
+        run: |
+          if [ ! -f package.json ]; then npm init -y; fi
       - run: npm install --no-save @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
       - run: node scripts/prepare-android-web.cjs
       - run: npx cap add android
