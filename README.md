@@ -345,3 +345,5 @@ Aşama 93: 320 aday terim eklendi. Benzersiz akademik havuz 1018; alan dağılı
 Aşama 94: dört alanda 48 yeni akademik bağlam kaydı, örnek cümle, Türkçe çeviri ve kalıp eklendi; uygun olanlarda yakın anlam verildi. Bağlam bankası hedefi 162 kayıt; uzman incelemesi ve CI bekleniyor.
 
 Aşama 95: 32 bağlam kaydı ve 28 karşıt/kontrast ilişkisi adayı eklendi; teknik terimlerde yanıltıcı eş anlamlardan kaçınıldı. Mevcut bağlam testleri bu kayıtları kullanır. Bazı kayıtlar önceki kelimeleri günceller; CI ve dilsel inceleme bekleniyor.
+
+Aşama 96: 44 çok sözcüklü akademik ifade, örnek cümle ve Türkçe çeviri bağlam bankasına eklendi. Bazı ifadelerin çekimli biçimleri mevcut tam eşleşmeli cloze üreticisinde otomatik soru oluşturmayabilir; ayrı UI ve CI doğrulaması bekleniyor.
