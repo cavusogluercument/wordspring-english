@@ -13,6 +13,9 @@ on:
       - 'audio-settings-v2.js'
       - 'mobile-v2.js'
       - 'sw.js'
+      - 'data/**'
+      - 'learning-*.js'
+      - 'tests/integration-v2.cjs'
       - '.github/workflows/android-v2.yml'
 jobs:
   android:
