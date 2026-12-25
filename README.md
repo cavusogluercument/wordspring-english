@@ -1,8 +1,90 @@
 # WordSpring English
 
-Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırlık uygulaması.
+![WordSpring logo](wordspring-icon.svg)
 
-**Sürüm: v0.97 — Verified 4K Vocabulary Expansion**
+Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / YÖKDİL hazırlık uygulaması.
+
+**WordSpring 2.0 — geliştirme sürümü** | Önceki temel sürüm: v0.97
+
+[![Learning engine](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml)
+[![Android APK](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml)
+
+## WordSpring 2.0 yenilikleri
+
+| Modül | Kapsam |
+| --- | --- |
+| Akıllı takvim | Sınav geri sayımı, günlük süre dağılımı, hedef puan ve kayıtlı tekrar takvimi |
+| Kişisel koleksiyonlar | Özel listeler, favori aktarımı, CSV dışa aktarma, JSON yedekleme, kişisel testler ve aralıklı tekrar |
+| Akıllı Sözlük | İngilizce/Türkçe arama, kategori ve mevcut CEFR filtreleri, yerel favoriler, telaffuz |
+| Kelime Akademisi | Birleştirilmiş katalog, 10 kelimelik seviyeler, üç ayrı günde doğru cevapla öğrenme |
+| Kelime Testleri | Çoktan seçmeli test, eşleştirme, yanlışlar defteri |
+| Akademik paketler | YDS, Fen, Sağlık ve Sosyal alanlarında 30'ar kayıt; toplam 120 kayıt |
+| Bağlam testleri | Cümle tamamlama, yakın/zıt anlam ve kelime öbeği; 10 soruya kadar, açıklamalı geri bildirim |
+| Akademik bağlam | 18 çift dilli örnek, kelime öbekleri ve uygun yakın anlamlar |
+| Hafıza hikâyeleri | 12 özgün hikâye, örnekler ve kelime ilişkileri |
+| Performans | 7/30 günlük geçmiş, XP, seri, başarı oranı ve tekrar önerileri |
+| Mobil | Alt hızlı navigasyon, dokunma hedefleri ve güvenli ekran alanı |
+| PWA | Manifest, service worker, temel kaynak önbelleği |
+| Android | Capacitor 7, Java 21, API 35, otomatik debug APK üretimi |
+
+120 akademik kayıt genel katalogla örtüşebilir; 6.000 benzersiz kelime ve 600 seviye geliştirme hedefidir, tamamlanmış kapsam değildir.
+
+## Android APK
+
+[Başarılı markalı debug APK derlemesi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51716016787) sayfasındaki Artifacts bölümünden arşivi indirin, ZIP'i açın ve app-debug.apk dosyasını test cihazına yükleyin. GitHub oturumu gerekebilir. Bu derleme son akademik ve mobil değişikliklerden önce oluşturulmuştur; gerçek cihaz testi ve imzalı Google Play AAB henüz tamamlanmamıştır.
+
+Yerel Android derlemesi (Node 22, Java 21, Android SDK 35 gerekir):
+
+```bash
+git clone -b feature/wordspring-v2 https://github.com/cavusogluercument/wordspring-english.git
+cd wordspring-english
+# package.json yoksa: npm init -y
+npm install --no-save @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+node scripts/prepare-android-web.cjs
+npx cap add android
+npx cap sync android
+node scripts/android-branding.cjs
+cd android
+./gradlew assembleDebug
+```
+
+Windows'ta son komut gradlew.bat assembleDebug olarak çalıştırılabilir.
+
+## Mimari
+
+```mermaid
+flowchart TD
+ A[Web / Android UI] --> B[Learning engine]
+ A --> C[Quiz engine]
+ B --> D[Shared vocabulary catalog]
+ C --> D
+ B --> E[Local storage]
+ C --> E
+ E --> F[Performance dashboard]
+ A --> G[Service worker / offline cache]
+```
+
+## Yol haritası
+
+- [x] Öğrenme ve test motoru
+- [x] PWA ve Android debug APK altyapısı
+- [x] Mobil navigasyon ve marka kaynakları
+- [ ] 6.000 benzersiz kelime hedefi ve içerik incelemesi
+- [ ] Son sürümün cihaz ve çevrimdışı testleri
+- [ ] Güncel gerçek ekran görüntüleri
+- [ ] İmzalı AAB ve kararlı v2.0.0 sürümü
+
+## V2 testleri
+
+```bash
+node tests/learning-engine-v2.cjs
+node tests/learning-quiz-v2.cjs
+node tests/smoke.cjs
+```
+
+Önceki CI çalıştırmalarında öğrenme motoru, smoke testleri ve Android debug derlemesi başarılıdır. Güncel commit sonuçları Actions üzerinden kontrol edilmelidir. V2 ilerleme kayıtları ayrı localStorage anahtarlarında tutulur; eski yedekleme modülü bunların tamamını kapsamayabilir. PWA ilk çevrimiçi yükleme ve HTTPS gerektirir; seslendirme cihaz desteğine bağlıdır.
+
+## Önceki sürümden korunan modüller
 
 ## İçerik ve özellikler
 
@@ -33,7 +115,7 @@ Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırl
 ## Kurulum
 
 ```bash
-git clone https://github.com/cavusogluercument/wordspring-english.git
+git clone -b feature/wordspring-v2 https://github.com/cavusogluercument/wordspring-english.git
 cd wordspring-english
 python -m http.server 8000
 ```
@@ -130,3 +212,168 @@ The [Visual module audit workflow](https://github.com/cavusogluercument/wordspri
 - Telefonda alt gezinme çubuğu ve her ekranda tek soru gösteren deneme görünümü.
 - YDS modu: `data/yds-set1.js` içinde YDS dağılımında 80 özgün soru (aynı uyarılar geçerli).
 - Pomodoro: 25/5/15 dakika (ayarlanabilir), sayfa yenilense de süren zamanlayıcı.
+
+### Adaptif çalışma planı
+Son 7 günlük başarı ve en az 20 işlem üzerinden kural tabanlı süre önerisi; yanlış kelimeler öncelik listesinde gösterilir. Sınav puanı tahmini değildir.
+
+### Deneme sınavları 2.0
+80 soru ve 180 dakika destekleyen motor; mevcut akademik paketlerden 20 soruya kadar kelime mini denemeleri, süre, sonuç ve yerel geçmiş kaydı. Tam kapsamlı sınav bankası henüz hazır değildir.
+
+Karma akademik mini deneme: 10 özgün soru, 6 kategori, açıklamalı cevaplar ve kategori sonuçları. Resmi sınav soruları değildir.
+
+Sınav merkezi: yerel deneme geçmişi, puan çubukları, kategori sonuçları, soru işaretleme, tek aktif denemeyi sürdürme ve yanlış/boş soruları yeniden çözme. Sınav süresi çıkışta durmaz.
+
+### Akademik kelime genişletmesi
+YDS, Fen, Sağlık ve Sosyal paketlerine toplam 100 aday terim eklendi; paket içi tekrarlar otomatik elenir. 6.000 kelime hedefi devam etmektedir.
+
+### Derinlemesine kelime öğrenme
+12 akademik kelime ailesi, örnek cümle, Türkçe çeviri, collocation ve uygun olduğunda yakın anlam ve ek açıklaması sözlükte gösterilir.
+
+### Akademik Okuma 2.0
+Fen, Sağlık ve Sosyal alanlarında 3 özgün B1–B2 metin, 6 açıklamalı soru, metin sözlüğü, tahmini okuma hızı ve yerel sonuç kaydı.
+
+### Grammar Academy 2.0
+9 gramer konusu, Türkçe kural özeti, özgün açıklamalı soru, konu bazlı yerel başarı ve öncelikli tekrar önerisi.
+
+### Entegrasyon denetimi
+Çevrimdışı önbellek 41 yerel script ve 3 temel dosyayı kapsar. Entegrasyon testi script varlığı, JavaScript sözdizimi ve okuma/gramer soru bütünlüğünü denetler. Gerçek cihazda çevrimdışı çalışma henüz doğrulanmadı.
+
+### Güncel Android beta adayı
+[APK ZIP](https://github.com/cavusogluercument/wordspring-english/actions/runs/51769952575/artifacts/17842750724) · [Sürüm notları](RELEASE_NOTES_V2.md). Kaynak: 3eff8f8; Android debug, smoke ve öğrenme motoru testleri başarılı. Fiziksel cihaz testi bekliyor.
+
+### Android ses düzeltmesi
+Android yerel TextToSpeech köprüsü, Web Speech API kullanan modüllere uyumluluk katmanı sağlar. İngilizce ses paketi gereklidir. Fiziksel cihazda ses ve mikrofon testi henüz yapılmadı.
+
+### Android konuşma tanıma
+Yerel Android konuşma tanıma ekranı konuşma koçuna bağlandı. cc3dfff kaynaklı Android, smoke ve öğrenme motoru derlemeleri başarılı. Fiziksel cihaz testi bekliyor. Görsel denetimde modül başına 5 saniye etkileşim zaman aşımı uygulanır.
+
+### Ses ayarları
+4000 kelime ortak telaffuz fonksiyonu için en-US/en-GB ve dört hız seçeneği, ses deneme ekranı. İngiliz aksanı cihazdaki ses paketine bağlıdır. Önceki mobil görsel denetim 51792816101 başarılı.
+
+4000 kelime ünitelerinde ardışık dinleme, 1–3 tekrar, 1,5/3/5 saniye ara ve durdurma eklendi. Zamanlayıcı tabanlı oynatma; gerçek ses bitişi cihazda doğrulanmalıdır.
+
+### Akıllı ünite dinleme
+Gerçek ses bitişi bildirimi, duraklatma (kelime başından devam), önceki/sonraki, döngü, ilerleme, rastgele sıra, öğrenilmemiş kelime filtresi ve örnek cümle seslendirme. Fiziksel cihaz doğrulaması bekleniyor.
+
+Kişisel koleksiyonlarda sesli çalışma: kayıtlı aksan/hız, otomatik ilerleme, duraklatma, sonraki kelime ve başa dönme. Modülden çıkışta ses iptal edilir.
+
+Kişisel koleksiyonlarda isteğe bağlı İngilizce kelime + Türkçe anlam seslendirmesi. Türkçe ses paketi yoksa İngilizce çalışma devam eder.
+
+### Dinleme ve Dikte 2.0
+10 kelimelik sesli yazım testi, hız seçimi, kayıtlı aksan, yanlış kelimelerin tekrar edilmesi ve performans kaydı.
+
+Aşama 56: YDS, Fen, Sağlık ve Sosyal paketlerine 15'er aday terim eklendi; paket içi tekrarlar otomatik elenir.
+
+Aşama 57: karma deneme bankası 26 özgün, beş seçenekli ve açıklamalı soruya genişletildi; kelime bilgisi ve anlam bütünlüğü kategorileri eklendi. Tam 80 soruluk deneme henüz hazır değil.
+
+## Görsel denetim ve kurulum
+- [Gerçek tarayıcı ekran görüntüleri (ZIP)](https://github.com/cavusogluercument/wordspring-english/actions/runs/51796046660/artifacts/17852608346) — 27,6 MB, başarılı görsel denetim.
+- [Android derlemeleri](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml): başarılı çalıştırmayı seç, artifact ZIP dosyasını indir, APK'yı çıkar ve Android cihazında kur. Debug sürümdür; fiziksel cihaz doğrulaması bekleniyor.
+- 025d37f: smoke, öğrenme motoru ve görsel denetim başarılı. Android Java hatası sonraki commit ile düzeltildi; yeni derleme sonucu bekleniyor.
+
+## Aşama 60 — Beta sürüm adayı
+[Sürüm notları ve kabul kontrol listesi](RELEASE_NOTES_V2.md). Son Android derleme: [51796217005](https://github.com/cavusogluercument/wordspring-english/actions/runs/51796217005). Kararlı yayın, fiziksel cihaz testi ve içerik hedefleri henüz tamamlanmadı.
+
+Verified Android debug APK (37182b8): https://github.com/cavusogluercument/wordspring-english/actions/runs/51796217005/artifacts/17851554606
+Gradle build and artifact upload passed; physical device validation remains pending.
+
+Aşama 62: dört akademik pakete 60 aday terim daha eklendi. Paket içi tekrarlar elenir; 6000 benzersiz akademik kelime hedefi henüz tamamlanmadı.
+
+Aşama 63: akademik bağlam veri tabanı 18'den 42 kayda genişletildi; 24 örnek cümle, Türkçe çeviri ve kalıp, uygun eş ve zıt anlamlar eklendi.
+
+Aşama 64: Akademik Okuma 2.0, 9 özgün metin ve 24 açıklamalı soruya genişletildi (Fen, Sağlık, Sosyal).
+
+Aşama 65: Grammar Academy 2.0 dokuz konuda 27 açıklamalı alıştırmaya genişletildi (18 yeni soru).
+
+Aşama 66: karma deneme bankası 46 özgün açıklamalı soruya genişletildi; paragraf tamamlama kategorisi eklendi. 80 soruluk hedef ve ayrı sınav dağılımları henüz tamamlanmadı.
+
+Aşama 67: karma deneme bankası 80 özgün soruya ulaştı. Yakın anlam ve diyalog tamamlama eklendi. Bu banka resmi sınav dağılımına göre doğrulanmış bir YDS/YÖKDİL denemesi değildir.
+
+Aşama 68: kelime aileleri 12'den 36'ya genişletildi; 24 yeni aile, örnek cümle, çeviri, kalıp ve ek açıklamaları eklendi.
+
+Aşama 69: hafıza hikâyeleri 12'den 36'ya genişletildi; 24 yeni çağrışım, örnek cümle, çeviri, kalıp ve emoji eklendi. Görsel dosyalar eklenmedi.
+
+Aşama 70: 60 aday terim eklendi. Kaynak dizilerinin tekilleştirilmiş sayımı: YDS 88, Fen 81, Sağlık 82, Sosyal 75; paketler genelinde 326 benzersiz kelime/kalıp. Bu sayım genel 4000 kelime modülünü kapsamaz.
+
+Aşama 71: YDS ve üç YÖKDİL alanı için 40 soruluk hedefli pratik modu eklendi (20 alan kelimesi + 20 karma soru, 90 dakika). Resmi sınav dağılımı değildir; kelime soruları mevcut dört seçenekli motoru kullanır.
+
+Aşama 72: önceki smoke, öğrenme motoru ve görsel denetim başarılı. Okuma, gramer, bağlam, hafıza ve kelime ailesi veri bütünlüğü kontrolleri genişletildi; çevrimdışı önbellek sürümü yenilendi. Yeni kontrollerin CI sonucu bekleniyor.
+
+
+### 25 Aralık 2026 – Güncel Android beta
+- [APK arşivi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51803157247/artifacts/17855886131) — 4.085.526 bayt, derleme 51803157247 başarılı.
+- Kaynak commit: a1736ab; 80 karma soru, 27 gramer sorusu, 9 okuma metni, 36 kelime ailesi, 36 hafıza hikâyesi ve 326 benzersiz akademik kelime/kalıp.
+- Arşiv son erişim tarihi: 25 Mart 2027 (GitHub saklama süresine bağlı).
+- Fiziksel cihaz ses, mikrofon ve çevrimdışı testleri ile üretim imzası bekliyor.
+
+Aşama 75: 80 aday terim eklendi; kaynak dizilerinin tekilleştirilmiş sayımı 326 → 386. Paketler: {"yds":101,"fen":97,"saglik":98,"sosyal":91}. Önceki APK bu değişikliği içermez.
+
+Aşama 76: 160 aday terim eklendi; tekilleştirilmiş kaynak sayımı 386 → 524. Paketler: {"yds":141,"fen":127,"saglik":133,"sosyal":125}. Yeni APK ve içerik doğrulama testleri bekleniyor.
+
+Aşama 77: 36 akademik bağlam eklendi; toplam 78 bağlam. Yeni kayıtlarda 29 yakın anlam ve 24 karşıtlık ilişkisi, 36 kalıp, örnek cümle ve çeviri bulunuyor. Teknik karşıtlıklar her bağlamda sözlük antonimi değildir.
+
+Aşama 78: 36 yeni akademik kelime kalıbı, örnek cümle ve Türkçe çeviri eklendi. Toplam bağlam kaydı 114. Mevcut bağlam testi ve sözlük altyapısı kullanılır.
+
+Aşama 79: 73 yeni beş seçenekli gramer sorusu eklendi; toplam 100 (önceki 27 soru dört seçenekli). Dokuz konu başlığı tekilleştirildi, konu içi karışık sırada soru çözümü ve sonraki soru düğmesi eklendi. CI ve dilsel kalite denetimi bekleniyor.
+
+Aşama 80: 9 özgün B2 akademik metin, 27 beş seçenekli soru, Türkçe açıklamalar ve 45 sözlük kaydı eklendi. Toplam 18 metin (alan başına 6), 51 soru. Yeni metinler mevcut okuma modülünü kullanır; CI ve APK doğrulaması bekleniyor.
+
+Aşama 81: çevrimdışı önbellek v12, akademik içerik ve öğrenme modülü değişikliklerinde Android CI tetikleyicileri, 524 benzersiz akademik kelime, 114 bağlam, 100 gramer sorusu, 18 metin ve 51 okuma sorusu için minimum entegrasyon kontrolleri eklendi. Yeni derleme sonucu bekleniyor.
+
+Aşama 83: `data/exam-practice-osym-v2.json` dosyasında 12 özgün, beş seçenekli B2 pilot soru (YDS, Fen, Sağlık, Sosyal) hazırlandı. Henüz uygulama arayüzüne bağlanmadı; mevcut 80 soruluk deneme bankası değişmedi. Referans: https://www.osym.gov.tr/2025yds1-temel-soru-kitapciklarinin-yayimlanmasi-10 ve https://osym.gov.tr/2025yokdil1-temel-soru-kitapciklarinin-yayimlanmasi-10 . ÖSYM soruları kopyalanmadı.
+
+Aşama 84: ÖSYM tarzı 12 özgün pilot soru Deneme Sınavları 2.0 ekranına bağlandı. Alan ve soru türü filtreleri, karışık seçenekler, mevcut süre/sonuç/yanlış tekrar altyapısı, çevrimdışı önbellek v13 ve entegrasyon kontrolleri eklendi. Tam ÖSYM denemesi değildir; CI ve cihaz doğrulaması bekleniyor.
+
+Aşama 85: 12 özgün soru eklendi (çeviri, paragraf tamamlama, anlam bütünlüğü, YDS yakın anlam ve diyalog). Pilot toplam 24 soru; alan ve kategori filtreleri mevcut altyapıdan beslenir. Cloze test ve kalite denetimi sonraki aşamada.
+
+Aşama 86: dört sınav alanına birer özgün beş boşluklu cloze metni (20 soru) eklendi. Pilot banka 44 soru, alan başına 11. Cloze soruları aynı metin altında ardışık tutulur; seçenekler karıştırılır. CI ve cihaz doğrulaması bekleniyor.
+
+Aşama 87: dört özgün akademik okuma metni ve 13 soru eklendi (YDS 4, her YÖKDİL alanı 3). Pilot toplam 57 soru. Ana fikir, ayrıntı, çıkarım, yazar tutumu ve bağlamda kelime anlamı ölçülür. Mevcut grup sıralama altyapısı kullanılır; CI ve cihaz doğrulaması bekleniyor.
+
+Aşama 88: seçili soru kökleri ve anlam bütünlüğü çeldiricileri gözden geçirildi. 57 pilot soru için benzersiz kök, beş farklı seçenek, geçerli cevap, alan/seviye ve metin grubu bütünlüğü kontrolleri genişletildi. Psikometrik zorluk ve tek doğru cevap garantisi otomatik kontrollerle sağlanamaz; uzman incelemesi ve CI sonucu bekleniyor.
+
+Aşama 89: 43 özgün kelime, gramer ve cümle tamamlama sorusu eklendi. Pilot banka 100 soruya ulaştı (YDS, Fen, Sağlık, Sosyal 25'er). Veri yapısı ve benzersiz soru kökleri yazım sırasında kontrol edildi; resmi sınav dağılımı veya psikometrik eşdeğerlik iddiası yoktur.
+
+Aşama 90: alan denemesi oluşturucu eklendi. Soru türlerine göre sıralama, metin gruplarını koruma, başlamadan önce dağılım/süre gösterimi ve yetersiz içerik uyarısı. Şu an alan başına 25 soru, 57 dakika; resmi 80 soru dağılımı henüz doğrulanmadı. Çevrimdışı v14, entegrasyon testleri eklendi; CI sonucu bekleniyor.
+
+Aşama 91: hedef puan (55–100), kategori doğruluğu, yanlış/boş sayısı, gereken ek doğru, 80 soru hedefi ve 30–120 dakikalık ağırlıklı çalışma önerisi sınav sonuçlarına eklendi. Hedef cihazda saklanır; kısa test puanı gerçek sınav tahmini değildir. Kural tabanlı analiz, çevrimdışı v15 ve testler eklendi; CI bekleniyor.
+
+Aşama 92: 240 aday akademik terim eklendi; tekrarlar ayıklandı. Benzersiz akademik havuz 731 kelime ({"yds":193,"fen":185,"saglik":179,"sosyal":178}). 1000 kelime hedefi devam ediyor; CI ve dilsel uzman incelemesi bekleniyor.
+
+Aşama 93: 320 aday terim eklendi. Benzersiz akademik havuz 1018; alan dağılımı {"yds":271,"fen":262,"saglik":248,"sosyal":242}. Sayımlar kaynak kayıtlarından tekrarlar ayıklanarak hesaplandı; dilsel uzman denetimi ve CI bekleniyor.
+
+Aşama 94: dört alanda 48 yeni akademik bağlam kaydı, örnek cümle, Türkçe çeviri ve kalıp eklendi; uygun olanlarda yakın anlam verildi. Bağlam bankası hedefi 162 kayıt; uzman incelemesi ve CI bekleniyor.
+
+Aşama 95: 32 bağlam kaydı ve 28 karşıt/kontrast ilişkisi adayı eklendi; teknik terimlerde yanıltıcı eş anlamlardan kaçınıldı. Mevcut bağlam testleri bu kayıtları kullanır. Bazı kayıtlar önceki kelimeleri günceller; CI ve dilsel inceleme bekleniyor.
+
+Aşama 96: 44 çok sözcüklü akademik ifade, örnek cümle ve Türkçe çeviri bağlam bankasına eklendi. Bazı ifadelerin çekimli biçimleri mevcut tam eşleşmeli cloze üreticisinde otomatik soru oluşturmayabilir; ayrı UI ve CI doğrulaması bekleniyor.
+
+Aşama 97: 16 özgün ileri seviye soru (C1 hedefli, uzman seviye doğrulaması yapılmadı) eklendi. Pilot banka 116 soru, her alan 29 soru. Beş seçenek ve Türkçe açıklamalar mevcut; CI bekleniyor.
+
+Aşama 98: 40 kelime ailesi kaydı eklendi/güncellendi; türevler, örnek cümleler, Türkçe çeviriler ve kalıplar mevcut. Her türev için ayrı sözcük türü etiketi henüz eklenmedi. CI ve dilsel inceleme bekleniyor.
+
+Aşama 99: 40 yeni hafıza hikâyesi, emoji çağrışımı, örnek cümle ve çeviri eklendi. Görseller emoji tabanlıdır; bağımsız çizim dosyaları eklenmedi. CI ve cihaz doğrulaması bekleniyor.
+
+Aşama 100: GitHub Actions 51810732162 denetiminde altı v2 test adımı başarılı; entegrasyon 99/100 benzersiz gramer sorusu nedeniyle durdu. Tekrarlanan soru metni düzeltildi (cd53ddb). Yeni CI ve APK sonucu bekleniyor; fiziksel cihaz ses/mikrofon testi yapılmadı.
+
+Aşama 100 doğrulama: [V2 testleri](https://github.com/cavusogluercument/wordspring-english/actions/runs/51810890512), [smoke](https://github.com/cavusogluercument/wordspring-english/actions/runs/51810890508) ve [Android debug APK](https://github.com/cavusogluercument/wordspring-english/actions/runs/51810890543/artifacts/17857039923) başarılı. Ses testi mock köprü ile yapılmıştır; fiziksel cihaz, gerçek mikrofon ve çevrimdışı kullanım doğrulaması bekleniyor. Üretim imzası yoktur.
+
+Aşama 101: YDS alanına 12 özgün soru eklendi. YDS havuzu 41/80, pilot banka 128 soru. Tam 80 soruluk deneme henüz tamamlanmadı; yeni CI bekleniyor.
+
+Aşama 101 devamı: iki özgün okuma metni (8 soru) ve bir 5 boşluklu cloze metni eklendi. YDS 54/80, pilot banka 141 soru. Yapısal kontrol başarılı; CI ve dilsel inceleme bekleniyor.
+
+Aşama 101.3: YDS havuzu 80 özgün soruya ulaştı (180 dakika); pilot banka 167 soru. Dağılım resmi ÖSYM sınavıyla birebir aynı değildir. Yapısal kontrol başarılı, yeni CI ve uzman incelemesi bekleniyor.
+
+Aşama 102: YÖKDİL Fen havuzuna 12 özgün soru eklendi. Fen 41/80, YDS 80/80, pilot banka 179 soru. Yapısal kontrol başarılı; CI ve uzman incelemesi bekleniyor.
+
+Aşama 102.2: Fen alanına üç okuma metni (9 soru) ve iki cloze metni (10 soru) eklendi. Fen 60/80, pilot banka 198 soru. Yapısal kontrol başarılı; CI ve uzman incelemesi bekleniyor.
+
+Aşama 102.3: Fen havuzu 80 özgün soruya, pilot banka 218 soruya ulaştı. YDS ve Fen tam uzunlukta; dağılımlar resmi ÖSYM ile birebir değildir. Yapısal kontrol başarılı, CI ve uzman incelemesi bekleniyor.
+
+Aşama 103: Sağlık alanına 15 özgün soru eklendi. Sağlık 44/80, pilot banka 233 soru. Yapısal kontrol başarılı; CI ve uzman incelemesi bekleniyor.
+
+Aşama 103.2: Sağlık alanına dört okuma metni (12 soru) ve iki cloze metni (10 soru) eklendi. Sağlık 66/80, pilot banka 255 soru. Yapısal kontrol başarılı; CI ve uzman incelemesi bekleniyor.
+
+Aşama 103.3: Sağlık havuzu 80 özgün soruya, pilot banka 269 soruya ulaştı. YDS, Fen ve Sağlık tam uzunlukta. Dağılımlar resmi ÖSYM ile birebir değildir; yapısal kontrol başarılı, CI ve uzman incelemesi bekleniyor.
+
+Aşama 104: Sosyal alanına 15 özgün soru eklendi (bir okuma metni dahil). Sosyal 44/80, pilot banka 284 soru. Yapısal kontrol başarılı; CI ve uzman incelemesi bekleniyor.

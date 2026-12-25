@@ -1,0 +1,62 @@
+name: WordSpring Android debug APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/wordspring-v2]
+    paths:
+      - 'capacitor.config.json'
+      - 'scripts/prepare-android-web.cjs'
+      - 'scripts/android-branding.cjs'
+      - 'scripts/android-audio.cjs'
+      - 'audio-compat-v2.js'
+      - 'index.html'
+      - 'audio-settings-v2.js'
+      - 'mobile-v2.js'
+      - 'sw.js'
+      - 'data/**'
+      - 'learning-*.js'
+      - 'tests/integration-v2.cjs'
+      - '.github/workflows/android-v2.yml'
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Bootstrap Android command line tools
+        run: |
+          set -e
+          SDK="$HOME/android-sdk"
+          mkdir -p "$SDK/cmdline-tools"
+          curl --fail --location --retry 3 https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip -o "$RUNNER_TEMP/android-tools.zip"
+          unzip -q "$RUNNER_TEMP/android-tools.zip" -d "$SDK/cmdline-tools"
+          mv "$SDK/cmdline-tools/cmdline-tools" "$SDK/cmdline-tools/latest"
+          echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK" >> "$GITHUB_ENV"
+          echo "$SDK/cmdline-tools/latest/bin" >> "$GITHUB_PATH"
+      - name: Install Android SDK
+        run: |
+          yes | sdkmanager --licenses >/dev/null
+          sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+      - name: Initialize npm package if absent
+        run: |
+          if [ ! -f package.json ]; then npm init -y; fi
+      - run: npm install --no-save @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+      - run: node tests/integration-v2.cjs
+      - run: node scripts/prepare-android-web.cjs
+      - run: npx cap add android
+      - run: npx cap sync android
+      - run: node scripts/android-branding.cjs
+      - run: node scripts/android-audio.cjs
+      - run: chmod +x android/gradlew && cd android && ./gradlew assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wordspring-android-debug
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error

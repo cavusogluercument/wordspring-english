@@ -1,0 +1,17 @@
+const assert=require('node:assert/strict');
+const e=require('../learning-engine-v2.js');
+const d=n=>new Date(2026,11,n,12);
+assert.deepEqual(e.levels([['A'],['a'],['B'],['C']],2),[[['A'],['B']],[['C']]]);
+assert.throws(()=>e.levels([],0),RangeError);
+let c=e.answer(null,true,d(25));
+assert.equal(c.mastered,false);
+assert.equal(e.due(c,d(25)),false);
+assert.equal(e.due(c,d(26)),true);
+c=e.answer(c,true,d(25));assert.equal(c.days.length,1);
+c=e.answer(c,true,d(26));assert.equal(c.mastered,false);
+c=e.answer(c,true,d(27));assert.equal(c.mastered,true);
+assert.equal(c.due,'2027-01-03');
+assert.deepEqual(e.progress([c,null]),{total:2,mastered:1,percent:50});
+c=e.answer(c,false,d(28));assert.equal(c.mastered,false);assert.equal(c.days.length,0);
+assert.equal(e.due(c,d(28)),true);
+console.log('Learning engine v2: PASS');
