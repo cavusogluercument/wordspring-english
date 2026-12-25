@@ -1,13 +1,23 @@
-# WordSpring English 2.0 — Beta candidate
+# WordSpring English 2.0 — Beta release candidate
 
-Build source: 3eff8f8. Android debug build, smoke tests and learning engine workflow succeeded.
+## Features
+- Vocabulary academy, spaced repetition, quizzes, dictionary, personal collections, academic context and word families.
+- Reading, grammar, dictation, study planner, performance analytics and timed exams.
+- Android native speech synthesis and recognition, unit playback controls, bilingual personal collection playback.
+- PWA offline cache and Android debug build workflow.
+- 26 original mixed exam questions; four curated academic vocabulary packs.
 
-- Vocabulary, spaced repetition, quizzes, dictionary and collections
-- Academic context, word families, reading and grammar
-- Timed mini exams, history and adaptive study planner
-- Offline precache of 44 local files
+## Verification
+- Smoke and learning-engine tests passed at 9ea06df.
+- Browser visual audit passed at 025d37f: [screenshots](https://github.com/cavusogluercument/wordspring-english/actions/runs/51796046660/artifacts/17852608346).
+- Android Java syntax fix at 37182b8: [build verification](https://github.com/cavusogluercument/wordspring-english/actions/runs/51796217005). Check conclusion before installing.
 
-[Android build](https://github.com/cavusogluercument/wordspring-english/actions/runs/51769952575)
-[APK artifact](https://github.com/cavusogluercument/wordspring-english/actions/runs/51769952575/artifacts/17842750724)
+## Release acceptance checklist
+- [x] Automated smoke and learning engine tests
+- [x] Browser visual audit
+- [ ] Final Android build confirmation
+- [ ] Physical device audio, recognition, Turkish voice and offline checks
+- [ ] Signed production release and store publication
+- [ ] 6000-word target and full 80-question exam bank
 
-Known limitations: debug APK only; physical device and offline runtime not verified; visual audit pending; academic 6000-word and full 80-question exam content incomplete. No production release or main merge yet.
+This is a beta candidate on feature/wordspring-v2, not a stable release. Main remains unchanged. Debug APKs are for testing only.
