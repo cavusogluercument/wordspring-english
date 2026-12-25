@@ -2205,5 +2205,411 @@
     ],
     "answer": "reliable",
     "explanation": "Become sonrası sıfat gerekir."
+  },
+  {
+    "field": "YDS",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The extent _____ the findings can be generalized remains uncertain.",
+    "options": [
+      "to which",
+      "of whom",
+      "by what",
+      "that which",
+      "whose"
+    ],
+    "answer": "to which",
+    "explanation": "The extent to which kalıbı ne ölçüde anlamındadır."
+  },
+  {
+    "field": "YDS",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "No sooner had the report been released _____ several experts questioned its methodology.",
+    "options": [
+      "than",
+      "when",
+      "while",
+      "until",
+      "as"
+    ],
+    "answer": "than",
+    "explanation": "No sooner ... than kalıbı kullanılır."
+  },
+  {
+    "field": "YDS",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Because the study relied exclusively on self-reported data, _____.",
+    "options": [
+      "its findings may have been affected by reporting bias",
+      "the researchers directly observed every participant",
+      "all responses were independently verified",
+      "measurement error was necessarily absent",
+      "the sample was selected from laboratory records alone"
+    ],
+    "answer": "its findings may have been affected by reporting bias",
+    "explanation": "Öz bildirim verileri bildirim yanlılığına açık olabilir."
+  },
+  {
+    "field": "YDS",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Provided that the equipment is regularly maintained, _____.",
+    "options": [
+      "it should remain operational for several years",
+      "maintenance is no longer a relevant consideration",
+      "the equipment must have failed yesterday",
+      "its operating life cannot be extended under any circumstances",
+      "the manufacturer will have discontinued production last year"
+    ],
+    "answer": "it should remain operational for several years",
+    "explanation": "Provided that koşul bildirir."
+  },
+  {
+    "field": "YDS",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Whereas the initial survey focused on individual attitudes, _____.",
+    "options": [
+      "the follow-up study examined institutional practices",
+      "the initial survey measured personal opinions",
+      "individual attitudes were the main focus of the initial survey",
+      "the first survey was concerned with individual beliefs",
+      "personal attitudes were assessed in the original survey"
+    ],
+    "answer": "the follow-up study examined institutional practices",
+    "explanation": "Whereas karşılaştırmalı karşıtlık kurar."
+  },
+  {
+    "field": "YDS",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Even though the proposed solution is technically feasible, _____.",
+    "options": [
+      "its implementation may be prohibitively expensive",
+      "it is technically possible to implement",
+      "its technical feasibility has been established",
+      "the engineers consider it technically viable",
+      "the proposal meets the technical requirements"
+    ],
+    "answer": "its implementation may be prohibitively expensive",
+    "explanation": "Even though teknik yapılabilirlik ile maliyet arasında karşıtlık kurar."
+  },
+  {
+    "field": "YDS",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "As the number of observations increases, _____.",
+    "options": [
+      "the estimate of the mean generally becomes more precise if observations are independent",
+      "every systematic measurement error necessarily disappears",
+      "the population mean changes to match the sample mean",
+      "the variability of individual observations must vanish",
+      "the need to consider sampling methods is eliminated"
+    ],
+    "answer": "the estimate of the mean generally becomes more precise if observations are independent",
+    "explanation": "Bağımsız gözlemlerde örneklem ortalamasının standart hatası azalır."
+  },
+  {
+    "field": "YDS",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "The researchers delayed publication so that _____.",
+    "options": [
+      "independent reviewers could examine the underlying data",
+      "the article had already appeared in print",
+      "the data were collected several years earlier",
+      "the journal had rejected the manuscript before submission",
+      "the reviewers were unaware that the study existed"
+    ],
+    "answer": "independent reviewers could examine the underlying data",
+    "explanation": "So that amaç bildirir."
+  },
+  {
+    "field": "YDS",
+    "category": "Çeviri EN-TR",
+    "level": "B2",
+    "word": "Although the findings are promising, further research is needed to determine whether the effects persist over time.",
+    "options": [
+      "Bulgular umut verici olsa da etkilerin zaman içinde sürüp sürmediğini belirlemek için daha fazla araştırma gereklidir.",
+      "Bulgular umut verici olduğu için etkilerin kalıcı olduğu kanıtlanmıştır.",
+      "Etkiler zamanla ortadan kalktığından araştırma gereksizdir.",
+      "Daha fazla araştırma bulguların umut verici olmasını engeller.",
+      "Bulguların kalıcılığı daha önce kesin olarak belirlenmiştir."
+    ],
+    "answer": "Bulgular umut verici olsa da etkilerin zaman içinde sürüp sürmediğini belirlemek için daha fazla araştırma gereklidir.",
+    "explanation": "Although: olsa da; whether: olup olmadığı; persist: sürmek."
+  },
+  {
+    "field": "YDS",
+    "category": "Çeviri EN-TR",
+    "level": "B2",
+    "word": "The lack of reliable data makes it difficult to distinguish temporary fluctuations from long-term trends.",
+    "options": [
+      "Güvenilir veri eksikliği, geçici dalgalanmaları uzun vadeli eğilimlerden ayırt etmeyi zorlaştırır.",
+      "Güvenilir veriler geçici dalgalanmaları artırır.",
+      "Uzun vadeli eğilimler veri eksikliğini ortadan kaldırır.",
+      "Geçici dalgalanmalar güvenilir veri toplamayı imkânsız kılar.",
+      "Veri eksikliği uzun vadeli eğilimlerin kesin olarak belirlenmesini sağlar."
+    ],
+    "answer": "Güvenilir veri eksikliği, geçici dalgalanmaları uzun vadeli eğilimlerden ayırt etmeyi zorlaştırır.",
+    "explanation": "Distinguish A from B: A'yı B'den ayırt etmek."
+  },
+  {
+    "field": "YDS",
+    "category": "Çeviri TR-EN",
+    "level": "B2",
+    "word": "Bir yöntemin yaygın olarak kullanılması, onun her koşulda güvenilir olduğu anlamına gelmez.",
+    "options": [
+      "The widespread use of a method does not mean that it is reliable under all conditions.",
+      "A method is reliable only if it is never widely used.",
+      "Every widely used method is reliable under all conditions.",
+      "A reliable method must be used under identical conditions.",
+      "The reliability of a method always determines how widely it is used."
+    ],
+    "answer": "The widespread use of a method does not mean that it is reliable under all conditions.",
+    "explanation": "Does not mean that: anlamına gelmez."
+  },
+  {
+    "field": "YDS",
+    "category": "Diyalog",
+    "level": "B2",
+    "word": "A: Why are the results reported as a range rather than a single value? B: _____. A: I see; that makes the uncertainty more transparent.",
+    "options": [
+      "Because a range can reflect the uncertainty associated with the estimate",
+      "Because the researchers wanted to conceal all uncertainty",
+      "Because a single value is always more informative",
+      "Because the measurements were never recorded",
+      "Because the range eliminates every possible error"
+    ],
+    "answer": "Because a range can reflect the uncertainty associated with the estimate",
+    "explanation": "Son replik belirsizliğin görünür kılındığını gösterir."
+  },
+  {
+    "field": "YDS",
+    "category": "Yakın anlam",
+    "level": "B2",
+    "word": "The benefits of the intervention were less pronounced in older participants than in younger ones.",
+    "options": [
+      "The intervention produced more noticeable benefits in younger participants.",
+      "Older participants benefited more than younger ones.",
+      "The intervention had identical effects in both age groups.",
+      "Only older participants received the intervention.",
+      "Younger participants experienced no benefits."
+    ],
+    "answer": "The intervention produced more noticeable benefits in younger participants.",
+    "explanation": "Less pronounced: daha az belirgin."
+  },
+  {
+    "field": "YDS",
+    "category": "Yakın anlam",
+    "level": "B2",
+    "word": "It remains unclear whether the observed changes can be attributed entirely to the new regulation.",
+    "options": [
+      "The extent to which the new regulation alone explains the changes is still uncertain.",
+      "The regulation has been proven to explain all changes.",
+      "The observed changes clearly preceded every regulation.",
+      "The new regulation had no possible influence on the changes.",
+      "All uncertainty disappeared when the regulation was introduced."
+    ],
+    "answer": "The extent to which the new regulation alone explains the changes is still uncertain.",
+    "explanation": "Entirely: tamamen; remains unclear: belirsizliğini korur."
+  },
+  {
+    "field": "YDS",
+    "category": "Paragraf tamamlama",
+    "level": "B2",
+    "word": "Many organizations collect feedback from employees. However, collecting feedback alone does not guarantee improvement. _____. Otherwise, employees may become reluctant to participate in future consultations.",
+    "options": [
+      "Managers also need to respond to concerns and explain subsequent decisions",
+      "Employee feedback is always anonymous in every organization",
+      "Consultations are unrelated to organizational decisions",
+      "Managers should avoid reading any feedback",
+      "Future consultations never depend on previous experiences"
+    ],
+    "answer": "Managers also need to respond to concerns and explain subsequent decisions",
+    "explanation": "Otherwise, önceki cümledeki geri bildirime yanıt verme koşuluna bağlanır."
+  },
+  {
+    "field": "YDS",
+    "category": "Paragraf tamamlama",
+    "level": "B2",
+    "word": "Some invasive species spread rapidly after entering a new ecosystem. In their original habitats, predators and competitors may limit their populations. _____. As a result, their numbers can increase substantially.",
+    "options": [
+      "These natural constraints may be absent in the newly colonized environment",
+      "All introduced species immediately disappear",
+      "Predators always become more abundant after an introduction",
+      "Competition never affects population growth",
+      "The original habitat is necessarily destroyed"
+    ],
+    "answer": "These natural constraints may be absent in the newly colonized environment",
+    "explanation": "These natural constraints önceki predators and competitors ifadesine gönderme yapar."
+  },
+  {
+    "field": "YDS",
+    "category": "Paragraf tamamlama",
+    "level": "B2",
+    "word": "Scientific publications often report average outcomes. Yet averages may conceal substantial differences among individuals. _____. This can reveal patterns that a single summary statistic misses.",
+    "options": [
+      "Examining the distribution of individual outcomes is therefore useful",
+      "Averages always describe every individual accurately",
+      "Individual outcomes should never be recorded",
+      "Summary statistics eliminate all variation",
+      "Scientific publications cannot contain numerical data"
+    ],
+    "answer": "Examining the distribution of individual outcomes is therefore useful",
+    "explanation": "This, dağılımın incelenmesine gönderme yapar."
+  },
+  {
+    "field": "YDS",
+    "category": "Anlam bütünlüğü",
+    "level": "B2",
+    "word": "(I) Sleep plays a role in memory consolidation. (II) Different sleep stages may support different aspects of learning. (III) Researchers investigate these effects using controlled experiments. (IV) The price of copper varies across international markets. (V) Such experiments can clarify how sleep influences retention. Anlam bütünlüğünü bozan cümleyi seçiniz.",
+    "options": [
+      "IV",
+      "I",
+      "II",
+      "III",
+      "V"
+    ],
+    "answer": "IV",
+    "explanation": "IV bakır fiyatlarıyla ilgilidir; diğerleri uyku ve öğrenmeyi anlatır."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-repair",
+    "blank": 1,
+    "word": "Repairing consumer products can extend their useful life and reduce demand for replacement goods. However, repair is not always the most environmentally beneficial option. Older appliances may consume substantially more energy than newer models, and replacement can sometimes reduce lifetime emissions. Evaluating these alternatives requires considering manufacturing impacts, expected remaining service life and energy consumption during use. A decision based solely on the age of a product may therefore be misleading.\n\nWhat is the central argument?",
+    "options": [
+      "The environmental merits of repair and replacement depend on multiple factors.",
+      "Repair is always preferable.",
+      "Replacement always reduces emissions.",
+      "Product age alone determines environmental impact.",
+      "Manufacturing impacts are irrelevant."
+    ],
+    "answer": "The environmental merits of repair and replacement depend on multiple factors.",
+    "explanation": "Metin onarım ve değişim kararının çok etkenli olduğunu vurgular."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-repair",
+    "blank": 2,
+    "word": "Repairing consumer products can extend their useful life and reduce demand for replacement goods. However, repair is not always the most environmentally beneficial option. Older appliances may consume substantially more energy than newer models, and replacement can sometimes reduce lifetime emissions. Evaluating these alternatives requires considering manufacturing impacts, expected remaining service life and energy consumption during use. A decision based solely on the age of a product may therefore be misleading.\n\nWhy might replacement sometimes be beneficial?",
+    "options": [
+      "A newer appliance may use substantially less energy.",
+      "New appliances never require manufacturing.",
+      "Older appliances consume no energy.",
+      "Repair always increases emissions.",
+      "Replacement eliminates all waste."
+    ],
+    "answer": "A newer appliance may use substantially less energy.",
+    "explanation": "Yeni cihazın kullanım sırasında daha az enerji tüketmesi yarar sağlayabilir."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-repair",
+    "blank": 3,
+    "word": "Repairing consumer products can extend their useful life and reduce demand for replacement goods. However, repair is not always the most environmentally beneficial option. Older appliances may consume substantially more energy than newer models, and replacement can sometimes reduce lifetime emissions. Evaluating these alternatives requires considering manufacturing impacts, expected remaining service life and energy consumption during use. A decision based solely on the age of a product may therefore be misleading.\n\nWhich factor is explicitly mentioned?",
+    "options": [
+      "Expected remaining service life.",
+      "The owner's educational level.",
+      "The color of the appliance.",
+      "The manufacturer's advertising budget.",
+      "The number of retail outlets."
+    ],
+    "answer": "Expected remaining service life.",
+    "explanation": "Expected remaining service life metinde açıkça geçer."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-repair",
+    "blank": 4,
+    "word": "Repairing consumer products can extend their useful life and reduce demand for replacement goods. However, repair is not always the most environmentally beneficial option. Older appliances may consume substantially more energy than newer models, and replacement can sometimes reduce lifetime emissions. Evaluating these alternatives requires considering manufacturing impacts, expected remaining service life and energy consumption during use. A decision based solely on the age of a product may therefore be misleading.\n\nThe word 'solely' means _____.",
+    "options": [
+      "exclusively",
+      "gradually",
+      "approximately",
+      "frequently",
+      "unexpectedly"
+    ],
+    "answer": "exclusively",
+    "explanation": "Solely: yalnızca."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-citizen",
+    "blank": 1,
+    "word": "Citizen science projects invite members of the public to contribute observations to scientific research. Large networks of volunteers can collect information across geographic areas that professional teams might struggle to cover. Nevertheless, differences in participants' experience and observation methods can affect data quality. Training, standardized protocols and independent verification can reduce these problems. Rather than replacing professional research, well-designed citizen science can complement it by expanding the scale of observation.\n\nWhat is the main idea?",
+    "options": [
+      "Citizen science can extend research coverage when quality is managed.",
+      "Volunteers always collect flawless data.",
+      "Professional researchers are unnecessary.",
+      "Training prevents all observation errors.",
+      "Citizen science is limited to small areas."
+    ],
+    "answer": "Citizen science can extend research coverage when quality is managed.",
+    "explanation": "Ana fikir kapsamın genişlemesi ve kalite kontrolünün önemidir."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-citizen",
+    "blank": 2,
+    "word": "Citizen science projects invite members of the public to contribute observations to scientific research. Large networks of volunteers can collect information across geographic areas that professional teams might struggle to cover. Nevertheless, differences in participants' experience and observation methods can affect data quality. Training, standardized protocols and independent verification can reduce these problems. Rather than replacing professional research, well-designed citizen science can complement it by expanding the scale of observation.\n\nWhat potential problem is identified?",
+    "options": [
+      "Variation in participants' experience and methods.",
+      "A universal shortage of geographic areas.",
+      "Excessive professional funding.",
+      "The impossibility of collecting observations.",
+      "Identical observation methods among all volunteers."
+    ],
+    "answer": "Variation in participants' experience and methods.",
+    "explanation": "Katılımcı deneyimi ve yöntem farklılığı kaliteyi etkileyebilir."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-citizen",
+    "blank": 3,
+    "word": "Citizen science projects invite members of the public to contribute observations to scientific research. Large networks of volunteers can collect information across geographic areas that professional teams might struggle to cover. Nevertheless, differences in participants' experience and observation methods can affect data quality. Training, standardized protocols and independent verification can reduce these problems. Rather than replacing professional research, well-designed citizen science can complement it by expanding the scale of observation.\n\nWhich measure can improve data quality?",
+    "options": [
+      "Standardized protocols.",
+      "Eliminating verification.",
+      "Discouraging training.",
+      "Restricting all observations to one volunteer.",
+      "Ignoring differences in methods."
+    ],
+    "answer": "Standardized protocols.",
+    "explanation": "Standart protokoller metinde belirtilir."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-citizen",
+    "blank": 4,
+    "word": "Citizen science projects invite members of the public to contribute observations to scientific research. Large networks of volunteers can collect information across geographic areas that professional teams might struggle to cover. Nevertheless, differences in participants' experience and observation methods can affect data quality. Training, standardized protocols and independent verification can reduce these problems. Rather than replacing professional research, well-designed citizen science can complement it by expanding the scale of observation.\n\nThe word 'complement' means _____.",
+    "options": [
+      "supplement",
+      "contradict",
+      "abolish",
+      "conceal",
+      "imitate"
+    ],
+    "answer": "supplement",
+    "explanation": "Complement: tamamlamak, desteklemek."
   }
 ]
