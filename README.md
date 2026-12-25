@@ -273,3 +273,6 @@ Aşama 57: karma deneme bankası 26 özgün, beş seçenekli ve açıklamalı so
 
 ## Aşama 60 — Beta sürüm adayı
 [Sürüm notları ve kabul kontrol listesi](RELEASE_NOTES_V2.md). Son Android derleme: [51796217005](https://github.com/cavusogluercument/wordspring-english/actions/runs/51796217005). Kararlı yayın, fiziksel cihaz testi ve içerik hedefleri henüz tamamlanmadı.
+
+Verified Android debug APK (37182b8): https://github.com/cavusogluercument/wordspring-english/actions/runs/51796217005/artifacts/17851554606
+Gradle build and artifact upload passed; physical device validation remains pending.
