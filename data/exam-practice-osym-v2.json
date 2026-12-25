@@ -4019,5 +4019,215 @@
     ],
     "answer": "making",
     "explanation": "Decision making: karar verme."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The extent _____ a treatment improves survival may vary among patient groups.",
+    "options": [
+      "to which",
+      "of whom",
+      "by whose",
+      "what",
+      "whereby"
+    ],
+    "answer": "to which",
+    "explanation": "The extent to which: ne ölçüde."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "By the time the follow-up ended, all participants _____ at least two assessments.",
+    "options": [
+      "had undergone",
+      "will undergo",
+      "are undergoing",
+      "have undergo",
+      "would undergoing"
+    ],
+    "answer": "had undergone",
+    "explanation": "Geçmişteki bir olaydan önce tamamlanan eylem: past perfect."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The guidelines recommend that each sample _____ before analysis.",
+    "options": [
+      "be labelled",
+      "is labelling",
+      "has labelled",
+      "to label",
+      "labelling"
+    ],
+    "answer": "be labelled",
+    "explanation": "Recommend that + özne + yalın fiil; edilgen biçim be labelled."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Although iron deficiency is a common cause of microcytic anemia, _____.",
+    "options": [
+      "other causes should be considered when evaluating a patient",
+      "all microcytic anemia necessarily results from iron deficiency",
+      "hemoglobin measurements alone establish its cause",
+      "iron stores are always normal in affected patients",
+      "the mean corpuscular volume cannot be measured"
+    ],
+    "answer": "other causes should be considered when evaluating a patient",
+    "explanation": "Mikrositer aneminin demir eksikliği dışında nedenleri de vardır."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Since dehydration can reduce circulating blood volume, _____.",
+    "options": [
+      "assessment of perfusion is important in affected patients",
+      "circulating volume necessarily increases",
+      "perfusion is unrelated to fluid status",
+      "all patients develop hypertension",
+      "fluid loss cannot affect circulation"
+    ],
+    "answer": "assessment of perfusion is important in affected patients",
+    "explanation": "Sıvı kaybı dolaşım hacmini ve perfüzyonu etkileyebilir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Even when a clinical trial demonstrates a statistically significant benefit, _____.",
+    "options": [
+      "the magnitude and clinical relevance of the effect must still be considered",
+      "the benefit must be clinically substantial in every case",
+      "adverse effects no longer need evaluation",
+      "the findings automatically apply to every population",
+      "the study design becomes irrelevant"
+    ],
+    "answer": "the magnitude and clinical relevance of the effect must still be considered",
+    "explanation": "İstatistiksel anlamlılık klinik anlamlılıkla aynı değildir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Çeviri EN-TR",
+    "level": "B2",
+    "word": "The risk of complications may increase if an underlying condition remains untreated.",
+    "options": [
+      "Altta yatan bir hastalık tedavi edilmezse komplikasyon riski artabilir.",
+      "Komplikasyonlar tedavi edilirse altta yatan hastalık mutlaka kötüleşir.",
+      "Tedavi edilmeyen hastalıklar komplikasyon riskini her zaman azaltır.",
+      "Altta yatan hastalık yalnızca komplikasyon geliştiğinde ortaya çıkar.",
+      "Komplikasyon riski tedaviden tamamen bağımsızdır."
+    ],
+    "answer": "Altta yatan bir hastalık tedavi edilmezse komplikasyon riski artabilir.",
+    "explanation": "Remains untreated: tedavi edilmeden kalır."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Çeviri EN-TR",
+    "level": "B2",
+    "word": "The absence of symptoms does not necessarily indicate the absence of disease.",
+    "options": [
+      "Semptomların bulunmaması mutlaka hastalığın bulunmadığı anlamına gelmez.",
+      "Hastalığın bulunmaması mutlaka semptomların varlığını gösterir.",
+      "Semptomlar yalnızca hastalık bulunmadığında ortaya çıkar.",
+      "Her hastalık belirgin semptomlara neden olur.",
+      "Semptomların yokluğu hastalığı kesin olarak dışlar."
+    ],
+    "answer": "Semptomların bulunmaması mutlaka hastalığın bulunmadığı anlamına gelmez.",
+    "explanation": "Not necessarily: mutlaka değil."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Çeviri TR-EN",
+    "level": "B2",
+    "word": "Bir tarama programının yararları, olası zararlarıyla birlikte değerlendirilmelidir.",
+    "options": [
+      "The benefits of a screening program should be evaluated alongside its potential harms.",
+      "The harms of screening should be ignored when benefits are assessed.",
+      "Screening programs always eliminate potential harms.",
+      "The benefits of screening can only be assessed before a program begins.",
+      "Potential harms necessarily outweigh every benefit of screening."
+    ],
+    "answer": "The benefits of a screening program should be evaluated alongside its potential harms.",
+    "explanation": "Alongside: ile birlikte."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Çeviri TR-EN",
+    "level": "B2",
+    "word": "Hastaların tedaviye uyumu, tedavinin etkinliğini etkileyen faktörlerden biridir.",
+    "options": [
+      "Patients' adherence to treatment is one of the factors that influence its effectiveness.",
+      "Treatment effectiveness is the only factor determining patient adherence.",
+      "Patients always adhere to treatment regardless of effectiveness.",
+      "Adherence is unrelated to treatment outcomes.",
+      "Treatment effectiveness eliminates the need for patient adherence."
+    ],
+    "answer": "Patients' adherence to treatment is one of the factors that influence its effectiveness.",
+    "explanation": "Adherence to treatment: tedaviye uyum."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Paragraf tamamlama",
+    "level": "B2",
+    "word": "Diagnostic tests may yield false-positive results. The probability that a positive result represents actual disease depends partly on disease prevalence. _____. This is one reason why test results must be interpreted in clinical context.",
+    "options": [
+      "In populations with low disease prevalence, false positives may constitute a substantial proportion of positive results",
+      "Prevalence has no relationship to predictive values",
+      "Every positive result establishes disease regardless of prevalence",
+      "False-positive results occur only in patients with confirmed disease",
+      "Clinical context is irrelevant to diagnostic interpretation"
+    ],
+    "answer": "In populations with low disease prevalence, false positives may constitute a substantial proportion of positive results",
+    "explanation": "Düşük prevalans pozitif prediktif değeri azaltabilir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Paragraf tamamlama",
+    "level": "B2",
+    "word": "Inflammation is a protective response to injury or infection. In some circumstances, however, it persists after the initial stimulus has resolved. _____. Understanding these mechanisms may help researchers develop targeted therapies.",
+    "options": [
+      "Persistent inflammatory activity can contribute to tissue damage",
+      "Inflammation never affects surrounding tissues",
+      "All inflammatory responses terminate immediately",
+      "Tissue damage cannot involve immune mechanisms",
+      "Targeted therapies are unrelated to inflammation"
+    ],
+    "answer": "Persistent inflammatory activity can contribute to tissue damage",
+    "explanation": "Süren inflamasyon doku hasarına katkıda bulunabilir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Anlam bütünlüğü",
+    "level": "B2",
+    "word": "(I) Insulin helps regulate blood glucose. (II) It promotes glucose uptake in certain tissues. (III) Impaired insulin action can contribute to hyperglycemia. (IV) Blood glucose regulation also involves other hormones. (V) The invention of the telescope changed astronomical observation. Anlam bütünlüğünü bozan cümleyi seçiniz.",
+    "options": [
+      "V",
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "answer": "V",
+    "explanation": "V astronomiyle ilgilidir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Anlam bütünlüğü",
+    "level": "B2",
+    "word": "(I) Hand hygiene is an important infection prevention measure. (II) The composition of volcanic rocks varies with geological conditions. (III) Healthcare workers may transmit microorganisms through contaminated hands. (IV) Appropriate hand hygiene reduces this transmission risk. (V) Training can support adherence to hygiene protocols. Anlam bütünlüğünü bozan cümleyi seçiniz.",
+    "options": [
+      "II",
+      "I",
+      "III",
+      "IV",
+      "V"
+    ],
+    "answer": "II",
+    "explanation": "II jeolojiyle ilgilidir."
   }
 ]
