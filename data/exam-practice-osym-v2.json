@@ -2611,5 +2611,185 @@
     ],
     "answer": "supplement",
     "explanation": "Complement: tamamlamak, desteklemek."
+  },
+  {
+    "field": "Fen",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "A material that returns to its original shape after a small deformation is described as _____.",
+    "options": [
+      "elastic",
+      "porous",
+      "opaque",
+      "soluble",
+      "volatile"
+    ],
+    "answer": "elastic",
+    "explanation": "Elastic: elastik; yük kaldırıldığında eski biçimine dönebilir."
+  },
+  {
+    "field": "Fen",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The instrument must be _____ against a known reference before measurements are taken.",
+    "options": [
+      "calibrated",
+      "insulated",
+      "fragmented",
+      "oxidized",
+      "compressed"
+    ],
+    "answer": "calibrated",
+    "explanation": "Calibrate: bilinen referansla ölçüm doğruluğunu ayarlamak veya belirlemek."
+  },
+  {
+    "field": "Fen",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The gradual loss of material from a surface due to friction is known as _____.",
+    "options": [
+      "wear",
+      "buoyancy",
+      "diffusion",
+      "refraction",
+      "condensation"
+    ],
+    "answer": "wear",
+    "explanation": "Wear: sürtünme kaynaklı aşınma."
+  },
+  {
+    "field": "Fen",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The specimens _____ in a sealed container since they were collected.",
+    "options": [
+      "have been stored",
+      "were storing",
+      "will store",
+      "had storing",
+      "are store"
+    ],
+    "answer": "have been stored",
+    "explanation": "Since ile geçmişten bugüne süren edilgen durum: present perfect passive."
+  },
+  {
+    "field": "Fen",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "If the resistance were doubled while the voltage remained constant, the current _____ by half.",
+    "options": [
+      "would decrease",
+      "will have decreased",
+      "had decreased",
+      "decreases yesterday",
+      "would have been increasing"
+    ],
+    "answer": "would decrease",
+    "explanation": "İkinci koşul yapısı; Ohm yasasına göre akım yarıya iner."
+  },
+  {
+    "field": "Fen",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The device is designed _____ changes in pressure as small as one pascal.",
+    "options": [
+      "to detect",
+      "detecting",
+      "detected",
+      "to detecting",
+      "detects"
+    ],
+    "answer": "to detect",
+    "explanation": "Be designed to + fiil: bir amaç için tasarlanmak."
+  },
+  {
+    "field": "Fen",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Because metals generally expand when heated, _____.",
+    "options": [
+      "engineers may provide expansion joints in long structures",
+      "thermal expansion is irrelevant to bridge design",
+      "heating always reduces the length of metal bars",
+      "all metals have identical expansion coefficients",
+      "temperature cannot influence structural dimensions"
+    ],
+    "answer": "engineers may provide expansion joints in long structures",
+    "explanation": "Genleşme derzleri sıcaklıkla boyut değişimini karşılar."
+  },
+  {
+    "field": "Fen",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Although a larger sample may reduce random sampling uncertainty, _____.",
+    "options": [
+      "it cannot by itself eliminate systematic bias",
+      "it guarantees that every measurement is accurate",
+      "systematic bias necessarily vanishes",
+      "the sampling method becomes irrelevant",
+      "all sources of error disappear"
+    ],
+    "answer": "it cannot by itself eliminate systematic bias",
+    "explanation": "Örneklem büyüklüğü sistematik yanlılığı tek başına gidermez."
+  },
+  {
+    "field": "Fen",
+    "category": "Çeviri EN-TR",
+    "level": "B2",
+    "word": "The efficiency of a heat engine is limited by the temperatures of its heat reservoirs.",
+    "options": [
+      "Bir ısı makinesinin verimi, ısı kaynaklarının sıcaklıklarıyla sınırlıdır.",
+      "Isı makinesinin sıcaklığı yalnızca verimine bağlıdır.",
+      "Isı kaynaklarının sıcaklığı her zaman aynıdır.",
+      "Isı makinesi bütün ısıyı işe dönüştürür.",
+      "Verim sıcaklıktan tamamen bağımsızdır."
+    ],
+    "answer": "Bir ısı makinesinin verimi, ısı kaynaklarının sıcaklıklarıyla sınırlıdır.",
+    "explanation": "Is limited by: ile sınırlıdır."
+  },
+  {
+    "field": "Fen",
+    "category": "Çeviri TR-EN",
+    "level": "B2",
+    "word": "Ölçüm belirsizliği, deneysel sonuçlar yorumlanırken dikkate alınmalıdır.",
+    "options": [
+      "Measurement uncertainty should be taken into account when experimental results are interpreted.",
+      "Experimental results should eliminate measurement uncertainty.",
+      "Measurement uncertainty is interpreted only before experiments.",
+      "Experimental results cannot be interpreted under any circumstances.",
+      "Measurements should be ignored when uncertainty is reported."
+    ],
+    "answer": "Measurement uncertainty should be taken into account when experimental results are interpreted.",
+    "explanation": "Take into account: dikkate almak; when: -ırken."
+  },
+  {
+    "field": "Fen",
+    "category": "Paragraf tamamlama",
+    "level": "B2",
+    "word": "Solar panels convert part of the incident radiation into electricity. Their output depends on illumination, but temperature also matters. _____. Consequently, ventilation can help maintain performance in hot environments.",
+    "options": [
+      "Many photovoltaic cells become less efficient as their operating temperature rises",
+      "All solar panels operate independently of temperature",
+      "Ventilation necessarily blocks all incident sunlight",
+      "Solar cells generate electricity only at night",
+      "Temperature has no effect on semiconductor properties"
+    ],
+    "answer": "Many photovoltaic cells become less efficient as their operating temperature rises",
+    "explanation": "Son cümledeki havalandırma, sıcaklık artışıyla verim düşüşüne bağlanır."
+  },
+  {
+    "field": "Fen",
+    "category": "Anlam bütünlüğü",
+    "level": "B2",
+    "word": "(I) Composite materials combine distinct constituents. (II) Their properties depend on constituent selection and arrangement. (III) Fiber orientation can influence mechanical strength. (IV) Medieval manuscripts were often copied by hand. (V) Engineers can tailor composites for specific applications. Anlam bütünlüğünü bozan cümleyi seçiniz.",
+    "options": [
+      "IV",
+      "I",
+      "II",
+      "III",
+      "V"
+    ],
+    "answer": "IV",
+    "explanation": "IV el yazmalarıyla ilgilidir; diğer cümleler kompozit malzemeleri anlatır."
   }
 ]
