@@ -431,3 +431,5 @@ Aşama 107.3: Akıllı Sözlük kelime aileleri için açılır, mobil uyumlu zi
 Aşama 107.4: Görsel Hafıza Oyunu menüsü, en fazla 10 rastgele kelime, dönüşümlü sembol/hikâyeden kelime ve kelimeden sembol/hikâye seçimi, rastgele seçenekler, anlık cevap ve örnek cümle geri bildirimi eklendi. Puan oturum içidir; özel SVG eşleştirmesi ve kalıcı skor henüz yoktur. Kaynak a641840, kaynak kontrolü 6c4d63f. CI ve tarayıcı doğrulaması bekliyor.
 
 Aşama 107.5: Görsel Hafıza Merkezi üzerinden oyun, Kelime Akademisi ve Akıllı Sözlük erişimi; tamamlanan son 100 oyunun cihazda saklanması, toplam soru/doğru oranı ve son 10 oyun geçmişi eklendi. Yarım kalan oyunlar kaydedilmez; cihazlar arası senkronizasyon yoktur. Kaynak da8df7b, kaynak kontrolü eb1488f. CI ve tarayıcı doğrulaması bekliyor.
+
+Aşama 107.6: Önceki 107.5 test commitinde öğrenme motoru (51827233614), smoke (51827233671) ve Android debug APK (51827233744) başarılı. İzole DOM ile 10 soruluk oyun, seçenek kilitleme, sonuç kaydı, merkezde istatistik ve yarım kalan oyunun kaydedilmemesi için davranış testi e687d58 eklendi. Yeni test sonucu ve fiziksel cihaz doğrulaması bekliyor.
