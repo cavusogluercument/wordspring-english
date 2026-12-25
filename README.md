@@ -9,7 +9,7 @@ Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / Y
 [![Learning engine](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml)
 [![Android APK](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml)
 
-## Güncel V2 durumu — Aşama 105.3
+## Güncel V2 durumu — Aşama 105.4
 
 | Gösterge | Durum |
 | --- | --- |
@@ -17,7 +17,7 @@ Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / Y
 | Akademik kelime havuzu | 1.018 benzersiz kayıt (önceki kaynak sayımı) |
 | Gramer | 100 soru |
 | Akademik okuma | 18 metin, 51 soru |
-| Aşama 105 bağlam zenginleştirmesi | 42 yeni kayıt, 7 karşıtlık ve 19 yakın anlam/açıklayıcı karşılık |
+| Aşama 105 bağlam zenginleştirmesi | 42 yeni bağlam, 7 karşıtlık, 19 yakın anlam/açıklayıcı karşılık ve 7 yeni kelime ailesi |
 | Yayın | Beta; güncel CI, cihaz testi ve imzalı AAB bekliyor |
 
 Sonraki adımlar: kelime aileleri, akademik kalıplar, entegrasyon testleri, sınav analizi, görsel hafıza, ses, APK ve kararlı yayın. Aşağıdaki eski aşama notları tarihsel kayıttır; güncel kapsam için bu tabloyu kullanın.
@@ -403,3 +403,5 @@ Aşama 105.3: Mevcut bağlam kayıtlarına 7 yeni karşıtlık ilişkisi eklendi
 
 
 Aşama 105.3 devamı: 19 mevcut bağlam kaydına yakın anlam veya açıklayıcı İngilizce karşılık eklendi; önceki kayıtlar korundu. Kaynak commit: 34889fc. README üst özeti V2 kapsamına göre güncellendi. CI ve bağımsız dilsel inceleme bekleniyor.
+
+Aşama 105.4: vary, consistent, valid, precise, efficient, stable ve immune için 7 yeni kelime ailesi ve 28 türev kaydı eklendi. Her aile örnek, çeviri, kalıp ve morfoloji açıklaması içerir. Mevcut aileler korunarak tekrarlar atlandı. Kaynak commit: e26af54. CI ve arayüz doğrulaması bekleniyor.
