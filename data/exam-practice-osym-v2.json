@@ -919,5 +919,650 @@
     ],
     "answer": "considerable",
     "explanation": "Substantial önemli ölçüde, considerable ile yakın anlamlıdır."
+  },
+  {
+    "field": "YDS",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The committee postponed its decision because the available evidence was not sufficiently _____ to justify a change in policy.",
+    "options": [
+      "compelling",
+      "ambiguous",
+      "tentative",
+      "fragmentary",
+      "inconsistent"
+    ],
+    "answer": "compelling",
+    "explanation": "Compelling ikna edici, güçlü kanıt anlamındadır."
+  },
+  {
+    "field": "YDS",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The new regulations are intended to _____ the adverse effects of industrial activity on local ecosystems.",
+    "options": [
+      "mitigate",
+      "exacerbate",
+      "overstate",
+      "conceal",
+      "attribute"
+    ],
+    "answer": "mitigate",
+    "explanation": "Mitigate olumsuz etkileri hafifletmek."
+  },
+  {
+    "field": "YDS",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The two studies reached different conclusions, a _____ that may reflect differences in their methodology.",
+    "options": [
+      "discrepancy",
+      "consensus",
+      "continuity",
+      "similarity",
+      "confirmation"
+    ],
+    "answer": "discrepancy",
+    "explanation": "Discrepancy iki sonuç arasındaki uyuşmazlıktır."
+  },
+  {
+    "field": "YDS",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "Had the researchers accounted for seasonal variation, they _____ a different conclusion.",
+    "options": [
+      "might have reached",
+      "might reach",
+      "will have reached",
+      "had reached",
+      "have reached"
+    ],
+    "answer": "might have reached",
+    "explanation": "Devrik third conditional: Had + özne + V3, might have + V3."
+  },
+  {
+    "field": "YDS",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The extent _____ the intervention influenced the outcome remains uncertain.",
+    "options": [
+      "to which",
+      "in whom",
+      "by whose",
+      "for what",
+      "from where"
+    ],
+    "answer": "to which",
+    "explanation": "The extent to which: ne ölçüde."
+  },
+  {
+    "field": "YDS",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "_____ the initial findings appear promising, further trials are necessary to establish long-term effectiveness.",
+    "options": [
+      "Although",
+      "Unless",
+      "Once",
+      "So that",
+      "Provided that"
+    ],
+    "answer": "Although",
+    "explanation": "Although umut verici bulgular ile ek çalışma ihtiyacını karşılaştırır."
+  },
+  {
+    "field": "YDS",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "Not until the data had been independently verified _____ the findings.",
+    "options": [
+      "did the journal publish",
+      "the journal published",
+      "had the journal publish",
+      "the journal has published",
+      "does the journal publish"
+    ],
+    "answer": "did the journal publish",
+    "explanation": "Not until başta olduğunda yardımcı fiil devrikliği gerekir."
+  },
+  {
+    "field": "YDS",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The author questions the _____ assumption that economic growth necessarily improves well-being.",
+    "options": [
+      "underlying",
+      "temporary",
+      "irrelevant",
+      "contradictory",
+      "incidental"
+    ],
+    "answer": "underlying",
+    "explanation": "Underlying assumption: temelinde yatan varsayım."
+  },
+  {
+    "field": "YDS",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Even if the proposed measure reduces expenditure in the short term, _____.",
+    "options": [
+      "its long-term consequences must still be evaluated",
+      "its immediate savings guarantee lasting benefits",
+      "no further assessment could be justified",
+      "its long-term costs are necessarily negligible",
+      "the original expenditure cannot have changed"
+    ],
+    "answer": "its long-term consequences must still be evaluated",
+    "explanation": "Even if kısa vadeli tasarrufa rağmen uzun vadeli değerlendirme gerektiğini belirtir."
+  },
+  {
+    "field": "YDS",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The report distinguishes between factors that merely correlate with an outcome and those that _____ contribute to it.",
+    "options": [
+      "causally",
+      "incidentally",
+      "arbitrarily",
+      "coincidentally",
+      "superficially"
+    ],
+    "answer": "causally",
+    "explanation": "Causally nedensel katkıyı belirtir."
+  },
+  {
+    "field": "Fen",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "A coating was applied to the metal surface to _____ corrosion in humid environments.",
+    "options": [
+      "inhibit",
+      "induce",
+      "accelerate",
+      "amplify",
+      "initiate"
+    ],
+    "answer": "inhibit",
+    "explanation": "Inhibit korozyonu engellemek veya yavaşlatmak."
+  },
+  {
+    "field": "Fen",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The instrument must be sufficiently _____ to detect small changes in pressure.",
+    "options": [
+      "sensitive",
+      "rigid",
+      "opaque",
+      "inert",
+      "durable"
+    ],
+    "answer": "sensitive",
+    "explanation": "Sensitive küçük değişiklikleri algılayabilen."
+  },
+  {
+    "field": "Fen",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The measured values _____ from the theoretical predictions because friction had been neglected.",
+    "options": [
+      "deviated",
+      "originated",
+      "benefited",
+      "recovered",
+      "emerged"
+    ],
+    "answer": "deviated",
+    "explanation": "Deviate from: sapmak."
+  },
+  {
+    "field": "Fen",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The membrane allows water to pass through while _____ the movement of dissolved salts.",
+    "options": [
+      "restricting",
+      "facilitating",
+      "promoting",
+      "accelerating",
+      "enhancing"
+    ],
+    "answer": "restricting",
+    "explanation": "While karşıt işlevleri bağlar; restrict geçişi sınırlamak."
+  },
+  {
+    "field": "Fen",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "If the temperature _____ below the freezing point, the liquid would begin to solidify.",
+    "options": [
+      "fell",
+      "falls",
+      "had fallen",
+      "will fall",
+      "has fallen"
+    ],
+    "answer": "fell",
+    "explanation": "Second conditional: if + past simple, would + fiil."
+  },
+  {
+    "field": "Fen",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The device, _____ operating principle is based on electromagnetic induction, requires no external power supply.",
+    "options": [
+      "whose",
+      "which",
+      "that",
+      "whom",
+      "where"
+    ],
+    "answer": "whose",
+    "explanation": "Whose operating principle aitlik bildirir."
+  },
+  {
+    "field": "Fen",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The samples must be sealed _____ moisture can enter the container.",
+    "options": [
+      "before",
+      "once",
+      "whereas",
+      "although",
+      "so that"
+    ],
+    "answer": "before",
+    "explanation": "Before nem girmeden önce kapatma gerekliliğini belirtir."
+  },
+  {
+    "field": "Fen",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The material's ability to return to its original shape after deformation is known as _____.",
+    "options": [
+      "elasticity",
+      "viscosity",
+      "conductivity",
+      "porosity",
+      "density"
+    ],
+    "answer": "elasticity",
+    "explanation": "Elasticity elastikiyet."
+  },
+  {
+    "field": "Fen",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Because the model assumes that heat loss is negligible, _____.",
+    "options": [
+      "its predictions may be less accurate under poorly insulated conditions",
+      "it necessarily predicts all heat losses correctly",
+      "insulation cannot affect the experimental results",
+      "the model requires no assumptions about energy",
+      "its predictions are independent of all boundary conditions"
+    ],
+    "answer": "its predictions may be less accurate under poorly insulated conditions",
+    "explanation": "Isı kaybını ihmal eden model yalıtım kötüyse hata yapabilir."
+  },
+  {
+    "field": "Fen",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "Repeated measurements were taken to _____ the influence of random fluctuations on the estimated mean.",
+    "options": [
+      "minimize",
+      "maximize",
+      "reproduce",
+      "preserve",
+      "magnify"
+    ],
+    "answer": "minimize",
+    "explanation": "Minimize rastgele dalgalanmaların etkisini azaltmak."
+  },
+  {
+    "field": "Fen",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The results suggest that the reaction proceeds more rapidly when the catalyst _____ present.",
+    "options": [
+      "is",
+      "were",
+      "had been",
+      "would be",
+      "has being"
+    ],
+    "answer": "is",
+    "explanation": "Genel deneysel ilişki present simple ile ifade edilir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "Patients with impaired renal function may require a lower dose to prevent drug _____ in the body.",
+    "options": [
+      "accumulation",
+      "elimination",
+      "excretion",
+      "degradation",
+      "clearance"
+    ],
+    "answer": "accumulation",
+    "explanation": "Accumulation birikim; böbrek fonksiyon bozukluğunda ilaç birikebilir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The intervention was associated with a _____ reduction in hospital admissions, although the effect varied across age groups.",
+    "options": [
+      "substantial",
+      "negligible",
+      "hypothetical",
+      "unrelated",
+      "contradictory"
+    ],
+    "answer": "substantial",
+    "explanation": "Substantial kayda değer azalma; although değişken etkiye karşıtlık kurar."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "A negative test result does not necessarily _____ the possibility of disease.",
+    "options": [
+      "exclude",
+      "confirm",
+      "establish",
+      "demonstrate",
+      "verify"
+    ],
+    "answer": "exclude",
+    "explanation": "Exclude dışlamak."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The treatment aims to _____ symptoms rather than eliminate the underlying cause.",
+    "options": [
+      "alleviate",
+      "aggravate",
+      "provoke",
+      "intensify",
+      "induce"
+    ],
+    "answer": "alleviate",
+    "explanation": "Alleviate belirtileri hafifletmek."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "Participants _____ informed consent before they were enrolled in the trial.",
+    "options": [
+      "had provided",
+      "will provide",
+      "are providing",
+      "have provided",
+      "would provide"
+    ],
+    "answer": "had provided",
+    "explanation": "Past perfect kayıt öncesindeki eylemi gösterir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The study was designed to determine _____ the intervention reduced the incidence of infection.",
+    "options": [
+      "whether",
+      "whereas",
+      "unless",
+      "despite",
+      "therefore"
+    ],
+    "answer": "whether",
+    "explanation": "Whether -ip -mediğini."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "_____ the drug is generally well tolerated, some patients experience adverse reactions.",
+    "options": [
+      "Although",
+      "Unless",
+      "As soon as",
+      "So that",
+      "In case"
+    ],
+    "answer": "Although",
+    "explanation": "Although genel tolerans ile yan etkiler arasındaki karşıtlığı belirtir."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The proportion of individuals who have a particular disease at a given time is its _____.",
+    "options": [
+      "prevalence",
+      "incidence",
+      "mortality",
+      "specificity",
+      "sensitivity"
+    ],
+    "answer": "prevalence",
+    "explanation": "Prevalence belirli zamanda mevcut hastalık oranı."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Since observational studies cannot always eliminate confounding factors, _____.",
+    "options": [
+      "their findings should not automatically be interpreted as causal",
+      "they establish causality more reliably than randomized trials",
+      "all associations they identify must be causal",
+      "confounding is irrelevant to their interpretation",
+      "randomization is unnecessary in every clinical study"
+    ],
+    "answer": "their findings should not automatically be interpreted as causal",
+    "explanation": "Karıştırıcı faktörler nedensel çıkarımı sınırlar."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The effectiveness of a treatment in routine clinical practice may differ from its _____ under controlled trial conditions.",
+    "options": [
+      "efficacy",
+      "toxicity",
+      "availability",
+      "affordability",
+      "acceptability"
+    ],
+    "answer": "efficacy",
+    "explanation": "Efficacy kontrollü koşullardaki etkililik."
+  },
+  {
+    "field": "Sağlık",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The guidelines recommend that high-risk patients _____ monitored regularly.",
+    "options": [
+      "be",
+      "are being",
+      "have",
+      "were",
+      "will have"
+    ],
+    "answer": "be",
+    "explanation": "Recommend that + subjunctive; be monitored edilgen."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The reform was introduced to _____ access to public services among disadvantaged groups.",
+    "options": [
+      "facilitate",
+      "restrict",
+      "undermine",
+      "obstruct",
+      "curtail"
+    ],
+    "answer": "facilitate",
+    "explanation": "Facilitate erişimi kolaylaştırmak."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The findings indicate a persistent _____ between urban and rural educational opportunities.",
+    "options": [
+      "disparity",
+      "agreement",
+      "convergence",
+      "equivalence",
+      "uniformity"
+    ],
+    "answer": "disparity",
+    "explanation": "Disparity eşitsizlik, fark."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "Public trust may _____ when institutions repeatedly fail to fulfill their commitments.",
+    "options": [
+      "erode",
+      "strengthen",
+      "recover",
+      "stabilize",
+      "flourish"
+    ],
+    "answer": "erode",
+    "explanation": "Erode zamanla aşınmak."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The researchers sought to _____ the influence of income from that of educational attainment.",
+    "options": [
+      "distinguish",
+      "combine",
+      "equate",
+      "merge",
+      "associate"
+    ],
+    "answer": "distinguish",
+    "explanation": "Distinguish A from B: ayırt etmek."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The survey included households _____ access to digital services was limited.",
+    "options": [
+      "whose",
+      "which",
+      "whom",
+      "where",
+      "that"
+    ],
+    "answer": "whose",
+    "explanation": "Whose access aitlik bildirir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "_____ the policy had been implemented more consistently, its effects might have been greater.",
+    "options": [
+      "If",
+      "Unless",
+      "Although",
+      "Once",
+      "Since"
+    ],
+    "answer": "If",
+    "explanation": "Third conditional: If + past perfect, might have + V3."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The findings cannot be generalized to the entire population _____ the sample is representative.",
+    "options": [
+      "unless",
+      "although",
+      "whereas",
+      "so that",
+      "as soon as"
+    ],
+    "answer": "unless",
+    "explanation": "Unless temsil edici örneklem olmadıkça genellenemeyeceğini belirtir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The transfer of decision-making authority from central to local institutions is referred to as _____.",
+    "options": [
+      "decentralization",
+      "standardization",
+      "privatization",
+      "industrialization",
+      "urbanization"
+    ],
+    "answer": "decentralization",
+    "explanation": "Decentralization yetkinin merkezden yerel birimlere aktarılması."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Although social media can facilitate political participation, _____.",
+    "options": [
+      "its influence on the quality of public debate remains contested",
+      "it necessarily improves every form of public discussion",
+      "its effects are identical across all societies",
+      "it eliminates the need for reliable information",
+      "political participation can occur only online"
+    ],
+    "answer": "its influence on the quality of public debate remains contested",
+    "explanation": "Although faydaya rağmen tartışmalı sonucu bağlar."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The policy seeks to _____ the gap between the skills employers require and those workers possess.",
+    "options": [
+      "bridge",
+      "widen",
+      "preserve",
+      "reinforce",
+      "expose"
+    ],
+    "answer": "bridge",
+    "explanation": "Bridge the gap: aradaki farkı kapatmak."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "Only after the interviews had been transcribed _____ the researchers begin their thematic analysis.",
+    "options": [
+      "did",
+      "had",
+      "were",
+      "have",
+      "would have"
+    ],
+    "answer": "did",
+    "explanation": "Only after başta olduğunda ana cümlede did ile devriklik."
   }
 ]
