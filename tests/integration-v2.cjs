@@ -16,3 +16,16 @@ a.ok(pilot.length>=57);a.equal(new Set(pilot.map(q=>q.word.trim())).size,pilot.l
 const builder=require("../learning-exam-builder-v2.js");for(const field of ["YDS","Fen","Sağlık","Sosyal"]){const plan=builder.build(pilot,field);a.ok(plan.questions.length>=25);a.ok(plan.questions.every(q=>q.field===field));a.equal(Object.values(plan.counts).reduce((a,b)=>a+b,0),plan.questions.length);a.equal(plan.minutes,Math.ceil(plan.questions.length*2.25));a.equal(plan.full,plan.questions.length===80);for(const group of new Set(plan.questions.filter(q=>q.group).map(q=>q.group))){const indices=plan.questions.map((q,i)=>q.group===group?i:-1).filter(i=>i>=0);a.equal(indices.at(-1)-indices[0]+1,indices.length);}}a.equal(builder.build(pilot,"Tümü").questions.length,0);
 
 const analysis=require("../learning-exam-analysis-v2.js");const report=analysis.analyze({score:60,correct:15,wrong:8,blank:2,categories:{Kelime:{correct:3,wrong:5,blank:2},Gramer:{correct:12,wrong:3,blank:0}}},90,60);a.equal(report.fullExamTarget,72);a.equal(report.needed,8);a.equal(report.gap,30);a.equal(report.plan.reduce((n,c)=>n+c.minutes,0),60);a.equal(report.plan[0].name,"Kelime");a.ok(report.limited);console.log("Personal exam analysis checks passed");
+
+ // Stage 105.6 regression checks
+ a.equal(pilot.length,320);
+ for(const field of ["YDS","Fen","Sağlık","Sosyal"]){a.equal(pilot.filter(q=>q.field===field).length,80);const plan=builder.build(pilot,field);a.equal(plan.questions.length,80);a.equal(plan.minutes,180);a.ok(plan.full);}
+ const normalize=s=>s.trim().toLowerCase().replace(/\s+/g," ");
+ a.equal(new Set(pilot.map(q=>normalize(q.word))).size,320);
+ for(const q of pilot)a.equal(new Set(q.options.map(normalize)).size,5);
+ for(const w of ["dysuria","correlation","confer","joule heating","draw an inference","assess clinical severity"])a.ok(context[w]?.example&&context[w]?.translation,w);
+ for(const w of ["vary","consistent","valid","precise","efficient","stable","immune"]){a.ok(families[w]?.morphology,w);a.equal(new Set(families[w].family).size,4);}
+ a.equal(context.jaundice.synonym,"icterus");a.equal(context.disclose.antonym,"conceal");
+ const quiz=require("../learning-context-quiz-v2.js");
+ for(const mode of ["cloze","collocation"]){const qs=quiz.questions(context,mode,()=>0.5);a.ok(qs.some(q=>q.word==="draw an inference"),mode);}
+ console.log("Stage 105.6 regression checks passed");
