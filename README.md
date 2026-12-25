@@ -282,3 +282,5 @@ Aşama 62: dört akademik pakete 60 aday terim daha eklendi. Paket içi tekrarla
 Aşama 63: akademik bağlam veri tabanı 18'den 42 kayda genişletildi; 24 örnek cümle, Türkçe çeviri ve kalıp, uygun eş ve zıt anlamlar eklendi.
 
 Aşama 64: Akademik Okuma 2.0, 9 özgün metin ve 24 açıklamalı soruya genişletildi (Fen, Sağlık, Sosyal).
+
+Aşama 65: Grammar Academy 2.0 dokuz konuda 27 açıklamalı alıştırmaya genişletildi (18 yeni soru).
