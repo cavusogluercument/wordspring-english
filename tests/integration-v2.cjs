@@ -48,3 +48,5 @@ for(const w of ["convene","defer","confine","dysuria","correlation"]){const s=st
 const visualUi=fs.readFileSync("learning-ui-v2.js","utf8");for(const w of ["convene","defer","confine","correlation","dysuria"])a.ok(visualUi.includes(w+":'<"),w);a.ok(visualUi.includes("data:image/svg+xml"));a.ok(visualUi.includes("img.alt=story.story"));console.log("Stage 107.2 visual card source checks passed");
 
 {const dictionarySource=require("node:fs").readFileSync("learning-dictionary-v2.js","utf8");for(const token of ["Kelime ailesi zihin haritası","family.family","family.morphology","input.value=term","auto-fit"])require("node:assert/strict").ok(dictionarySource.includes(token),token);}
+
+{const source=require("node:fs").readFileSync("learning-ui-v2.js","utf8");for(const token of ["function openMatch()","round%2","controls.forEach(b=>b.disabled=true)","x.word!==q.word","slice(0,10)","q.translation"])require("node:assert/strict").ok(source.includes(token),token);}
