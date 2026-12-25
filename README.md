@@ -309,3 +309,5 @@ Aşama 72: önceki smoke, öğrenme motoru ve görsel denetim başarılı. Okuma
 Aşama 75: 80 aday terim eklendi; kaynak dizilerinin tekilleştirilmiş sayımı 326 → 386. Paketler: {"yds":101,"fen":97,"saglik":98,"sosyal":91}. Önceki APK bu değişikliği içermez.
 
 Aşama 76: 160 aday terim eklendi; tekilleştirilmiş kaynak sayımı 386 → 524. Paketler: {"yds":141,"fen":127,"saglik":133,"sosyal":125}. Yeni APK ve içerik doğrulama testleri bekleniyor.
+
+Aşama 77: 36 akademik bağlam eklendi; toplam 78 bağlam. Yeni kayıtlarda 29 yakın anlam ve 24 karşıtlık ilişkisi, 36 kalıp, örnek cümle ve çeviri bulunuyor. Teknik karşıtlıklar her bağlamda sözlük antonimi değildir.
