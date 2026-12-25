@@ -9,7 +9,7 @@ Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / Y
 [![Learning engine](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml)
 [![Android APK](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml)
 
-## Güncel V2 durumu — Aşama 106.3
+## Güncel V2 durumu — Aşama 106.4
 
 | Gösterge | Durum |
 | --- | --- |
@@ -415,3 +415,5 @@ Aşama 105.6 CI doğrulaması: learning engine 51822344546 ve smoke 51822344572 
 Aşama 106.2: Tek alanlı pilot sınav sonuçlarından yanlış/boş kategorilerine göre en fazla 20 soruluk adaptif pratik önerisi eklendi. Alan izolasyonu ve paragraf/cloze gruplarının bölünmemesi için testler eklendi. Daha önce çözülmüş sorular tekrar gelebilir; karma veya alan etiketsiz sınavlarda öneri sunulmaz. Kaynak ee244a6, arayüz 3749f41, test fb7414c. CI ve tarayıcı doğrulaması bekliyor.
 
 Aşama 106.3: yanlış/boş sorular hemen, doğru tekrarlar 1/3/7/14/30 gün sonra planlanır; hata seriyi sıfırlar. Eski yanlış kayıtları hazır kabul edilir. Yerel kayıt sınırı 500, oturum sınırı 80; tekrar soruları tekil olarak seçilir, paragraf grupları bu modda garanti edilmez. Kaynak ab5c748, arayüz 25ad697, test 09c996a. CI ve cihaz doğrulaması bekliyor.
+
+Aşama 106.4: Son deneme, hedef puan, 15–240 dakika bütçe ve hazır tekrar sayısına göre günlük çalışma planı eklendi. Tekrarlar bütçenin en fazla yarısını kullanır; kalan süre kategori analizine dağıtılır. Geçmiş yoksa genel pratik önerilir. Hedef ve süre yerel saklanır. Tamamlanma takibi ve bildirim yoktur; CI/tarayıcı doğrulaması bekliyor. Kaynak 89c1498, arayüz 5adc37a, test d41c4b8.
