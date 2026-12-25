@@ -296,3 +296,5 @@ Aşama 69: hafıza hikâyeleri 12'den 36'ya genişletildi; 24 yeni çağrışım
 Aşama 70: 60 aday terim eklendi. Kaynak dizilerinin tekilleştirilmiş sayımı: YDS 88, Fen 81, Sağlık 82, Sosyal 75; paketler genelinde 326 benzersiz kelime/kalıp. Bu sayım genel 4000 kelime modülünü kapsamaz.
 
 Aşama 71: YDS ve üç YÖKDİL alanı için 40 soruluk hedefli pratik modu eklendi (20 alan kelimesi + 20 karma soru, 90 dakika). Resmi sınav dağılımı değildir; kelime soruları mevcut dört seçenekli motoru kullanır.
+
+Aşama 72: önceki smoke, öğrenme motoru ve görsel denetim başarılı. Okuma, gramer, bağlam, hafıza ve kelime ailesi veri bütünlüğü kontrolleri genişletildi; çevrimdışı önbellek sürümü yenilendi. Yeni kontrollerin CI sonucu bekleniyor.
