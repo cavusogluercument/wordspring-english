@@ -9,7 +9,7 @@ Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / Y
 [![Learning engine](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml)
 [![Android APK](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml)
 
-## Güncel V2 durumu — Aşama 106.5
+## Güncel V2 durumu — Aşama 106.6
 
 | Gösterge | Durum |
 | --- | --- |
@@ -419,3 +419,5 @@ Aşama 106.3: yanlış/boş sorular hemen, doğru tekrarlar 1/3/7/14/30 gün son
 Aşama 106.4: Son deneme, hedef puan, 15–240 dakika bütçe ve hazır tekrar sayısına göre günlük çalışma planı eklendi. Tekrarlar bütçenin en fazla yarısını kullanır; kalan süre kategori analizine dağıtılır. Geçmiş yoksa genel pratik önerilir. Hedef ve süre yerel saklanır. Tamamlanma takibi ve bildirim yoktur; CI/tarayıcı doğrulaması bekliyor. Kaynak 89c1498, arayüz 5adc37a, test d41c4b8.
 
 Aşama 106.5: Sınav türü filtresi, son 10 aynı etiketli denemenin kategori grafikleri, soru sayısıyla ağırlıklandırılmış başarı ve ilk/son ölçüm farkı eklendi. Eksik kategori ölçümleri sıfır kabul edilmez. Kaynak fe3afa0, arayüz 2ae54b1, test 205e851. Yeni CI ve tarayıcı doğrulaması bekliyor; farklı zorluklar normalize edilmez.
+
+Aşama 106.6: 106.1–106.5 learning engine (51823252063) ve smoke (51823252007) başarılı. Adaptif seçim → yanlış kayıt → günlük plan → doğru tekrar → sonraki gün hazır olma zinciri ve arayüz çağrıları için yeni entegrasyon testi eklendi (057af24). Yeni testin CI sonucu, APK ve gerçek tarayıcı/cihaz doğrulaması bekliyor. Aşama 107 görsel hafıza materyalleri sonraki geliştirme adımıdır.
