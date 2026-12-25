@@ -383,3 +383,5 @@ Aşama 104.2: Psikoloji, antropoloji, hukuk, coğrafya ve uluslararası ilişkil
 Aşama 104.3: Sosyal alanına 11 özgün açıklamalı soru eklendi. Dört alanın her biri 80 soruya, pilot banka 320/320 soruya ulaştı. Tüm 320 soruda benzersiz soru kökü, beş farklı seçenek, geçerli cevap ve açıklama kontrolleri başarılı. Kaynak commit: d142c91. Resmi ÖSYM dağılımıyla birebir eşdeğerlik iddiası yoktur; CI, bağımsız dil uzmanı incelemesi ve güncel APK doğrulaması bekleniyor. Sonraki aşama 105: akademik kelime ve bağlam zenginleştirmesi.
 
 Aşama 105.1: Mevcut akademik paketlerdeki 20 terim (10 Sosyal, 10 Sağlık) için bağlam kaydı eklendi: İngilizce örnek, Türkçe çeviri, kalıp ve uygun yakın anlam. Yeni benzersiz kelime sayısı olarak raporlanmaz. Kaynak commit: b696140. CI, dilsel inceleme ve arayüz doğrulaması bekleniyor.
+
+Aşama 105.2: 11 YDS ve 11 Fen terimine yeni bağlam kaydı eklendi (22 toplam; 105.1 ile 42 yeni kayıt). Önceden mevcut bağlamlar atlandı. İngilizce örnek, Türkçe çeviri, akademik kalıp ve uygun yakın anlam içerir. Kaynak commit: b96b96c. CI ve dilsel/arayüz incelemesi bekleniyor.
