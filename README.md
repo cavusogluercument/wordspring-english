@@ -286,3 +286,5 @@ Aşama 64: Akademik Okuma 2.0, 9 özgün metin ve 24 açıklamalı soruya geniş
 Aşama 65: Grammar Academy 2.0 dokuz konuda 27 açıklamalı alıştırmaya genişletildi (18 yeni soru).
 
 Aşama 66: karma deneme bankası 46 özgün açıklamalı soruya genişletildi; paragraf tamamlama kategorisi eklendi. 80 soruluk hedef ve ayrı sınav dağılımları henüz tamamlanmadı.
+
+Aşama 67: karma deneme bankası 80 özgün soruya ulaştı. Yakın anlam ve diyalog tamamlama eklendi. Bu banka resmi sınav dağılımına göre doğrulanmış bir YDS/YÖKDİL denemesi değildir.
