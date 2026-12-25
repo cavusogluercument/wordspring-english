@@ -341,3 +341,5 @@ Aşama 91: hedef puan (55–100), kategori doğruluğu, yanlış/boş sayısı, 
 Aşama 92: 240 aday akademik terim eklendi; tekrarlar ayıklandı. Benzersiz akademik havuz 731 kelime ({"yds":193,"fen":185,"saglik":179,"sosyal":178}). 1000 kelime hedefi devam ediyor; CI ve dilsel uzman incelemesi bekleniyor.
 
 Aşama 93: 320 aday terim eklendi. Benzersiz akademik havuz 1018; alan dağılımı {"yds":271,"fen":262,"saglik":248,"sosyal":242}. Sayımlar kaynak kayıtlarından tekrarlar ayıklanarak hesaplandı; dilsel uzman denetimi ve CI bekleniyor.
+
+Aşama 94: dört alanda 48 yeni akademik bağlam kaydı, örnek cümle, Türkçe çeviri ve kalıp eklendi; uygun olanlarda yakın anlam verildi. Bağlam bankası hedefi 162 kayıt; uzman incelemesi ve CI bekleniyor.
