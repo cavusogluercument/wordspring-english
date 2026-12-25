@@ -46,3 +46,5 @@ const flowBank=analysis.recommend(adaptiveResult,pilot,"Fen",20);const flowAnswe
 for(const w of ["convene","defer","confine","dysuria","correlation"]){const s=stories[w];a.ok(s&&s.word===w&&s.tr&&s.symbol&&s.story&&s.example&&s.translation&&s.collocation,w);}console.log("Stage 107.1 mnemonic records passed");
 
 const visualUi=fs.readFileSync("learning-ui-v2.js","utf8");for(const w of ["convene","defer","confine","correlation","dysuria"])a.ok(visualUi.includes(w+":'<"),w);a.ok(visualUi.includes("data:image/svg+xml"));a.ok(visualUi.includes("img.alt=story.story"));console.log("Stage 107.2 visual card source checks passed");
+
+{const dictionarySource=require("node:fs").readFileSync("learning-dictionary-v2.js","utf8");for(const token of ["Kelime ailesi zihin haritası","family.family","family.morphology","input.value=term","auto-fit"])require("node:assert/strict").ok(dictionarySource.includes(token),token);}
