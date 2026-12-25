@@ -261,3 +261,5 @@ Kişisel koleksiyonlarda isteğe bağlı İngilizce kelime + Türkçe anlam sesl
 
 ### Dinleme ve Dikte 2.0
 10 kelimelik sesli yazım testi, hız seçimi, kayıtlı aksan, yanlış kelimelerin tekrar edilmesi ve performans kaydı.
+
+Aşama 56: YDS, Fen, Sağlık ve Sosyal paketlerine 15'er aday terim eklendi; paket içi tekrarlar otomatik elenir.
