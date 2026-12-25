@@ -231,3 +231,6 @@ YDS, Fen, Sağlık ve Sosyal paketlerine toplam 100 aday terim eklendi; paket i�
 
 ### Akademik Okuma 2.0
 Fen, Sağlık ve Sosyal alanlarında 3 özgün B1–B2 metin, 6 açıklamalı soru, metin sözlüğü, tahmini okuma hızı ve yerel sonuç kaydı.
+
+### Grammar Academy 2.0
+9 gramer konusu, Türkçe kural özeti, özgün açıklamalı soru, konu bazlı yerel başarı ve öncelikli tekrar önerisi.
