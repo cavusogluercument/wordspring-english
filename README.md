@@ -256,3 +256,5 @@ Yerel Android konuşma tanıma ekranı konuşma koçuna bağlandı. cc3dfff kayn
 Gerçek ses bitişi bildirimi, duraklatma (kelime başından devam), önceki/sonraki, döngü, ilerleme, rastgele sıra, öğrenilmemiş kelime filtresi ve örnek cümle seslendirme. Fiziksel cihaz doğrulaması bekleniyor.
 
 Kişisel koleksiyonlarda sesli çalışma: kayıtlı aksan/hız, otomatik ilerleme, duraklatma, sonraki kelime ve başa dönme. Modülden çıkışta ses iptal edilir.
+
+Kişisel koleksiyonlarda isteğe bağlı İngilizce kelime + Türkçe anlam seslendirmesi. Türkçe ses paketi yoksa İngilizce çalışma devam eder.
