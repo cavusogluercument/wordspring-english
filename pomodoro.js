@@ -40,7 +40,7 @@
   panel.id = 'pomo-panel'; panel.hidden = true;
   panel.innerHTML = '<b id="pomo-phase"></b><div id="pomo-time"></div><button type="button" class="btn" id="pomo-start"></button><button type="button" class="btn secondary" id="pomo-skip">Atla</button><button type="button" class="btn secondary" id="pomo-reset">Sıfırla</button><p id="pomo-count"></p>' +
     Object.keys(NAMES).map(k => '<label>' + NAMES[k] + ' (dk)<input type="number" inputmode="numeric" min="1" max="90" data-min="' + k + '" value="' + s.minutes[k] + '"></label> ').join('');
-  document.body.appendChild(panel); document.body.appendChild(chip);
+  const quote=document.createElement("p");quote.style.fontSize="13px";quote.style.lineHeight="1.5";const quoteBtn=document.createElement("button");quoteBtn.type="button";quoteBtn.className="btn secondary";quoteBtn.textContent="Yeni motivasyon sözü";let quoteIndex=0;const quotes=window.WordSpringMotivationV2?.list()||[];function showQuote(q){quote.textContent=q?q.tr+" — "+q.author:"";}showQuote(window.WordSpringMotivationV2?.daily());quoteBtn.onclick=()=>{if(quotes.length)showQuote(quotes[quoteIndex++%quotes.length]);};panel.append(quote,quoteBtn);document.body.appendChild(panel); document.body.appendChild(chip);
   const $p = id => document.getElementById(id);
   function paint() {
     if (s.end && Date.now() >= s.end) { next(true); save(); beep(); panel.hidden = false; }
