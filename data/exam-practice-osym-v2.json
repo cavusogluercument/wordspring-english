@@ -1984,5 +1984,226 @@
     ],
     "answer": "IV",
     "explanation": "IV daktilo tarihiyle ilgilidir; diğer cümleler kentsel ağaçların serinletici etkisini anlatır."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-urban",
+    "blank": 1,
+    "word": "Urban green spaces can moderate local temperatures through shade and evapotranspiration. Yet their cooling effects are uneven: a small park surrounded by tall buildings may behave differently from a large wooded area. Researchers therefore caution against using the total area of greenery as the sole indicator of cooling potential. The arrangement of vegetation, local wind patterns and access to water also matter. In water-scarce regions, planners must balance cooling benefits against irrigation needs.\n\nWhat is the main point of the passage?",
+    "options": [
+      "Cooling benefits depend on several factors beyond the amount of greenery.",
+      "Urban parks cool all neighborhoods equally.",
+      "Irrigation is unnecessary in dry regions.",
+      "Tall buildings always eliminate cooling.",
+      "Green spaces should be measured only by size."
+    ],
+    "answer": "Cooling benefits depend on several factors beyond the amount of greenery.",
+    "explanation": "Metnin ana düşüncesi yeşil alan miktarı dışında birçok etkenin önemli olmasıdır."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-urban",
+    "blank": 2,
+    "word": "Urban green spaces can moderate local temperatures through shade and evapotranspiration. Yet their cooling effects are uneven: a small park surrounded by tall buildings may behave differently from a large wooded area. Researchers therefore caution against using the total area of greenery as the sole indicator of cooling potential. The arrangement of vegetation, local wind patterns and access to water also matter. In water-scarce regions, planners must balance cooling benefits against irrigation needs.\n\nWhy do researchers caution against relying on total green area alone?",
+    "options": [
+      "It overlooks differences in vegetation arrangement and local conditions.",
+      "It measures irrigation costs directly.",
+      "It accounts for every local wind pattern.",
+      "It always underestimates park size.",
+      "It excludes all wooded areas."
+    ],
+    "answer": "It overlooks differences in vegetation arrangement and local conditions.",
+    "explanation": "Alan ölçümü yerleşim ve yerel koşulları tek başına yansıtmaz."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-urban",
+    "blank": 3,
+    "word": "Urban green spaces can moderate local temperatures through shade and evapotranspiration. Yet their cooling effects are uneven: a small park surrounded by tall buildings may behave differently from a large wooded area. Researchers therefore caution against using the total area of greenery as the sole indicator of cooling potential. The arrangement of vegetation, local wind patterns and access to water also matter. In water-scarce regions, planners must balance cooling benefits against irrigation needs.\n\nWhat trade-off is mentioned for water-scarce regions?",
+    "options": [
+      "Cooling benefits versus irrigation requirements.",
+      "Building height versus population growth.",
+      "Wind speed versus traffic density.",
+      "Park size versus historical value.",
+      "Shade versus road construction."
+    ],
+    "answer": "Cooling benefits versus irrigation requirements.",
+    "explanation": "Son cümlede soğutma yararı ile sulama gereksinimi dengelenir."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-urban",
+    "blank": 4,
+    "word": "Urban green spaces can moderate local temperatures through shade and evapotranspiration. Yet their cooling effects are uneven: a small park surrounded by tall buildings may behave differently from a large wooded area. Researchers therefore caution against using the total area of greenery as the sole indicator of cooling potential. The arrangement of vegetation, local wind patterns and access to water also matter. In water-scarce regions, planners must balance cooling benefits against irrigation needs.\n\nThe word 'moderate' is closest in meaning to _____.",
+    "options": [
+      "reduce the severity of",
+      "measure precisely",
+      "eliminate entirely",
+      "increase sharply",
+      "predict remotely"
+    ],
+    "answer": "reduce the severity of",
+    "explanation": "Moderate burada sıcaklık etkisini hafifletmek anlamındadır."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-archives",
+    "blank": 1,
+    "word": "Digitizing historical records can make them accessible to researchers who cannot visit an archive. However, digital copies do not necessarily preserve every feature of the original document. Handwritten annotations, paper texture and the arrangement of pages may provide evidence that is difficult to capture in a scan. Moreover, digital files require ongoing maintenance as storage formats and software change. Consequently, many archivists view digitization as a complement to physical preservation rather than a substitute for it.\n\nWhich statement best summarizes the passage?",
+    "options": [
+      "Digitization improves access but does not remove the need for physical preservation.",
+      "Digitization preserves every physical feature.",
+      "Physical archives are no longer useful.",
+      "Digital files require no maintenance.",
+      "Researchers should never use digital copies."
+    ],
+    "answer": "Digitization improves access but does not remove the need for physical preservation.",
+    "explanation": "Ana fikir dijitalleştirmenin fiziksel korumayı tamamlamasıdır."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-archives",
+    "blank": 2,
+    "word": "Digitizing historical records can make them accessible to researchers who cannot visit an archive. However, digital copies do not necessarily preserve every feature of the original document. Handwritten annotations, paper texture and the arrangement of pages may provide evidence that is difficult to capture in a scan. Moreover, digital files require ongoing maintenance as storage formats and software change. Consequently, many archivists view digitization as a complement to physical preservation rather than a substitute for it.\n\nWhich feature is mentioned as potentially difficult to capture digitally?",
+    "options": [
+      "Paper texture.",
+      "The archive's opening hours.",
+      "The researcher's nationality.",
+      "The file name.",
+      "The publication date of software."
+    ],
+    "answer": "Paper texture.",
+    "explanation": "Paper texture doğrudan metinde geçer."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-archives",
+    "blank": 3,
+    "word": "Digitizing historical records can make them accessible to researchers who cannot visit an archive. However, digital copies do not necessarily preserve every feature of the original document. Handwritten annotations, paper texture and the arrangement of pages may provide evidence that is difficult to capture in a scan. Moreover, digital files require ongoing maintenance as storage formats and software change. Consequently, many archivists view digitization as a complement to physical preservation rather than a substitute for it.\n\nWhy do digital files require ongoing maintenance?",
+    "options": [
+      "Storage formats and software may change.",
+      "Paper becomes heavier over time.",
+      "Researchers cannot read handwritten notes.",
+      "Archives always lack scanners.",
+      "Physical records are automatically destroyed."
+    ],
+    "answer": "Storage formats and software may change.",
+    "explanation": "Depolama biçimleri ve yazılımlar değişebilir."
+  },
+  {
+    "field": "YDS",
+    "category": "Okuduğunu anlama",
+    "level": "B2",
+    "group": "reading-osym-yds-archives",
+    "blank": 4,
+    "word": "Digitizing historical records can make them accessible to researchers who cannot visit an archive. However, digital copies do not necessarily preserve every feature of the original document. Handwritten annotations, paper texture and the arrangement of pages may provide evidence that is difficult to capture in a scan. Moreover, digital files require ongoing maintenance as storage formats and software change. Consequently, many archivists view digitization as a complement to physical preservation rather than a substitute for it.\n\nThe word 'substitute' is closest in meaning to _____.",
+    "options": [
+      "replacement",
+      "restriction",
+      "illustration",
+      "measurement",
+      "agreement"
+    ],
+    "answer": "replacement",
+    "explanation": "Substitute: yerine geçen şey."
+  },
+  {
+    "field": "YDS",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-yds-models",
+    "blank": 1,
+    "word": "Scientific models are simplified representations of complex systems. Their usefulness depends not on reproducing every detail, (1) _____ on capturing the relationships relevant to a particular question. A model may perform well under conditions (2) _____ it was developed, yet fail when applied elsewhere. Researchers should therefore (3) _____ its assumptions and test its predictions against independent observations. (4) _____ discrepancies emerge, the model may need revision. This process enables scientific explanations to become more (5) _____ over time.\n\n(1) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "but",
+      "nor",
+      "so",
+      "or",
+      "because"
+    ],
+    "answer": "but",
+    "explanation": "Not ... but ... karşıtlığı."
+  },
+  {
+    "field": "YDS",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-yds-models",
+    "blank": 2,
+    "word": "Scientific models are simplified representations of complex systems. Their usefulness depends not on reproducing every detail, (1) _____ on capturing the relationships relevant to a particular question. A model may perform well under conditions (2) _____ it was developed, yet fail when applied elsewhere. Researchers should therefore (3) _____ its assumptions and test its predictions against independent observations. (4) _____ discrepancies emerge, the model may need revision. This process enables scientific explanations to become more (5) _____ over time.\n\n(2) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "under which",
+      "whose",
+      "what",
+      "whom",
+      "whereby"
+    ],
+    "answer": "under which",
+    "explanation": "Under conditions under which: geliştirildiği koşullar altında."
+  },
+  {
+    "field": "YDS",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-yds-models",
+    "blank": 3,
+    "word": "Scientific models are simplified representations of complex systems. Their usefulness depends not on reproducing every detail, (1) _____ on capturing the relationships relevant to a particular question. A model may perform well under conditions (2) _____ it was developed, yet fail when applied elsewhere. Researchers should therefore (3) _____ its assumptions and test its predictions against independent observations. (4) _____ discrepancies emerge, the model may need revision. This process enables scientific explanations to become more (5) _____ over time.\n\n(3) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "examine",
+      "examination",
+      "examined",
+      "examining",
+      "examines"
+    ],
+    "answer": "examine",
+    "explanation": "Should sonrası yalın fiil."
+  },
+  {
+    "field": "YDS",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-yds-models",
+    "blank": 4,
+    "word": "Scientific models are simplified representations of complex systems. Their usefulness depends not on reproducing every detail, (1) _____ on capturing the relationships relevant to a particular question. A model may perform well under conditions (2) _____ it was developed, yet fail when applied elsewhere. Researchers should therefore (3) _____ its assumptions and test its predictions against independent observations. (4) _____ discrepancies emerge, the model may need revision. This process enables scientific explanations to become more (5) _____ over time.\n\n(4) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "If",
+      "Despite",
+      "Unless",
+      "Although",
+      "Whereas"
+    ],
+    "answer": "If",
+    "explanation": "If koşul bildirir."
+  },
+  {
+    "field": "YDS",
+    "category": "Cloze test",
+    "level": "B2",
+    "group": "cloze-yds-models",
+    "blank": 5,
+    "word": "Scientific models are simplified representations of complex systems. Their usefulness depends not on reproducing every detail, (1) _____ on capturing the relationships relevant to a particular question. A model may perform well under conditions (2) _____ it was developed, yet fail when applied elsewhere. Researchers should therefore (3) _____ its assumptions and test its predictions against independent observations. (4) _____ discrepancies emerge, the model may need revision. This process enables scientific explanations to become more (5) _____ over time.\n\n(5) numaralı boşluğu tamamlayınız.",
+    "options": [
+      "reliable",
+      "reliably",
+      "reliability",
+      "rely",
+      "reliance"
+    ],
+    "answer": "reliable",
+    "explanation": "Become sonrası sıfat gerekir."
   }
 ]
