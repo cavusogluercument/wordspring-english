@@ -251,3 +251,6 @@ Yerel Android konuşma tanıma ekranı konuşma koçuna bağlandı. cc3dfff kayn
 4000 kelime ortak telaffuz fonksiyonu için en-US/en-GB ve dört hız seçeneği, ses deneme ekranı. İngiliz aksanı cihazdaki ses paketine bağlıdır. Önceki mobil görsel denetim 51792816101 başarılı.
 
 4000 kelime ünitelerinde ardışık dinleme, 1–3 tekrar, 1,5/3/5 saniye ara ve durdurma eklendi. Zamanlayıcı tabanlı oynatma; gerçek ses bitişi cihazda doğrulanmalıdır.
+
+### Akıllı ünite dinleme
+Gerçek ses bitişi bildirimi, duraklatma (kelime başından devam), önceki/sonraki, döngü, ilerleme, rastgele sıra, öğrenilmemiş kelime filtresi ve örnek cümle seslendirme. Fiziksel cihaz doğrulaması bekleniyor.
