@@ -363,3 +363,5 @@ Aşama 101: YDS alanına 12 özgün soru eklendi. YDS havuzu 41/80, pilot banka 
 Aşama 101 devamı: iki özgün okuma metni (8 soru) ve bir 5 boşluklu cloze metni eklendi. YDS 54/80, pilot banka 141 soru. Yapısal kontrol başarılı; CI ve dilsel inceleme bekleniyor.
 
 Aşama 101.3: YDS havuzu 80 özgün soruya ulaştı (180 dakika); pilot banka 167 soru. Dağılım resmi ÖSYM sınavıyla birebir aynı değildir. Yapısal kontrol başarılı, yeni CI ve uzman incelemesi bekleniyor.
+
+Aşama 102: YÖKDİL Fen havuzuna 12 özgün soru eklendi. Fen 41/80, YDS 80/80, pilot banka 179 soru. Yapısal kontrol başarılı; CI ve uzman incelemesi bekleniyor.
