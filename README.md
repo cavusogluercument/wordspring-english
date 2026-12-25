@@ -212,3 +212,6 @@ The [Visual module audit workflow](https://github.com/cavusogluercument/wordspri
 - Telefonda alt gezinme çubuğu ve her ekranda tek soru gösteren deneme görünümü.
 - YDS modu: `data/yds-set1.js` içinde YDS dağılımında 80 özgün soru (aynı uyarılar geçerli).
 - Pomodoro: 25/5/15 dakika (ayarlanabilir), sayfa yenilense de süren zamanlayıcı.
+
+### Adaptif çalışma planı
+Son 7 günlük başarı ve en az 20 işlem üzerinden kural tabanlı süre önerisi; yanlış kelimeler öncelik listesinde gösterilir. Sınav puanı tahmini değildir.
