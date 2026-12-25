@@ -457,3 +457,6 @@ Commit `0aee042` üzerinde [V2 testleri](https://github.com/cavusogluercument/wo
 
 ### Focus Studio — Motivasyon kütüphanesi
 16 kayıt: 12 özgün çift dilli mesaj ve 4 kaynak bağlantılı tarihî söz (Erbakan 1, Atatürk 2, Mehmet Âkif 1). Erbakan kaydı ikincil atıf olarak etiketlenir; birincil kayıt doğrulanmamıştır. Pomodoro günlük söz, yeni söz ve kaynak bağlantısı sunar. İngilizce çeviriler WordSpring çevirisidir. Hedef 300 kayıt; favoriler, odak sesleri, CI ve cihaz doğrulaması bekleniyor. Kaynak 2452189, arayüz d9ee4bc.
+
+### Focus Studio — Odak sesleri
+Web Audio ile yerel üretilen White, yaklaşık Pink, Brown, yağmur ve dalga benzeri sesler; sessiz mod, ses seviyesi, ön dinleme ve yerel tercihler eklendi. Odak başlatma/duraklatma/atlama/sıfırlama/bitiş ile ses yaşam döngüsü bağlandı. Sesler gerçek doğa kaydı değildir; Lo-Fi, arka planda ekran kapalı oynatma ve gerçek cihaz ses doğrulaması bekliyor. Kaynak 19262ae, Pomodoro 34291cf. PWA cache güncellendi; CI bekleniyor.
