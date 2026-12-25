@@ -218,3 +218,5 @@ Son 7 günlük başarı ve en az 20 işlem üzerinden kural tabanlı süre öner
 
 ### Deneme sınavları 2.0
 80 soru ve 180 dakika destekleyen motor; mevcut akademik paketlerden 20 soruya kadar kelime mini denemeleri, süre, sonuç ve yerel geçmiş kaydı. Tam kapsamlı sınav bankası henüz hazır değildir.
+
+Karma akademik mini deneme: 10 özgün soru, 6 kategori, açıklamalı cevaplar ve kategori sonuçları. Resmi sınav soruları değildir.
