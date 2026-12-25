@@ -371,3 +371,5 @@ Aşama 102.2: Fen alanına üç okuma metni (9 soru) ve iki cloze metni (10 soru
 Aşama 102.3: Fen havuzu 80 özgün soruya, pilot banka 218 soruya ulaştı. YDS ve Fen tam uzunlukta; dağılımlar resmi ÖSYM ile birebir değildir. Yapısal kontrol başarılı, CI ve uzman incelemesi bekleniyor.
 
 Aşama 103: Sağlık alanına 15 özgün soru eklendi. Sağlık 44/80, pilot banka 233 soru. Yapısal kontrol başarılı; CI ve uzman incelemesi bekleniyor.
+
+Aşama 103.2: Sağlık alanına dört okuma metni (12 soru) ve iki cloze metni (10 soru) eklendi. Sağlık 66/80, pilot banka 255 soru. Yapısal kontrol başarılı; CI ve uzman incelemesi bekleniyor.
