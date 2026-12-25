@@ -29,3 +29,5 @@ const analysis=require("../learning-exam-analysis-v2.js");const report=analysis.
  const quiz=require("../learning-context-quiz-v2.js");
  for(const mode of ["cloze","collocation"]){const qs=quiz.questions(context,mode,()=>0.5);a.ok(qs.some(q=>q.word==="draw an inference"),mode);}
  console.log("Stage 105.6 regression checks passed");
+
+const trend=analysis.trend([{label:"Fen",score:60},{label:"YDS",score:99},{label:"Fen",score:80}],"Fen");a.deepEqual(trend,{count:2,scores:[60,80],latest:80,best:80,average:70,change:20});a.equal(analysis.trend([],"Fen").latest,null);a.deepEqual(analysis.targets({score:60,correct:48,wrong:32,blank:0}).map(x=>[x.target,x.fullExamTarget,x.needed]),[[70,56,8],[80,64,16],[90,72,24]]);console.log("Stage 106.1 trends passed");
