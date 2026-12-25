@@ -4,10 +4,23 @@
 
 Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / YÖKDİL hazırlık uygulaması.
 
-**WordSpring 2.0 — geliştirme sürümü** | Önceki temel sürüm: v0.97
+**WordSpring 2.0 — Beta geliştirme sürümü** | Dal: `feature/wordspring-v2` | Kararlı v2.0.0 henüz yayımlanmadı.
 
 [![Learning engine](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml)
 [![Android APK](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml)
+
+## Güncel V2 durumu — Aşama 105.3
+
+| Gösterge | Durum |
+| --- | --- |
+| YDS / Fen / Sağlık / Sosyal pilot denemeleri | 80 / 80 / 80 / 80; toplam 320 |
+| Akademik kelime havuzu | 1.018 benzersiz kayıt (önceki kaynak sayımı) |
+| Gramer | 100 soru |
+| Akademik okuma | 18 metin, 51 soru |
+| Aşama 105 bağlam zenginleştirmesi | 42 yeni kayıt, 7 karşıtlık ve 19 yakın anlam/açıklayıcı karşılık |
+| Yayın | Beta; güncel CI, cihaz testi ve imzalı AAB bekliyor |
+
+Sonraki adımlar: kelime aileleri, akademik kalıplar, entegrasyon testleri, sınav analizi, görsel hafıza, ses, APK ve kararlı yayın. Aşağıdaki eski aşama notları tarihsel kayıttır; güncel kapsam için bu tabloyu kullanın.
 
 ## WordSpring 2.0 yenilikleri
 
@@ -18,16 +31,16 @@ Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / Y
 | Akıllı Sözlük | İngilizce/Türkçe arama, kategori ve mevcut CEFR filtreleri, yerel favoriler, telaffuz |
 | Kelime Akademisi | Birleştirilmiş katalog, 10 kelimelik seviyeler, üç ayrı günde doğru cevapla öğrenme |
 | Kelime Testleri | Çoktan seçmeli test, eşleştirme, yanlışlar defteri |
-| Akademik paketler | YDS, Fen, Sağlık ve Sosyal alanlarında 30'ar kayıt; toplam 120 kayıt |
+| Akademik paketler | YDS, Fen, Sağlık ve Sosyal alanlarında toplam 1.018 benzersiz akademik kelime/kalıp |
 | Bağlam testleri | Cümle tamamlama, yakın/zıt anlam ve kelime öbeği; 10 soruya kadar, açıklamalı geri bildirim |
-| Akademik bağlam | 18 çift dilli örnek, kelime öbekleri ve uygun yakın anlamlar |
-| Hafıza hikâyeleri | 12 özgün hikâye, örnekler ve kelime ilişkileri |
+| Akademik bağlam | Çift dilli örnekler, kelime öbekleri ve uygun yakın/karşıt anlamlar; aşama 105 zenginleştirmesi |
+| Hafıza hikâyeleri | 76 hikâye kaydı hedefi (36 önceki + 40 yeni aday); emoji çağrışımları, örnekler ve kelime ilişkileri |
 | Performans | 7/30 günlük geçmiş, XP, seri, başarı oranı ve tekrar önerileri |
 | Mobil | Alt hızlı navigasyon, dokunma hedefleri ve güvenli ekran alanı |
 | PWA | Manifest, service worker, temel kaynak önbelleği |
 | Android | Capacitor 7, Java 21, API 35, otomatik debug APK üretimi |
 
-120 akademik kayıt genel katalogla örtüşebilir; 6.000 benzersiz kelime ve 600 seviye geliştirme hedefidir, tamamlanmış kapsam değildir.
+Akademik kayıtlar genel katalogla örtüşebilir; 6.000 benzersiz kelime ve 600 seviye geliştirme hedefidir, tamamlanmış kapsam değildir.
 
 ## Android APK
 
@@ -102,7 +115,7 @@ node tests/smoke.cjs
 | Listening & Pronunciation Academy | A1–C2 dinleme metinleri, tarayıcı seslendirmesi, hız ayarı, dictation alanı, metin/çeviri açma ve yaklaşık kelime eşleşmesi kontrolü |
 | Speaking & Pronunciation Coach | A1–C1 rol yapma senaryoları, doktor-hasta diyalogları, konuşma kalıpları, isteğe bağlı tarayıcı mikrofon tanıma ve yazılı pratik |
 | Paragraph Academy | Paragraf tamamlama, ana fikir ve paragraf bütünlüğü odaklı özgün alıştırmalar |
-| YDS / YÖKDİL | 200 merkezi özgün soru, ek akademi alıştırmaları |
+| YDS / YÖKDİL | V2 pilot bankasında dört alanda 80’er özgün soru (320 toplam); eski bankalar ayrıca korunur |
 | Deneme | 20/40/80 karma soru; 80 soruluk eğitim profili, 180 dakika |
 | Reading / Listening | Seviye bazlı özgün metinler, tarayıcı seslendirmesi |
 | Writing / Speaking | Yazma görevleri, yerel taslaklar, desteklenen tarayıcılarda konuşma tanıma |
@@ -387,3 +400,6 @@ Aşama 105.1: Mevcut akademik paketlerdeki 20 terim (10 Sosyal, 10 Sağlık) iç
 Aşama 105.2: 11 YDS ve 11 Fen terimine yeni bağlam kaydı eklendi (22 toplam; 105.1 ile 42 yeni kayıt). Önceden mevcut bağlamlar atlandı. İngilizce örnek, Türkçe çeviri, akademik kalıp ve uygun yakın anlam içerir. Kaynak commit: b96b96c. CI ve dilsel/arayüz incelemesi bekleniyor.
 
 Aşama 105.3: Mevcut bağlam kayıtlarına 7 yeni karşıtlık ilişkisi eklendi; mevcut eş anlamlar ve karşıtlıklar korundu. Bazıları bağlamsal karşıtlıktır, mutlak sözlük antonimi değildir. Kaynak commit: 6182f85. CI ve dilsel inceleme bekleniyor; daha geniş eş anlam kapsamı sonraki içerik çalışmalarında geliştirilebilir.
+
+
+Aşama 105.3 devamı: 19 mevcut bağlam kaydına yakın anlam veya açıklayıcı İngilizce karşılık eklendi; önceki kayıtlar korundu. Kaynak commit: 34889fc. README üst özeti V2 kapsamına göre güncellendi. CI ve bağımsız dilsel inceleme bekleniyor.
