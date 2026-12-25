@@ -246,3 +246,6 @@ Android yerel TextToSpeech köprüsü, Web Speech API kullanan modüllere uyumlu
 
 ### Android konuşma tanıma
 Yerel Android konuşma tanıma ekranı konuşma koçuna bağlandı. cc3dfff kaynaklı Android, smoke ve öğrenme motoru derlemeleri başarılı. Fiziksel cihaz testi bekliyor. Görsel denetimde modül başına 5 saniye etkileşim zaman aşımı uygulanır.
+
+### Ses ayarları
+4000 kelime ortak telaffuz fonksiyonu için en-US/en-GB ve dört hız seçeneği, ses deneme ekranı. İngiliz aksanı cihazdaki ses paketine bağlıdır. Önceki mobil görsel denetim 51792816101 başarılı.
