@@ -4885,5 +4885,170 @@
     ],
     "answer": "whenever",
     "explanation": "Whenever: her gerçekleştiğinde; arazi kullanımı değiştiğinde güncelleme gerekir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "The historian sought to _____ the authenticity of the manuscript by comparing its handwriting with that of dated documents.",
+    "options": [
+      "establish",
+      "allocate",
+      "suspend",
+      "diminish",
+      "inherit"
+    ],
+    "answer": "establish",
+    "explanation": "Establish authenticity: özgünlüğü doğrulamak/belirlemek."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "A sudden increase in housing costs may _____ existing inequalities by forcing low-income residents to relocate.",
+    "options": [
+      "alleviate",
+      "reconcile",
+      "conceal",
+      "offset",
+      "exacerbate"
+    ],
+    "answer": "exacerbate",
+    "explanation": "Exacerbate eşitsizlikleri daha da kötüleştirmek anlamındadır."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "If the archival records had been preserved, historians _____ the origins of the dispute more accurately today.",
+    "options": [
+      "had reconstructed",
+      "must have reconstructed",
+      "are reconstructing",
+      "could reconstruct",
+      "will reconstruct"
+    ],
+    "answer": "could reconstruct",
+    "explanation": "Geçmişte gerçekleşmeyen koşulun bugünkü sonucu: mixed conditional, could + V1."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Gramer",
+    "level": "B2",
+    "word": "The extent _____ local communities participate in planning varies considerably across regions.",
+    "options": [
+      "of whose",
+      "at what",
+      "to which",
+      "by whom",
+      "from where"
+    ],
+    "answer": "to which",
+    "explanation": "The extent to which: ne ölçüde."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Although the interviews yielded detailed accounts of individual experiences, _____.",
+    "options": [
+      "the interviews provided no information about individual experiences",
+      "the small sample limited the generalizability of the findings",
+      "the researchers therefore interviewed every resident in the country",
+      "individual accounts necessarily represented the entire population",
+      "the sample size was irrelevant to all conclusions"
+    ],
+    "answer": "the small sample limited the generalizability of the findings",
+    "explanation": "Although karşıtlık kurar; ayrıntılı veri elde edilse de küçük örneklem genellenebilirliği sınırlar."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Cümle tamamlama",
+    "level": "B2",
+    "word": "Because historical maps reflect the priorities of their creators, _____.",
+    "options": [
+      "researchers should consider the context in which they were produced",
+      "they are always neutral representations of territory",
+      "their interpretation requires no contextual knowledge",
+      "all maps must depict identical boundaries",
+      "their creators' intentions are necessarily irrelevant"
+    ],
+    "answer": "researchers should consider the context in which they were produced",
+    "explanation": "Because neden-sonuç ilişkisi kurar; haritanın üretildiği bağlam değerlendirilmelidir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Çeviri EN-TR",
+    "level": "B2",
+    "word": "Social mobility depends not only on individual effort but also on access to educational opportunities.",
+    "options": [
+      "Toplumsal hareketlilik eğitim fırsatlarından bağımsız olarak yalnızca bireysel çabaya bağlıdır.",
+      "Eğitim fırsatlarına erişim toplumsal hareketliliği her zaman engeller.",
+      "Bireysel çaba eğitim fırsatlarına erişimin tek sonucudur.",
+      "Toplumsal hareketlilik bireysel çabadan çok eğitim fırsatlarını azaltır.",
+      "Toplumsal hareketlilik yalnızca bireysel çabaya değil, eğitim fırsatlarına erişime de bağlıdır."
+    ],
+    "answer": "Toplumsal hareketlilik yalnızca bireysel çabaya değil, eğitim fırsatlarına erişime de bağlıdır.",
+    "explanation": "Not only ... but also: yalnızca ... değil, aynı zamanda ... da."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Çeviri TR-EN",
+    "level": "B2",
+    "word": "Kültürel uygulamalar, topluluklar yeni koşullara uyum sağladıkça değişebilir.",
+    "options": [
+      "Communities must abandon cultural practices before conditions change.",
+      "Cultural practices remain unchanged whenever communities adapt.",
+      "New conditions may disappear as communities preserve their practices.",
+      "Cultural practices may change as communities adapt to new conditions.",
+      "Cultural practices prevent communities from adapting to new conditions."
+    ],
+    "answer": "Cultural practices may change as communities adapt to new conditions.",
+    "explanation": "May change olasılık, as ise eş zamanlı değişim bildirir."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Paragraf tamamlama",
+    "level": "B2",
+    "word": "Researchers studying migration often distinguish between reasons for leaving a place and reasons for choosing a particular destination. Employment opportunities, for example, may attract migrants to a city. _____. Both types of factors can influence the same decision.",
+    "options": [
+      "Political instability cannot affect migration",
+      "All migrants choose destinations at random",
+      "In contrast, political instability may encourage people to leave their place of origin",
+      "Employment opportunities are unrelated to destination choices",
+      "Migration decisions always have a single cause"
+    ],
+    "answer": "In contrast, political instability may encourage people to leave their place of origin",
+    "explanation": "Both types ifadesi çekici ve itici faktörlere gönderme yapar."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Anlam bütünlüğü",
+    "level": "B2",
+    "word": "(I) Oral history interviews can preserve experiences absent from official archives. (II) Interviewers must consider how memory changes over time. (III) Comparing accounts with other evidence may improve interpretation. (IV) Photosynthesis converts light energy into chemical energy. (V) Such comparisons do not diminish the value of personal testimony. Anlam bütünlüğünü bozan cümleyi seçiniz.",
+    "options": [
+      "V",
+      "IV",
+      "I",
+      "II",
+      "III"
+    ],
+    "answer": "IV",
+    "explanation": "IV fotosentezle ilgilidir; diğer cümleler sözlü tarih yöntemini anlatır."
+  },
+  {
+    "field": "Sosyal",
+    "category": "Kelime",
+    "level": "B2",
+    "word": "To avoid drawing conclusions from an unrepresentative sample, researchers should carefully consider potential sources of selection _____.",
+    "options": [
+      "bias",
+      "consent",
+      "revenue",
+      "heritage",
+      "jurisdiction"
+    ],
+    "answer": "bias",
+    "explanation": "Selection bias: seçim yanlılığı; örneklemin temsil gücünü etkiler."
   }
 ]
