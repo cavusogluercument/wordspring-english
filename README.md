@@ -258,3 +258,6 @@ Gerçek ses bitişi bildirimi, duraklatma (kelime başından devam), önceki/son
 Kişisel koleksiyonlarda sesli çalışma: kayıtlı aksan/hız, otomatik ilerleme, duraklatma, sonraki kelime ve başa dönme. Modülden çıkışta ses iptal edilir.
 
 Kişisel koleksiyonlarda isteğe bağlı İngilizce kelime + Türkçe anlam seslendirmesi. Türkçe ses paketi yoksa İngilizce çalışma devam eder.
+
+### Dinleme ve Dikte 2.0
+10 kelimelik sesli yazım testi, hız seçimi, kayıtlı aksan, yanlış kelimelerin tekrar edilmesi ve performans kaydı.
