@@ -52,3 +52,14 @@ const visualUi=fs.readFileSync("learning-ui-v2.js","utf8");for(const w of ["conv
 {const source=require("node:fs").readFileSync("learning-ui-v2.js","utf8");for(const token of ["function openMatch()","round%2","controls.forEach(b=>b.disabled=true)","x.word!==q.word","slice(0,10)","q.translation"])require("node:assert/strict").ok(source.includes(token),token);}
 
 {const source=require("node:fs").readFileSync("learning-ui-v2.js","utf8");for(const token of ["ws-visual-memory-v2","function memoryHistory()","function recordMemory(score,total)","slice(-100)","recordMemory(score,queue.length)","function memoryHome()","Kelime aileleri ve sözlük"])require("node:assert/strict").ok(source.includes(token),token);}
+
+ // Stage 107.6: execute actual memory UI in an isolated minimal DOM.
+ {const vm=require("node:vm"),assert=require("node:assert/strict");
+ class El{constructor(tag){this.tag=tag;this.children=[];this.style={};this.classList={add(){},remove(){}};this.textContent="";}append(n){this.children.push(n);}replaceChildren(){this.children=[];}setAttribute(){}querySelectorAll(tag){return this.children.filter(x=>x.tag===tag);}click(){if(!this.disabled)this.onclick?.();}}
+ const nav=new El("nav"),root=new El("main"),title=new El("h1"),store=new Map();
+ const walk=n=>[n,...n.children.flatMap(walk)],find=(n,t)=>walk(n).find(x=>x.textContent===t);
+ const win={WordSpringLearningV2:{},WordSpringCatalogV2:{build:()=>[]},WordSpringMemoryStoriesV2:stories};
+ vm.runInNewContext(fs.readFileSync("learning-ui-v2.js","utf8"),{window:win,document:{getElementById:id=>({nav,content:root,title})[id],createElement:t=>new El(t)},localStorage:{getItem:k=>store.get(k),setItem:(k,v)=>store.set(k,v)}});
+ find(nav,"Görsel Hafıza Merkezi").click();find(root,"Eşleştirme oyununa başla").click();
+ for(let i=0;i<10;i++){const buttons=walk(root).filter(x=>x.tag==="button"&&x.textContent!=="Çıkış");assert.ok(buttons.length>=2);buttons[0].click();assert.ok(buttons.every(b=>b.disabled));find(root,"Sonraki").click();}
+ const saved=JSON.parse(store.get("ws-visual-memory-v2"));assert.equal(saved.length,1);assert.equal(saved[0].total,10);assert.ok(saved[0].score>=0&&saved[0].score<=10);find(root,"Hafıza merkezine dön").click();assert.ok(walk(root).some(x=>x.textContent.includes("10 soru")));find(root,"Eşleştirme oyununa başla").click();find(root,"Çıkış").click();assert.equal(JSON.parse(store.get("ws-visual-memory-v2")).length,1);console.log("Stage 107.6 memory UI flow passed");}
