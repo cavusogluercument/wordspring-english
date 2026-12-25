@@ -278,3 +278,5 @@ Verified Android debug APK (37182b8): https://github.com/cavusogluercument/words
 Gradle build and artifact upload passed; physical device validation remains pending.
 
 Aşama 62: dört akademik pakete 60 aday terim daha eklendi. Paket içi tekrarlar elenir; 6000 benzersiz akademik kelime hedefi henüz tamamlanmadı.
+
+Aşama 63: akademik bağlam veri tabanı 18'den 42 kayda genişletildi; 24 örnek cümle, Türkçe çeviri ve kalıp, uygun eş ve zıt anlamlar eklendi.
