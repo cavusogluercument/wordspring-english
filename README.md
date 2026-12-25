@@ -425,3 +425,5 @@ Aşama 106.6: 106.1–106.5 learning engine (51823252063) ve smoke (51823252007)
 Aşama 107.1: convene, defer, confine, dysuria, correlation için beş yeni sembol destekli hafıza hikâyesi eklendi. Mevcut üç kayıt tekrar eklenmedi. Kaynak eee3aff, test 82a3d7f. Bunlar emoji/sembol ve metin kayıtlarıdır, özel çizim değildir. CI ve katalog üzerinden erişim doğrulaması bekliyor.
 
 Aşama 107.2: Beş kelime için özgün basit SVG çağrışım çizimleri Kelime Akademisi kartlarına eklendi. Çizimler ağ isteği gerektirmez; alternatif metin ve diğer kartlar için emoji yedeği bulunur. Kaynak 287693d, test 900558b. Tarayıcıda görünüm, CSP uyumluluğu, katalog erişimi ve CI henüz doğrulanmadı.
+
+Aşama 107.3: Akıllı Sözlük kelime aileleri için açılır, mobil uyumlu zihin haritası; türevlerin katalogda mevcut anlamları, ek bilgisi ve doğrudan arama bağlantıları eklendi. Katalogda bulunmayan türevlerin anlamı uydurulmaz. Kaynak ed93531, kaynak kontrol testi 8a7982c. CI ve gerçek tarayıcı doğrulaması bekliyor.
