@@ -335,3 +335,5 @@ Aşama 88: seçili soru kökleri ve anlam bütünlüğü çeldiricileri gözden 
 Aşama 89: 43 özgün kelime, gramer ve cümle tamamlama sorusu eklendi. Pilot banka 100 soruya ulaştı (YDS, Fen, Sağlık, Sosyal 25'er). Veri yapısı ve benzersiz soru kökleri yazım sırasında kontrol edildi; resmi sınav dağılımı veya psikometrik eşdeğerlik iddiası yoktur.
 
 Aşama 90: alan denemesi oluşturucu eklendi. Soru türlerine göre sıralama, metin gruplarını koruma, başlamadan önce dağılım/süre gösterimi ve yetersiz içerik uyarısı. Şu an alan başına 25 soru, 57 dakika; resmi 80 soru dağılımı henüz doğrulanmadı. Çevrimdışı v14, entegrasyon testleri eklendi; CI sonucu bekleniyor.
+
+Aşama 91: hedef puan (55–100), kategori doğruluğu, yanlış/boş sayısı, gereken ek doğru, 80 soru hedefi ve 30–120 dakikalık ağırlıklı çalışma önerisi sınav sonuçlarına eklendi. Hedef cihazda saklanır; kısa test puanı gerçek sınav tahmini değildir. Kural tabanlı analiz, çevrimdışı v15 ve testler eklendi; CI bekleniyor.
