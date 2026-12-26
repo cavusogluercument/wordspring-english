@@ -2,14 +2,14 @@
 "use strict";
 const e=window.WordSpringLearningV2,c=window.WordSpringCatalogV2,nav=document.getElementById("nav"),root=document.getElementById("content");
 if(!e||!c||!nav||!root)return;
-const levels=c.build(e,window.WordSpringOxfordTerms,window.WordSpringImportedTerms,...Object.values(window.WordSpringAcademicPacksV2||{}));
+let levels;function ensureLevels(){return levels??=e.levels(c.shared(window.WordSpringOxfordTerms,window.WordSpringImportedTerms,...Object.values(window.WordSpringAcademicPacksV2||{})),10);}
 const key="ws-learning-v2";let state={};try{state=JSON.parse(localStorage.getItem(key)||"{}")||{};}catch{}
 let level=0,index=0,revealed=false;
 const button=document.createElement("button");button.textContent="Kelime Akademisi 2.0";nav.append(button);
 function node(tag,text,parent){const n=document.createElement(tag);n.textContent=text;parent.append(n);return n;}
 function action(text,parent,fn){const b=node("button",text,parent);b.type="button";b.onclick=fn;return b;}
 function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch{node("p","İlerleme bu cihazda kaydedilemedi.",root);}}
-function render(){
+function render(){ensureLevels();
 root.replaceChildren();const panel=node("section","",root);panel.style.cssText="max-width:760px;margin:auto;padding:16px;display:grid;gap:16px";
 node("h2","Kelime Akademisi",panel);action("Görsel hafıza ve eşleştirme",panel,memoryHome);action("Akıllı sözlük",panel,()=>{const b=[...nav.querySelectorAll("button")].find(x=>x.textContent==="Akıllı Sözlük 2.0");if(b)b.click();else node("p","Sözlük şu anda erişilebilir değil.",panel);});const stats=window.WordSpringStatsV2;if(stats){const s=stats.summary();node("p","Bugün: "+s.today.attempts+"/"+s.goal+" · XP: "+s.totals.xp+" · Seri: "+s.streak+" gün",panel);node("p","Rozetler: "+(s.badges.join(", ")||"Henüz yok"),panel);const goal=node("select","",panel);goal.setAttribute("aria-label","Günlük hedef");for(const n of [10,20,30,50,100]){const o=node("option",n+" kelime işlemi/gün",goal);o.value=n;}goal.value=s.goal;goal.onchange=()=>{stats.setGoal(Number(goal.value));render();};}
 const all=levels.flat();const p=e.progress(all.map(w=>state[w.word]));node("p",p.mastered+" / "+p.total+" öğrenildi (%"+p.percent+")",panel);
