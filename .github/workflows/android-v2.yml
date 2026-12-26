@@ -47,7 +47,17 @@ jobs:
       - name: Initialize npm package if absent
         run: |
           if [ ! -f package.json ]; then npm init -y; fi
-      - run: npm install --no-save @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+      - name: Install audited Android dependencies
+        run: |
+          npm pkg set 'overrides.tar=8.0.2'
+          npm install --save-exact @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+          npm ls tar
+          npm audit --audit-level=high
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-build-dependency-lock
+          path: package-lock.json
+          if-no-files-found: error
       - run: node tests/integration-v2.cjs
       - run: node scripts/prepare-android-web.cjs
       - run: npx cap add android
