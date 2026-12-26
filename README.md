@@ -20,7 +20,7 @@ Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / Y
 | Aşama 105 bağlam zenginleştirmesi | 58 yeni bağlam (16 yeni akademik kalıp dahil), 7 karşıtlık, 19 yakın anlam/açıklayıcı karşılık ve 7 yeni kelime ailesi |
 | Yayın | Beta; görsel denetim, smoke ve öğrenme motoru testleri başarılı; cihaz testi ve imzalı AAB bekliyor |
 
-Sonraki adımlar: kelime aileleri, akademik kalıplar, entegrasyon testleri, sınav analizi, görsel hafıza, ses, APK ve kararlı yayın. Aşağıdaki eski aşama notları tarihsel kayıttır; güncel kapsam için bu tabloyu kullanın.
+Sonraki adımlar: üretilmiş mağaza görsellerini insan gözüyle inceleme, fiziksel cihazda ses/mikrofon ve çevrimdışı kullanım testi, mevcut upload anahtarıyla AAB imzalama, Play iç testi ve yayın kararı. Alttaki aşama kayıtları tarihsel ilerlemeyi gösterir; içlerindeki «CI bekleniyor» gibi ifadeler yazıldıkları tarihteki durumu anlatır.
 
 ## WordSpring 2.0 yenilikleri
 
@@ -38,7 +38,7 @@ Sonraki adımlar: kelime aileleri, akademik kalıplar, entegrasyon testleri, sı
 | Performans | 7/30 günlük geçmiş, XP, seri, başarı oranı ve tekrar önerileri |
 | Mobil | Alt hızlı navigasyon, dokunma hedefleri ve güvenli ekran alanı |
 | PWA | Manifest, service worker, temel kaynak önbelleği |
-| Android | Capacitor 7, Java 21, API 35, otomatik debug APK üretimi |
+| Android | Capacitor 7, Java 21, API 35; güncel debug APK ve imzasız release AAB derlemesi başarılı |
 
 Akademik kayıtlar genel katalogla örtüşebilir; 6.000 benzersiz kelime ve 600 seviye geliştirme hedefidir, tamamlanmış kapsam değildir.
 
@@ -51,17 +51,22 @@ Yerel Android derlemesi (Node 22, Java 21, Android SDK 35 gerekir):
 ```bash
 git clone -b feature/wordspring-v2 https://github.com/cavusogluercument/wordspring-english.git
 cd wordspring-english
-# package.json yoksa: npm init -y
-npm install --no-save @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+# CI ile aynı güvenlik güncellemesi ve Capacitor bağımlılıkları
+npm init -y
+npm pkg set 'overrides.tar=8.0.2'
+npm install --save-exact @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+npm audit --audit-level=high
 node scripts/prepare-android-web.cjs
 npx cap add android
 npx cap sync android
 node scripts/android-branding.cjs
+node scripts/android-audio.cjs
+node scripts/android-version.cjs
 cd android
-./gradlew assembleDebug
+./gradlew assembleDebug bundleRelease
 ```
 
-Windows'ta son komut gradlew.bat assembleDebug olarak çalıştırılabilir.
+Windows'ta son komut `gradlew.bat assembleDebug bundleRelease` olarak çalıştırılabilir. `assembleDebug` test APK'sı, `bundleRelease` imzasız AAB üretir; Play paketi için aşağıdaki imzalama adımı gerekir.
 
 ## Play yükleme paketi imzalama
 
@@ -113,7 +118,7 @@ node tests/learning-quiz-v2.cjs
 node tests/smoke.cjs
 ```
 
-Önceki CI çalıştırmalarında öğrenme motoru, smoke testleri ve Android debug derlemesi başarılıdır. Güncel commit sonuçları Actions üzerinden kontrol edilmelidir. V2 ilerleme kayıtları ayrı localStorage anahtarlarında tutulur; eski yedekleme modülü bunların tamamını kapsamayabilir. PWA ilk çevrimiçi yükleme ve HTTPS gerektirir; seslendirme cihaz desteğine bağlıdır.
+26 Aralık 2026 doğrulaması: [görsel modül denetimi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51882963718), [Android derlemesi ve entegrasyon testi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883174162), [öğrenme motoru](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883640415) ve [smoke testleri](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883640512) başarılıdır. Yeni kod commitleri için sonuçları Actions sekmesinden yeniden kontrol edin. V2 ilerleme kayıtları ayrı localStorage anahtarlarında tutulur; eski yedekleme modülü bunların tamamını kapsamayabilir. PWA ilk çevrimiçi yükleme ve HTTPS gerektirir; seslendirme cihaz desteğine bağlıdır.
 
 ## Önceki sürümden korunan modüller
 
@@ -172,7 +177,7 @@ GitHub Actions smoke ve Pages iş akışları depoda bulunur. Son iş akışı s
 
 ## Ekran görüntüleri
 
-[Modül tasarım önizlemesi](docs/screenshots/module-overview.svg) — vektörel önizleme, gerçek tarayıcı ekran görüntüsü değildir. Güncel modüllerin gerçek ekran görüntüleri henüz eklenmedi.
+[Modül tasarım önizlemesi](docs/screenshots/module-overview.svg) vektörel çizimdir. [Gerçek masaüstü ve mobil modül ekran görüntüleri](https://github.com/cavusogluercument/wordspring-english/actions/runs/51882963718/artifacts/17886771593) GitHub Actions ZIP arşivindedir; mağaza görselleri olarak kullanılmadan önce görsel inceleme gerekir.
 
 ## GitHub Pages
 
@@ -270,7 +275,7 @@ Fen, Sağlık ve Sosyal alanlarında 3 özgün B1–B2 metin, 6 açıklamalı so
 Çevrimdışı önbellek 41 yerel script ve 3 temel dosyayı kapsar. Entegrasyon testi script varlığı, JavaScript sözdizimi ve okuma/gramer soru bütünlüğünü denetler. Gerçek cihazda çevrimdışı çalışma henüz doğrulanmadı.
 
 ### Güncel Android beta adayı
-[APK ZIP](https://github.com/cavusogluercument/wordspring-english/actions/runs/51769952575/artifacts/17842750724) · [Sürüm notları](RELEASE_NOTES_V2.md). Kaynak: 3eff8f8; Android debug, smoke ve öğrenme motoru testleri başarılı. Fiziksel cihaz testi bekliyor.
+Tarihsel APK kaydı: kaynak `3eff8f8`. Güncel paket için üstteki **Android APK** bölümünü ve [sürüm notlarını](RELEASE_NOTES_V2.md) kullanın. Fiziksel cihaz testi bekliyor.
 
 ### Android ses düzeltmesi
 Android yerel TextToSpeech köprüsü, Web Speech API kullanan modüllere uyumluluk katmanı sağlar. İngilizce ses paketi gereklidir. Fiziksel cihazda ses ve mikrofon testi henüz yapılmadı.
