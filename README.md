@@ -63,6 +63,24 @@ cd android
 
 Windows'ta son komut gradlew.bat assembleDebug olarak çalıştırılabilir.
 
+## Play yükleme paketi imzalama
+
+Mevcut **Play upload keystore** dosyanızı güvenli bir yerde tutun. [Güncel Android çalıştırmasından](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883174162) `wordspring-android-unsigned-release-bundle` arşivini indirip içindeki AAB dosyasını çıkarın. JDK 21 ve `jarsigner` bulunan bilgisayarda:
+
+```bash
+export WS_UNSIGNED_AAB=/path/to/app-release.aab
+export WS_SIGNED_AAB=/path/to/wordspring-2.0.0-signed.aab
+export WS_KEYSTORE_PATH=/path/to/existing-upload-key.jks
+export WS_KEY_ALIAS=your-upload-alias
+read -rs -p 'Keystore parolası: ' WS_STORE_PASS; echo
+read -rs -p 'Anahtar parolası: ' WS_KEY_PASS; echo
+export WS_STORE_PASS WS_KEY_PASS
+bash scripts/sign-android-bundle.sh
+unset WS_STORE_PASS WS_KEY_PASS
+```
+
+Betik mevcut çıktı dosyasını ezmez; imzayı doğrular ve SHA-256 özetini verir. Anahtar veya parolaları depoya, GitHub Actions loglarına ya da sohbete yüklemeyin. Play Console üzerinde önce iç test ve cihaz doğrulaması yapın; imzalı AAB henüz üretilmiş değildir.
+
 ## Mimari
 
 ```mermaid
