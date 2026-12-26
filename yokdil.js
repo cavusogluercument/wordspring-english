@@ -154,7 +154,7 @@
   if (nav.prepend) nav.prepend(entry);
   const tabs = document.createElement('div');
   tabs.id = 'yk-tabs';
-  tabs.innerHTML = [['yokdil', '🎯', 'Hedef 70'], ['books', '📚', 'Dersler'], ['review', '↻', 'Tekrar'], ['dictionary', '🔎', 'Sözlük'], ['menu', '☰', 'Menü']]
+  tabs.innerHTML = [['home', '⌂', 'Ana sayfa'], ['books', '📚', 'Dersler'], ['yokdil', '🎯', 'Sınav'], ['review', '↻', 'Tekrar'], ['menu', '☰', 'Menü']]
     .map(t => '<button type="button" data-tab="' + t[0] + '"><i>' + t[1] + '</i>' + t[2] + '</button>').join('');
   document.body.appendChild(tabs);
   const mark = () => tabs.querySelectorAll?.('button').forEach(b => b.classList.toggle('on', b.dataset.tab === page));
