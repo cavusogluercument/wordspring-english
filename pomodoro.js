@@ -33,7 +33,7 @@
   style.textContent = '#pomo-chip{position:fixed;right:12px;bottom:14px;z-index:45;border:1px solid var(--mint);background:#0b1429;color:#fff;border-radius:30px;padding:10px 14px;min-height:44px;font-weight:800;cursor:pointer;box-shadow:0 4px 14px #0008}' +
     '#pomo-panel{position:fixed;right:12px;bottom:66px;z-index:46;width:min(310px,calc(100vw - 24px));background:#14223d;border:1px solid var(--line);border-radius:18px;padding:16px;text-align:center;box-shadow:0 8px 30px #000a}#pomo-panel[hidden]{display:none}' +
     '#pomo-time{font-size:54px;font-weight:850;font-variant-numeric:tabular-nums}#pomo-panel .btn{margin:4px}#pomo-panel label{display:inline-block;width:31%;font-size:12px;color:var(--muted)}#pomo-panel input{text-align:center}' +
-    '@media(max-width:850px){#pomo-chip{bottom:76px}#pomo-panel{bottom:128px}.main{padding-bottom:150px!important}}';
+    '@media(max-width:850px){#pomo-chip{bottom:calc(128px + env(safe-area-inset-bottom,0px))}#pomo-panel{bottom:calc(180px + env(safe-area-inset-bottom,0px))}.main{padding-bottom:180px!important}}';
   document.head.appendChild(style);
   const chip = document.createElement('button');
   chip.id = 'pomo-chip'; chip.type = 'button';
