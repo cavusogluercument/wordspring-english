@@ -8,6 +8,7 @@ on:
       - 'scripts/prepare-android-web.cjs'
       - 'scripts/android-branding.cjs'
       - 'scripts/android-audio.cjs'
+      - 'scripts/android-version.cjs'
       - 'audio-compat-v2.js'
       - 'index.html'
       - 'audio-settings-v2.js'
@@ -64,6 +65,7 @@ jobs:
       - run: npx cap sync android
       - run: node scripts/android-branding.cjs
       - run: node scripts/android-audio.cjs
+      - run: node scripts/android-version.cjs
       - run: chmod +x android/gradlew && cd android && ./gradlew assembleDebug
       - name: Inspect packaged Android metadata
         run: |
@@ -71,7 +73,7 @@ jobs:
           "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$APK" > android-badging.txt
           "$ANDROID_HOME/build-tools/35.0.0/aapt" dump permissions "$APK" > android-permissions.txt
           cat android-badging.txt android-permissions.txt
-          grep -F "package: name='com.wordspring.english'" android-badging.txt
+          grep -F "package: name='com.wordspring.english'" android-badging.txt | grep -F "versionCode='20000'" | grep -F "versionName='2.0.0'"
       - uses: actions/upload-artifact@v4
         with:
           name: android-package-metadata
