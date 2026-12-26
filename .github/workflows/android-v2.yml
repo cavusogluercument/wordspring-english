@@ -67,6 +67,13 @@ jobs:
       - run: node scripts/android-audio.cjs
       - run: node scripts/android-version.cjs
       - run: chmod +x android/gradlew && cd android && ./gradlew assembleDebug
+      - name: Build unsigned release bundle for validation
+        run: cd android && ./gradlew bundleRelease
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wordspring-android-unsigned-release-bundle
+          path: android/app/build/outputs/bundle/release/*.aab
+          if-no-files-found: error
       - name: Inspect packaged Android metadata
         run: |
           APK=android/app/build/outputs/apk/debug/app-debug.apk
