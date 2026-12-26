@@ -58,9 +58,9 @@ const visualUi=fs.readFileSync("learning-ui-v2.js","utf8");for(const w of ["conv
  class El{constructor(tag){this.tag=tag;this.children=[];this.style={};this.classList={add(){},remove(){}};this.textContent="";}append(n){this.children.push(n);}replaceChildren(){this.children=[];}setAttribute(){}querySelectorAll(tag){return this.children.filter(x=>x.tag===tag);}click(){if(!this.disabled)this.onclick?.();}}
  const nav=new El("nav"),root=new El("main"),title=new El("h1"),store=new Map();
  const walk=n=>[n,...n.children.flatMap(walk)],find=(n,t)=>walk(n).find(x=>x.textContent===t);
- const win={WordSpringLearningV2:{},WordSpringCatalogV2:{build:()=>[]},WordSpringMemoryStoriesV2:stories};
+ const win={WordSpringLearningV2:require("../learning-engine-v2.js"),WordSpringCatalogV2:require("../learning-catalog-v2.js"),WordSpringMemoryStoriesV2:stories};
  vm.runInNewContext(fs.readFileSync("learning-ui-v2.js","utf8"),{window:win,document:{getElementById:id=>({nav,content:root,title})[id],createElement:t=>new El(t)},localStorage:{getItem:k=>store.get(k),setItem:(k,v)=>store.set(k,v)}});
- find(nav,"Görsel Hafıza Merkezi").click();find(root,"Eşleştirme oyununa başla").click();
+ find(nav,"Kelime Akademisi 2.0").click();find(root,"Görsel hafıza ve eşleştirme").click();find(root,"Eşleştirme oyununa başla").click();
  for(let i=0;i<10;i++){const buttons=walk(root).filter(x=>x.tag==="button"&&x.textContent!=="Çıkış");assert.ok(buttons.length>=2);buttons[0].click();assert.ok(buttons.every(b=>b.disabled));find(root,"Sonraki").click();}
  const saved=JSON.parse(store.get("ws-visual-memory-v2"));assert.equal(saved.length,1);assert.equal(saved[0].total,10);assert.ok(saved[0].score>=0&&saved[0].score<=10);find(root,"Hafıza merkezine dön").click();assert.ok(walk(root).some(x=>x.textContent.includes("10 soru")));find(root,"Eşleştirme oyununa başla").click();find(root,"Çıkış").click();assert.equal(JSON.parse(store.get("ws-visual-memory-v2")).length,1);console.log("Stage 107.6 memory UI flow passed");}
 
