@@ -13,11 +13,11 @@
 
 | Çıktı | Doğrulama |
 | --- | --- |
-| [Debug APK](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883174162/artifacts/17886339062) | Android iş akışı başarılı; `com.wordspring.english`, sürüm `2.0.0` (`20000`), minSdk 23, targetSdk 35 |
-| [İmzasız AAB](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883174162/artifacts/17886273685) | Release bundle derlendi; Play'e yüklemeye hazır imzalı paket değildir |
-| [Masaüstü ve mobil ekran görüntüleri](https://github.com/cavusogluercument/wordspring-english/actions/runs/51882963718/artifacts/17886771593) | Görsel modül denetimi başarılı; tasarım ve mağaza görselleri insan gözüyle incelenmeli |
+| [Debug APK](https://github.com/cavusogluercument/wordspring-english/actions/runs/51884296564/artifacts/17887152768) | Android iş akışı başarılı; `com.wordspring.english`, sürüm `2.0.0` (`20000`), minSdk 23, targetSdk 35 |
+| [İmzasız AAB](https://github.com/cavusogluercument/wordspring-english/actions/runs/51884296564/artifacts/17887232342) | Release bundle derlendi; Play'e yüklemeye hazır imzalı paket değildir |
+| [Masaüstü ve mobil ekran görüntüleri](https://github.com/cavusogluercument/wordspring-english/actions/runs/51884296601/artifacts/17887376570) | Görsel modül denetimi başarılı; tasarım ve mağaza görselleri insan gözüyle incelenmeli |
 
-[Görsel denetim](https://github.com/cavusogluercument/wordspring-english/actions/runs/51882963718), [Android entegrasyon ve paketleme](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883174162), [öğrenme motoru](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883640415) ve [smoke testleri](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883640512) geçti. APK, son mobil kaynak değişikliklerini içeren `589b3bb` commitinden üretildi. Sonraki commitler yalnızca belge ve imzalama betiğini değiştirdi.
+[Görsel denetim](https://github.com/cavusogluercument/wordspring-english/actions/runs/51884296601), [Android entegrasyon ve paketleme](https://github.com/cavusogluercument/wordspring-english/actions/runs/51884296564), [öğrenme motoru](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883640415) ve [smoke testleri](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883640512) geçti. APK, son mobil kaynak değişikliklerini içeren `86307db` commitinden üretildi. Sonraki commitler yalnızca belge ve imzalama betiğini değiştirdi.
 
 ## Yayından önce
 
