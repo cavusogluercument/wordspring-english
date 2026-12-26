@@ -1,0 +1,5 @@
+# Android privacy review — draft, not a published policy
+
+Native speech recognition uses Android RecognizerIntent ACTION_RECOGNIZE_SPEECH and returns the recognized text to the WebView. The selected system speech provider may process audio remotely; offline recognition is not guaranteed. Native text-to-speech passes text and locale to the installed Android TTS engine. The Java bridge does not itself implement audio recording or upload. The generated manifest adds a TTS service visibility query. Do not infer that microphone permission is required by WordSpring itself merely because the external recognizer uses a microphone.
+
+Release checks: inspect packaged permissions and exported components; verify WebView navigation and bridge exposure; review localStorage, backup/export, external requests, third-party speech providers, deletion and retention; verify behavior on a physical device. Determine Play Data Safety declarations only after this review. Do not promise that all data stays offline or that no data is collected until verified. Owner contact and public privacy policy URL remain required.
