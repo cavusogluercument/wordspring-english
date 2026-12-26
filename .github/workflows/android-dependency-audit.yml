@@ -23,7 +23,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/ws-audit"
           cd "$RUNNER_TEMP/ws-audit"
           npm init -y
-          npm pkg set 'overrides.tar=8.0.0'
+          npm pkg set 'overrides.tar=8.0.2'
           npm install --ignore-scripts --save-exact @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
       - name: Record dependency tree and audit
         run: |
@@ -31,6 +31,11 @@ jobs:
           npm ls --all --json > dependency-tree.json
           npm ls tar
           npx --no-install cap --version
+          mkdir -p www
+          printf '<html><body>Audit smoke test</body></html>' > www/index.html
+          printf '{"appId":"com.wordspring.audit","appName":"Audit","webDir":"www"}' > capacitor.config.json
+          npx --no-install cap add android
+          npx --no-install cap sync android
           npm audit --json --audit-level=high > audit.json || audit_status=$?
           node -e 'const r=require("./audit.json"); console.log(JSON.stringify({vulnerabilities:r.vulnerabilities,metadata:r.metadata,error:r.error},null,2)); if(r.error||!r.metadata)process.exit(2)'
           exit "${audit_status:-0}"
