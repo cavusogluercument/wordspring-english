@@ -13,3 +13,6 @@ Manifest and Gradle files were not found at their standard repository paths. Ins
 
 ## Release signing and Play (open)
 Build release AAB only after device and security gates pass. Use an owner-controlled upload key, protected CI secrets, never commit keys or passwords. Verify signing, Play Console internal testing, data safety and privacy declarations based on actual data flows, content rights, store listing, accessibility and screenshots. Do not merge or tag stable until gates are verified. Debug APK is not a production release.
+
+## Security remediation evidence (2026-12-26)
+Isolated audit run 51872836794 passed with tar 8.0.2 override and Capacitor 7: zero npm advisories; CLI version, Android add and sync passed on a minimal fixture. Evidence: https://github.com/cavusogluercument/wordspring-english/actions/runs/51872836794/artifacts/17881229374 . Previous tar 8.0.0 failed due to GHSA-7c32-79xj-j3jp. Production Android workflow still needs the same override and a fresh full APK build; no claim that the existing APK has been remediated. Major-version override requires full regression testing.
