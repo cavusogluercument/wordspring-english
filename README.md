@@ -481,3 +481,5 @@ Focus Studio / sınav çalışma merkezi: ortak yerel sınav tarihi ve günlük 
 Menü sadeleştirme: telaffuz modülleri ortak başlıkta, görsel hafıza Kelime Akademisi içinde, altı sınav/planlama girişi YDS/YÖKDİL Sınav Merkezi altında (b8e86d4). Alt ekranlar ve ayrı yerel veri kayıtları korunuyor; işlevsel veri birleşimi ve mobil/CI doğrulaması bekliyor.
 
 Profil ve İlerleme: progress/backup/Performans 2.0 ortak menü grubu (f81e06b); performans ekranında kelime XP/seviye/rozetleri, Focus Studio süreleri ve ana eğitim özeti (8a8ca24). Ayrı veri kaynakları toplanmaz, tek XP altyapısına geçilmedi. Yedekleme kapsamı değişmedi. CI ve cihaz testi bekliyor.
+
+Altı ana menü: Ana Sayfa, Eğitim Merkezi, Kelime Akademisi, YDS/YÖKDİL Sınav Merkezi, Focus Studio, Profil ve İlerleme (51d7d2f). Mevcut düğmeler taşınır, bilinmeyenler Eğitim Merkezi altında korunur. Mobil hızlı erişim sınavlara yönelir. Alt modüller ve kayıtlar silinmedi; tarayıcı/Android doğrulaması bekliyor.
