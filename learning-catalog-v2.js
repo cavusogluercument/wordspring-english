@@ -12,5 +12,5 @@ function catalog(...sources){
  return [...map.values()];
 }
 function build(engine,...sources){return engine.levels(catalog(...sources),10);}
-const api={catalog,build};if(typeof module==="object"&&module.exports)module.exports=api;else root.WordSpringCatalogV2=api;
+let cachedSources=[],cachedPool;function shared(...sources){if(!cachedPool||sources.length!==cachedSources.length||sources.some((s,i)=>s!==cachedSources[i])){cachedPool=catalog(...sources);cachedSources=sources;}return cachedPool;}const api={catalog,build,shared};if(typeof module==="object"&&module.exports)module.exports=api;else root.WordSpringCatalogV2=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
