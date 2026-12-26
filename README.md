@@ -36,7 +36,7 @@ Sonraki adımlar: üretilmiş mağaza görsellerini insan gözüyle inceleme, fi
 | Akademik bağlam | Çift dilli örnekler, kelime öbekleri ve uygun yakın/karşıt anlamlar; aşama 105 zenginleştirmesi |
 | Hafıza hikâyeleri | 76 hikâye kaydı hedefi (36 önceki + 40 yeni aday); emoji çağrışımları, örnekler ve kelime ilişkileri |
 | Performans | 7/30 günlük geçmiş, XP, seri, başarı oranı ve tekrar önerileri |
-| Mobil | Alt hızlı navigasyon, dokunma hedefleri ve güvenli ekran alanı |
+| Mobil | Tek alt gezinme çubuğu, dokunma hedefleri ve güvenli ekran alanı |
 | PWA | Manifest, service worker, temel kaynak önbelleği |
 | Android | Capacitor 7, Java 21, API 35; güncel debug APK ve imzasız release AAB derlemesi başarılı |
 
@@ -70,7 +70,7 @@ Windows'ta son komut `gradlew.bat assembleDebug bundleRelease` olarak çalışt�
 
 ## Play yükleme paketi imzalama
 
-Mevcut **Play upload keystore** dosyanızı güvenli bir yerde tutun. [Güncel Android çalıştırmasından](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883174162) `wordspring-android-unsigned-release-bundle` arşivini indirip içindeki AAB dosyasını çıkarın. JDK 21 ve `jarsigner` bulunan bilgisayarda:
+Mevcut **Play upload keystore** dosyanızı güvenli bir yerde tutun. [Güncel Android çalıştırmasından](https://github.com/cavusogluercument/wordspring-english/actions/runs/51884296564) `wordspring-android-unsigned-release-bundle` arşivini indirip içindeki AAB dosyasını çıkarın. JDK 21 ve `jarsigner` bulunan bilgisayarda:
 
 ```bash
 export WS_UNSIGNED_AAB=/path/to/app-release.aab
@@ -107,7 +107,7 @@ flowchart TD
 - [x] Mobil navigasyon ve marka kaynakları
 - [ ] 6.000 benzersiz kelime hedefi ve içerik incelemesi
 - [ ] Son sürümün cihaz ve çevrimdışı testleri
-- [x] Güncel masaüstü ve mobil ekran görüntüleri ([görsel test paketi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51882963718/artifacts/17886771593)); mağaza görselleri ayrıca incelenmeli
+- [x] Güncel masaüstü ve mobil ekran görüntüleri ([görsel test paketi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51884296601/artifacts/17887376570)); mağaza görselleri ayrıca incelenmeli
 - [ ] İmzalı AAB ve kararlı v2.0.0 sürümü
 
 ## V2 testleri
@@ -118,7 +118,7 @@ node tests/learning-quiz-v2.cjs
 node tests/smoke.cjs
 ```
 
-26 Aralık 2026 doğrulaması: [görsel modül denetimi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51882963718), [Android derlemesi ve entegrasyon testi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883174162), [öğrenme motoru](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883640415) ve [smoke testleri](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883640512) başarılıdır. Yeni kod commitleri için sonuçları Actions sekmesinden yeniden kontrol edin. V2 ilerleme kayıtları ayrı localStorage anahtarlarında tutulur; eski yedekleme modülü bunların tamamını kapsamayabilir. PWA ilk çevrimiçi yükleme ve HTTPS gerektirir; seslendirme cihaz desteğine bağlıdır.
+26 Aralık 2026 doğrulaması: [görsel modül denetimi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51884296601), [Android derlemesi ve entegrasyon testi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51884296564), [öğrenme motoru](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883640415) ve [smoke testleri](https://github.com/cavusogluercument/wordspring-english/actions/runs/51883640512) başarılıdır. Yeni kod commitleri için sonuçları Actions sekmesinden yeniden kontrol edin. V2 ilerleme kayıtları ayrı localStorage anahtarlarında tutulur; eski yedekleme modülü bunların tamamını kapsamayabilir. PWA ilk çevrimiçi yükleme ve HTTPS gerektirir; seslendirme cihaz desteğine bağlıdır.
 
 ## Web sürümünü yerelde çalıştırma
 
