@@ -9,7 +9,7 @@ Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / Y
 [![Learning engine](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/learning-engine-v2.yml)
 [![Android APK](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml/badge.svg?branch=feature%2Fwordspring-v2)](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml)
 
-## Güncel V2 durumu — Aşama 107.1
+## Güncel V2 durumu — 26 Aralık 2026
 
 | Gösterge | Durum |
 | --- | --- |
@@ -18,7 +18,7 @@ Türkçe arayüzlü İngilizce öğrenme, akademik kelime geliştirme ve YDS / Y
 | Gramer | 100 soru |
 | Akademik okuma | 18 metin, 51 soru |
 | Aşama 105 bağlam zenginleştirmesi | 58 yeni bağlam (16 yeni akademik kalıp dahil), 7 karşıtlık, 19 yakın anlam/açıklayıcı karşılık ve 7 yeni kelime ailesi |
-| Yayın | Beta; güncel CI, cihaz testi ve imzalı AAB bekliyor |
+| Yayın | Beta; görsel denetim, smoke ve öğrenme motoru testleri başarılı; cihaz testi ve imzalı AAB bekliyor |
 
 Sonraki adımlar: kelime aileleri, akademik kalıplar, entegrasyon testleri, sınav analizi, görsel hafıza, ses, APK ve kararlı yayın. Aşağıdaki eski aşama notları tarihsel kayıttır; güncel kapsam için bu tabloyu kullanın.
 
@@ -44,7 +44,7 @@ Akademik kayıtlar genel katalogla örtüşebilir; 6.000 benzersiz kelime ve 600
 
 ## Android APK
 
-[Başarılı markalı debug APK derlemesi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51716016787) sayfasındaki Artifacts bölümünden arşivi indirin, ZIP'i açın ve app-debug.apk dosyasını test cihazına yükleyin. GitHub oturumu gerekebilir. Bu derleme son akademik ve mobil değişikliklerden önce oluşturulmuştur; gerçek cihaz testi ve imzalı Google Play AAB henüz tamamlanmamıştır.
+[Android iş akışının](https://github.com/cavusogluercument/wordspring-english/actions/workflows/android-v2.yml?query=branch%3Afeature%2Fwordspring-v2) en son **başarılı** çalıştırmasındaki `wordspring-android-debug` arşivini indirin, ZIP'i açın ve `app-debug.apk` dosyasını test cihazına yükleyin. İş akışı ayrıca doğrulama için **imzasız** bir AAB üretir; bu dosya Play'e yüklenemez. GitHub oturumu gerekebilir. Gerçek cihaz testi ve imzalı Google Play AAB henüz tamamlanmamıştır.
 
 Yerel Android derlemesi (Node 22, Java 21, Android SDK 35 gerekir):
 
@@ -84,7 +84,7 @@ flowchart TD
 - [x] Mobil navigasyon ve marka kaynakları
 - [ ] 6.000 benzersiz kelime hedefi ve içerik incelemesi
 - [ ] Son sürümün cihaz ve çevrimdışı testleri
-- [ ] Güncel gerçek ekran görüntüleri
+- [x] Güncel masaüstü ve mobil ekran görüntüleri ([görsel test paketi](https://github.com/cavusogluercument/wordspring-english/actions/runs/51882963718/artifacts/17886771593)); mağaza görselleri ayrıca incelenmeli
 - [ ] İmzalı AAB ve kararlı v2.0.0 sürümü
 
 ## V2 testleri
