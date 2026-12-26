@@ -59,7 +59,7 @@ GitHub Actions smoke ve Pages iş akışları depoda bulunur. Son iş akışı s
 
 ## Ekran görüntüleri
 
-[Modül tasarım önizlemesi](docs/screenshots/module-overview.svg) vektörel çizimdir. [Gerçek masaüstü ve mobil modül ekran görüntüleri](https://github.com/cavusogluercument/wordspring-english/actions/runs/51882963718/artifacts/17886771593) GitHub Actions ZIP arşivindedir; mağaza görselleri olarak kullanılmadan önce görsel inceleme gerekir.
+[Modül tasarım önizlemesi](screenshots/module-overview.svg) vektörel çizimdir. [Gerçek masaüstü ve mobil modül ekran görüntüleri](https://github.com/cavusogluercument/wordspring-english/actions/runs/51882963718/artifacts/17886771593) GitHub Actions ZIP arşivindedir; mağaza görselleri olarak kullanılmadan önce görsel inceleme gerekir.
 
 ## GitHub Pages
 
@@ -157,7 +157,7 @@ Fen, Sağlık ve Sosyal alanlarında 3 özgün B1–B2 metin, 6 açıklamalı so
 Çevrimdışı önbellek 41 yerel script ve 3 temel dosyayı kapsar. Entegrasyon testi script varlığı, JavaScript sözdizimi ve okuma/gramer soru bütünlüğünü denetler. Gerçek cihazda çevrimdışı çalışma henüz doğrulanmadı.
 
 ### Güncel Android beta adayı
-Tarihsel APK kaydı: kaynak `3eff8f8`. Güncel paket için üstteki **Android APK** bölümünü ve [sürüm notlarını](RELEASE_NOTES_V2.md) kullanın. Fiziksel cihaz testi bekliyor.
+Tarihsel APK kaydı: kaynak `3eff8f8`. Güncel paket için üstteki **Android APK** bölümünü ve [sürüm notlarını](../RELEASE_NOTES_V2.md) kullanın. Fiziksel cihaz testi bekliyor.
 
 ### Android ses düzeltmesi
 Android yerel TextToSpeech köprüsü, Web Speech API kullanan modüllere uyumluluk katmanı sağlar. İngilizce ses paketi gereklidir. Fiziksel cihazda ses ve mikrofon testi henüz yapılmadı.
@@ -190,7 +190,7 @@ Aşama 57: karma deneme bankası 26 özgün, beş seçenekli ve açıklamalı so
 - 025d37f: smoke, öğrenme motoru ve görsel denetim başarılı. Android Java hatası sonraki commit ile düzeltildi; yeni derleme sonucu bekleniyor.
 
 ## Aşama 60 — Beta sürüm adayı
-[Sürüm notları ve kabul kontrol listesi](RELEASE_NOTES_V2.md). Son Android derleme: [51796217005](https://github.com/cavusogluercument/wordspring-english/actions/runs/51796217005). Kararlı yayın, fiziksel cihaz testi ve içerik hedefleri henüz tamamlanmadı.
+[Sürüm notları ve kabul kontrol listesi](../RELEASE_NOTES_V2.md). Son Android derleme: [51796217005](https://github.com/cavusogluercument/wordspring-english/actions/runs/51796217005). Kararlı yayın, fiziksel cihaz testi ve içerik hedefleri henüz tamamlanmadı.
 
 Verified Android debug APK (37182b8): https://github.com/cavusogluercument/wordspring-english/actions/runs/51796217005/artifacts/17851554606
 Gradle build and artifact upload passed; physical device validation remains pending.
