@@ -1,0 +1,39 @@
+name: WordSpring store assets
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/wordspring-v2]
+    paths:
+      - 'store/**'
+      - '.github/workflows/store-assets.yml'
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y librsvg2-bin python3-pil fonts-dejavu-core
+      - name: Render store graphics
+        run: |
+          mkdir -p store-output
+          rsvg-convert store/icon.svg -o store-output/icon.png
+          rsvg-convert store/feature-graphic.svg -o store-output/feature-graphic.png
+          python3 - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          for name, size, limit in [('icon.png',(512,512),1024*1024),('feature-graphic.png',(1024,500),15*1024*1024)]:
+              p=Path('store-output')/name
+              with Image.open(p) as im:
+                  assert im.size==size, (name,im.size)
+                  assert im.format=='PNG'
+                  im.convert('RGBA' if name=='icon.png' else 'RGB').save(p)
+              assert p.stat().st_size<=limit
+              print(name,size,p.stat().st_size,'bytes')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wordspring-play-store-graphics
+          path: store-output/*.png
+          if-no-files-found: error
