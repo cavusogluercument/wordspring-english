@@ -483,3 +483,5 @@ Menü sadeleştirme: telaffuz modülleri ortak başlıkta, görsel hafıza Kelim
 Profil ve İlerleme: progress/backup/Performans 2.0 ortak menü grubu (f81e06b); performans ekranında kelime XP/seviye/rozetleri, Focus Studio süreleri ve ana eğitim özeti (8a8ca24). Ayrı veri kaynakları toplanmaz, tek XP altyapısına geçilmedi. Yedekleme kapsamı değişmedi. CI ve cihaz testi bekliyor.
 
 Altı ana menü: Ana Sayfa, Eğitim Merkezi, Kelime Akademisi, YDS/YÖKDİL Sınav Merkezi, Focus Studio, Profil ve İlerleme (51d7d2f). Mevcut düğmeler taşınır, bilinmeyenler Eğitim Merkezi altında korunur. Mobil hızlı erişim sınavlara yönelir. Alt modüller ve kayıtlar silinmedi; tarayıcı/Android doğrulaması bekliyor.
+
+Performans: Pomodoro 1 saniye kontrol, görünmeyen panelde istatistik hesaplaması atlanır; oturum bitiminde senkronizasyon (d1d6eac), tek geçişli günlük toplamlar (93ada07). Kelime akademisi, sözlük ve testlerde kaynak referanslarına göre ortak katalog ve ilk kullanımda oluşturma (eb8b1b4, 1104f0e, 6c76814, 3cd99ea). Kaynak JS dosyaları hâlâ başlangıçta yüklenir; hız/bellek ölçümü ve CI bekliyor.
