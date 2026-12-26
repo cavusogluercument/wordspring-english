@@ -1,0 +1,41 @@
+name: Android dependency security audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/wordspring-v2]
+    paths:
+      - '.github/workflows/android-dependency-audit.yml'
+      - 'package.json'
+      - 'package-lock.json'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reproduce Android build dependencies in isolated directory
+        run: |
+          mkdir -p "$RUNNER_TEMP/ws-audit"
+          cd "$RUNNER_TEMP/ws-audit"
+          npm init -y
+          npm install --ignore-scripts --save-exact @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+      - name: Record dependency tree and audit
+        run: |
+          cd "$RUNNER_TEMP/ws-audit"
+          npm ls --all --json > dependency-tree.json
+          npm audit --json --audit-level=high > audit.json
+      - name: Upload security evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-dependency-audit
+          path: |
+            ${{ runner.temp }}/ws-audit/audit.json
+            ${{ runner.temp }}/ws-audit/dependency-tree.json
+            ${{ runner.temp }}/ws-audit/package-lock.json
+          if-no-files-found: warn
