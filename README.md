@@ -4,6 +4,8 @@ Türkçe arayüzlü, mobil uyumlu İngilizce öğrenme ve YDS / YÖKDİL hazırl
 
 **Sürüm: v0.97 — Verified 4K Vocabulary Expansion**
 
+**Katkı ve veri incelemesi:** [Katkı rehberi](CONTRIBUTING.md) · [Veri kaynağı ve inceleme durumu](docs/DATA_PROVENANCE.md). Mevcut eğitim verilerinin kullanım izinleri kayıt bazında bağımsız olarak doğrulanmamıştır.
+
 ## İçerik ve özellikler
 
 | Modül | Mevcut kapsam |
